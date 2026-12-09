@@ -1,0 +1,3221 @@
+{
+  "CouldNotDetermineFileTypeError": {},
+  "UnsupportedFileTypeError": {},
+  "UnexpectedFileContentError": {
+    "fileType": [],
+    "constructor": [
+      "fileType",
+      "message"
+    ],
+    "toString": []
+  },
+  "FieldDecodingError": {},
+  "InternalParserError": {},
+  "makeParseError": [
+    "name"
+  ],
+  "makeUnexpectedFileContentError": [
+    "fileType"
+  ],
+  "ParserFactory": {
+    "parsers": [],
+    "constructor": [],
+    "registerParser": [
+      "parser"
+    ],
+    "parse": [
+      "tokenizer",
+      "param"
+    ],
+    "findFallbackLoader": [
+      "tokenizer",
+      "fallbackType"
+    ],
+    "findLoaderForParserType": [
+      "type"
+    ],
+    "findLoaderForExtension": [
+      "filePath"
+    ],
+    "findLoaderForContentType": [
+      "httpContentType"
+    ],
+    "getSupportedMimeTypes": []
+  },
+  "parseHttpContentType": [
+    "contentType"
+  ],
+  "getExtension": [
+    "fname"
+  ],
+  "AIFFParser": {
+    "isCompressed": [],
+    "soundDataBytes": [],
+    "soundDataComplete": [],
+    "common": [],
+    "parse": [],
+    "readData": [
+      "header"
+    ],
+    "readTextChunk": [
+      "header"
+    ]
+  },
+  "AiffTagMapper": {
+    "constructor": []
+  },
+  "AiffContentError": {},
+  "Common": {
+    "len": [],
+    "isAifc": [],
+    "constructor": [
+      "header",
+      "isAifc"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ApeContentError": {},
+  "APEv2Parser": {
+    "calculateDuration": [
+      "ah"
+    ],
+    "parseTagFooter": [
+      "metadata",
+      "buffer",
+      "options"
+    ],
+    "ape": [],
+    "tryParseApeHeader": [],
+    "parse": [],
+    "parseTags": [
+      "footer"
+    ],
+    "readTagValue": [
+      "size"
+    ],
+    "parseDescriptorExpansion": [
+      "lenExp"
+    ],
+    "parseHeader": []
+  },
+  "APEv2TagParser": {
+    "parse": []
+  },
+  "tryParseApeHeader": [
+    "metadata",
+    "tokenizer",
+    "options"
+  ],
+  "APEv2TagMapper": {
+    "constructor": [],
+    "mapGenericTag": [
+      "tag",
+      "warnings"
+    ],
+    "postMap": [
+      "tag"
+    ]
+  },
+  "parseTagFlags": [
+    "flags"
+  ],
+  "isBitSet": [
+    "flags",
+    "bitOffset"
+  ],
+  "AsfGuid": {
+    "HeaderObject": [],
+    "DataObject": [],
+    "SimpleIndexObject": [],
+    "IndexObject": [],
+    "MediaObjectIndexObject": [],
+    "TimecodeIndexObject": [],
+    "FilePropertiesObject": [],
+    "StreamPropertiesObject": [],
+    "HeaderExtensionObject": [],
+    "CodecListObject": [],
+    "ScriptCommandObject": [],
+    "MarkerObject": [],
+    "BitrateMutualExclusionObject": [],
+    "ErrorCorrectionObject": [],
+    "ContentDescriptionObject": [],
+    "ExtendedContentDescriptionObject": [],
+    "ContentBrandingObject": [],
+    "StreamBitratePropertiesObject": [],
+    "ContentEncryptionObject": [],
+    "ExtendedContentEncryptionObject": [],
+    "DigitalSignatureObject": [],
+    "PaddingObject": [],
+    "ExtendedStreamPropertiesObject": [],
+    "AdvancedMutualExclusionObject": [],
+    "GroupMutualExclusionObject": [],
+    "StreamPrioritizationObject": [],
+    "BandwidthSharingObject": [],
+    "LanguageListObject": [],
+    "MetadataObject": [],
+    "MetadataLibraryObject": [],
+    "IndexParametersObject": [],
+    "MediaObjectIndexParametersObject": [],
+    "TimecodeIndexParametersObject": [],
+    "CompatibilityObject": [],
+    "AdvancedContentEncryptionObject": [],
+    "AudioMedia": [],
+    "VideoMedia": [],
+    "CommandMedia": [],
+    "JFIF_Media": [],
+    "Degradable_JPEG_Media": [],
+    "FileTransferMedia": [],
+    "BinaryMedia": [],
+    "ASF_Index_Placeholder_Object": [],
+    "fromBin": [
+      "bin",
+      "param"
+    ],
+    "decode": [
+      "objectId",
+      "param"
+    ],
+    "decodeMediaType": [
+      "mediaType"
+    ],
+    "encode": [
+      "guid"
+    ],
+    "str": [],
+    "constructor": [
+      "str"
+    ],
+    "equals": [
+      "guid"
+    ],
+    "toBin": []
+  },
+  "AsfContentParseError": {},
+  "State": {
+    "len": [],
+    "constructor": [
+      "header"
+    ],
+    "postProcessTag": [
+      "tags",
+      "name",
+      "valueType",
+      "data"
+    ]
+  },
+  "FilePropertiesObject": {
+    "guid": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "StreamPropertiesObject": {
+    "guid": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "HeaderExtensionObject": {
+    "guid": [],
+    "len": [],
+    "constructor": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ContentDescriptionObjectState": {
+    "guid": [],
+    "contentDescTags": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ExtendedContentDescriptionObjectState": {
+    "guid": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ExtendedStreamPropertiesObjectState": {
+    "guid": [],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "MetadataObjectState": {
+    "guid": [],
+    "get": [
+      "uint8Array",
+      "off"
+    ]
+  },
+  "MetadataLibraryObjectState": {
+    "guid": []
+  },
+  "WmPictureToken": {
+    "fromBuffer": [
+      "buffer"
+    ],
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buffer",
+      "offset"
+    ]
+  },
+  "ByteCursor": {
+    "context": [],
+    "data": [],
+    "position": [],
+    "constructor": [
+      "buf",
+      "off",
+      "length",
+      "context"
+    ],
+    "remaining": [],
+    "require": [
+      "length",
+      "param"
+    ],
+    "read": [
+      "token"
+    ],
+    "bytes": [
+      "length",
+      "message"
+    ]
+  },
+  "readString": [
+    "from"
+  ],
+  "readCodecEntries": [
+    "tokenizer",
+    "payloadSize",
+    "param"
+  ],
+  "readInformation": [
+    "reader"
+  ],
+  "readCodecEntry": [
+    "reader"
+  ],
+  "requireBytes": [
+    "length"
+  ],
+  "AsfParser": {
+    "streams": [],
+    "codecs": [],
+    "extendedStreams": [],
+    "streamBitrates": [],
+    "parse": [],
+    "parseObjectHeaders": [
+      "numberOfObjectHeaders",
+      "remainingHeaderSize"
+    ],
+    "addTags": [
+      "tags"
+    ],
+    "readObjectHeader": [
+      "remainingSize",
+      "containerType"
+    ],
+    "validatePayloadAvailability": [
+      "header",
+      "objectType"
+    ],
+    "validateAllocationSize": [
+      "payloadSize",
+      "objectType"
+    ],
+    "ignorePayload": [
+      "payloadSize",
+      "objectType"
+    ],
+    "parseExtensionObject": [
+      "extensionSize"
+    ]
+  },
+  "AsfTagMapper": {
+    "toRating": [
+      "rating"
+    ],
+    "constructor": [],
+    "postMap": [
+      "tag",
+      "warnings"
+    ]
+  },
+  "getParserForAttr": [
+    "i"
+  ],
+  "parseUnicodeAttr": [
+    "uint8Array"
+  ],
+  "parseByteArrayAttr": [
+    "buf"
+  ],
+  "parseBoolAttr": [
+    "buf",
+    "param"
+  ],
+  "parseDWordAttr": [
+    "buf",
+    "param"
+  ],
+  "parseQWordAttr": [
+    "buf",
+    "param"
+  ],
+  "parseWordAttr": [
+    "buf",
+    "param"
+  ],
+  "readChunks": [
+    "data",
+    "offset",
+    "end"
+  ],
+  "isList": [
+    "data",
+    "chunk",
+    "type"
+  ],
+  "positive": [
+    "value"
+  ],
+  "parseStream": [
+    "stream",
+    "fileInfo",
+    "param"
+  ],
+  "parseAviHeader": [
+    "data"
+  ],
+  "CafParser": {
+    "desc": [],
+    "packetTable": [],
+    "dataBytes": [],
+    "expectedFirstChunk": [],
+    "reachedEndOfFile": [],
+    "parse": [],
+    "endOfFileReached": [],
+    "readChunk": [
+      "header"
+    ],
+    "readAudioDescription": [
+      "chunkSize"
+    ],
+    "applyAudioDescription": [
+      "desc"
+    ],
+    "readPacketTable": [
+      "chunkSize"
+    ],
+    "readAudioData": [
+      "chunkSize"
+    ],
+    "readToPhysicalEof": [],
+    "readInfo": [
+      "chunkSize"
+    ],
+    "readChannelLayout": [
+      "chunkSize"
+    ],
+    "addChannelLayout": [
+      "header",
+      "descriptions"
+    ],
+    "validateChunkAvailability": [
+      "chunkSize",
+      "chunkType"
+    ],
+    "readChunkBody": [
+      "chunkSize",
+      "chunkType"
+    ],
+    "skipUnknownChunk": [
+      "chunkSize"
+    ],
+    "applyDerivedFormat": [],
+    "deriveFrameCount": [
+      "desc"
+    ]
+  },
+  "CafTagMapper": {
+    "constructor": [],
+    "mapGenericTag": [
+      "tag",
+      "warnings"
+    ]
+  },
+  "CafContentError": {},
+  "decodeFourCC": [
+    "buf",
+    "off"
+  ],
+  "varIntsPerPacket": [
+    "desc"
+  ],
+  "decodePacketTableEntries": [
+    "body",
+    "desc",
+    "numberPackets"
+  ],
+  "parseChannelDescriptions": [
+    "body",
+    "count",
+    "param"
+  ],
+  "parseInfoEntries": [
+    "body",
+    "param"
+  ],
+  "allocationError": [
+    "message"
+  ],
+  "getMaxMemoryAllocation": [
+    "options"
+  ],
+  "getMaxMetadataEntries": [
+    "options"
+  ],
+  "getMaxChapterCount": [
+    "options"
+  ],
+  "getTokenizerOptions": [
+    "options",
+    "fileInfo"
+  ],
+  "validateAllocation": [
+    "length",
+    "options",
+    "param"
+  ],
+  "validateAvailableBytes": [
+    "tokenizer",
+    "length",
+    "position"
+  ],
+  "readBuffer": [
+    "tokenizer",
+    "length",
+    "options",
+    "param",
+    "param"
+  ],
+  "readToken": [
+    "tokenizer",
+    "token",
+    "options",
+    "param",
+    "param"
+  ],
+  "decodeBase64": [
+    "value"
+  ],
+  "encodeBase64": [
+    "data"
+  ],
+  "BasicParser": {
+    "metadata": [],
+    "tokenizer": [],
+    "options": [],
+    "constructor": [
+      "metadata",
+      "tokenizer",
+      "options"
+    ],
+    "readToken": [
+      "token",
+      "position"
+    ]
+  },
+  "CaseInsensitiveTagMap": {
+    "constructor": [
+      "tagTypes",
+      "tagMap"
+    ],
+    "getCommonName": [
+      "tag"
+    ]
+  },
+  "normalizeMap": [
+    "tagMap"
+  ],
+  "CombinedTagMapper": {
+    "tagMappers": [],
+    "constructor": [],
+    "mapTag": [
+      "tagType",
+      "tag",
+      "warnings"
+    ],
+    "registerTagMapper": [
+      "genericTagMapper"
+    ]
+  },
+  "FileReadAhead": {
+    "file": [],
+    "fileInfo": [],
+    "windowSize": [],
+    "windows": [],
+    "constructor": [
+      "file",
+      "maxBufferSize"
+    ],
+    "supportsRandomAccess": [],
+    "setPosition": [
+      "position"
+    ],
+    "readBuffer": [
+      "buffer",
+      "options"
+    ],
+    "peekBuffer": [
+      "buffer",
+      "options"
+    ],
+    "readChunk": [
+      "buffer",
+      "options",
+      "advance"
+    ],
+    "readAt": [
+      "buffer",
+      "length",
+      "position"
+    ]
+  },
+  "CommonTagMapper": {
+    "maxRatingScore": [],
+    "toIntOrNull": [
+      "str"
+    ],
+    "normalizeTrack": [
+      "origVal"
+    ],
+    "tagTypes": [],
+    "tagMap": [],
+    "constructor": [
+      "tagTypes",
+      "tagMap"
+    ],
+    "mapGenericTag": [
+      "tag",
+      "warnings"
+    ],
+    "getCustomName": [
+      "_tag"
+    ],
+    "getCommonName": [
+      "tag"
+    ],
+    "postMap": [
+      "_tag",
+      "_warnings"
+    ]
+  },
+  "isSingleton": [
+    "alias"
+  ],
+  "isUnique": [
+    "alias"
+  ],
+  "matches": [
+    "frame"
+  ],
+  "getFileTypeBoxSize": [
+    "data"
+  ],
+  "detectFixedImageSignature": [
+    "data"
+  ],
+  "detectImageType": [
+    "data"
+  ],
+  "skipPostId3Zeros": [
+    "tokenizer"
+  ],
+  "detectMediaType": [
+    "tokenizer",
+    "maxBufferSize"
+  ],
+  "detectMediaSignature": [
+    "data",
+    "param"
+  ],
+  "MetadataCollector": {
+    "format": [],
+    "native": [],
+    "vorbisMovement": [],
+    "nativeTyped": [],
+    "common": [],
+    "quality": [],
+    "commonOrigin": [],
+    "originPriority": [],
+    "yearTag": [],
+    "tagMapper": [],
+    "opts": [],
+    "constructor": [
+      "opts"
+    ],
+    "hasAny": [],
+    "addStreamInfo": [
+      "streamInfo"
+    ],
+    "setFormat": [
+      "key",
+      "value"
+    ],
+    "setAudioOnly": [],
+    "registerTagType": [
+      "tagType"
+    ],
+    "addTag": [
+      "tagType",
+      "tagId",
+      "value"
+    ],
+    "addWarning": [
+      "warning"
+    ],
+    "postMap": [
+      "tagType",
+      "tag"
+    ],
+    "toCommonMetadata": [],
+    "handleSingularArtistTag": [
+      "tagType",
+      "tag",
+      "singularId",
+      "pluralId"
+    ],
+    "handlePluralArtistTag": [
+      "tagType",
+      "tag",
+      "singularId",
+      "pluralId"
+    ],
+    "postFixPicture": [
+      "picture"
+    ],
+    "toCommon": [
+      "tagType",
+      "tagId",
+      "value"
+    ],
+    "setGenericTag": [
+      "tagType",
+      "tag"
+    ],
+    "updateYear": [],
+    "notifyCommonTag": [
+      "tag"
+    ]
+  },
+  "joinArtists": [
+    "artists"
+  ],
+  "TokenizerCache": {
+    "tokenizer": [],
+    "buffer": [],
+    "length": [],
+    "start": [],
+    "validatedTokenLengths": [],
+    "constructor": [
+      "tokenizer"
+    ],
+    "fileInfo": [],
+    "position": [],
+    "refresh": [],
+    "cachedOffset": [
+      "length"
+    ],
+    "peekBuffer": [
+      "buffer",
+      "options"
+    ],
+    "readBuffer": [
+      "buffer",
+      "options"
+    ],
+    "peekToken": [
+      "token",
+      "position",
+      "_maybeless"
+    ],
+    "readToken": [
+      "token",
+      "position"
+    ],
+    "peekNumber": [
+      "token"
+    ],
+    "readNumber": [
+      "token"
+    ],
+    "tokenOffset": [
+      "length"
+    ],
+    "ignore": [
+      "length"
+    ],
+    "setPosition": [
+      "position"
+    ],
+    "supportsRandomAccess": [],
+    "close": [],
+    "abort": [],
+    "consume": [
+      "length"
+    ]
+  },
+  "normalizeBitrate": [
+    "bitrate"
+  ],
+  "createAudioTrackInfo": [
+    "format"
+  ],
+  "finalizeContainerInfo": [
+    "metadata",
+    "fileSize"
+  ],
+  "orderTags": [
+    "nativeTags"
+  ],
+  "toNativeTyped": [
+    "native"
+  ],
+  "getBit": [
+    "buf",
+    "off",
+    "bit"
+  ],
+  "findZero": [
+    "uint8Array",
+    "encoding"
+  ],
+  "trimRightNull": [
+    "x"
+  ],
+  "splitText": [
+    "text",
+    "separator",
+    "context",
+    "validateCount",
+    "param"
+  ],
+  "swapBytes": [
+    "uint8Array"
+  ],
+  "decodeString": [
+    "uint8Array",
+    "encoding"
+  ],
+  "stripNulls": [
+    "str"
+  ],
+  "getBitAllignedNumber": [
+    "flags",
+    "bitOffset",
+    "len"
+  ],
+  "a2hex": [
+    "str"
+  ],
+  "ratioToDb": [
+    "ratio"
+  ],
+  "dbToRatio": [
+    "dB"
+  ],
+  "toRatio": [
+    "value"
+  ],
+  "decodeUintBE": [
+    "uint8Array"
+  ],
+  "uint8ArrayToHex": [
+    "uint8Array"
+  ],
+  "VorbisMovement": {
+    "name": [],
+    "numeric": [],
+    "text": [],
+    "legacy": [],
+    "total": [],
+    "add": [
+      "key",
+      "value"
+    ],
+    "value": []
+  },
+  "parseBlob": [
+    "blob",
+    "param"
+  ],
+  "parseWebStream": [
+    "webStream",
+    "fileInfo",
+    "param"
+  ],
+  "parseBuffer": [
+    "uint8Array",
+    "fileInfo",
+    "param"
+  ],
+  "parseFromTokenizer": [
+    "tokenizer",
+    "options"
+  ],
+  "ratingToStars": [
+    "rating"
+  ],
+  "selectCover": [
+    "pictures"
+  ],
+  "scanAppendingHeaders": [
+    "tokenizer",
+    "param"
+  ],
+  "parseFile": [
+    "filePath",
+    "param"
+  ],
+  "getSupportedMimeTypes": [],
+  "DsdiffContentParseError": {},
+  "DsdiffParser": {
+    "input": [],
+    "readToken": [
+      "token"
+    ],
+    "parse": [],
+    "validateChunkSize": [
+      "header",
+      "remainingSize"
+    ],
+    "requireChunkSize": [
+      "header",
+      "minimum"
+    ],
+    "ignoreBytes": [
+      "length"
+    ],
+    "readChunks": [
+      "remainingSize",
+      "handle"
+    ],
+    "readData": [
+      "header"
+    ],
+    "handleSoundPropertyChunks": [
+      "remainingSize"
+    ],
+    "handleChannelChunks": [
+      "remainingSize"
+    ]
+  },
+  "DsdContentParseError": {},
+  "DsfParser": {
+    "parseAudioData": [],
+    "parseChunks": [
+      "bytesRemaining"
+    ]
+  },
+  "EbmlContentError": {},
+  "EbmlIterator": {
+    "options": [],
+    "parserMap": [],
+    "ebmlMaxIDLength": [],
+    "ebmlMaxSizeLength": [],
+    "tokenizer": [],
+    "elementHeader": [],
+    "pendingElement": [],
+    "truncatedPayload": [],
+    "stopTraversal": [],
+    "hasTruncatedPayload": [],
+    "constructor": [
+      "tokenizer",
+      "param"
+    ],
+    "iterate": [
+      "dtdElement",
+      "posDone",
+      "listener"
+    ],
+    "parseContainer": [
+      "dtdElement",
+      "posDone",
+      "listener",
+      "collect",
+      "param"
+    ],
+    "collect": [
+      "tree",
+      "element",
+      "value"
+    ],
+    "ignore": [
+      "length",
+      "posDone"
+    ],
+    "readVintData": [
+      "maxLength"
+    ],
+    "readElement": [],
+    "readFloat": [
+      "e"
+    ],
+    "readFlag": [
+      "e"
+    ],
+    "readUint": [
+      "e"
+    ],
+    "readInt": [
+      "e"
+    ],
+    "readString": [
+      "e"
+    ],
+    "readBuffer": [
+      "e"
+    ]
+  },
+  "width": [
+    "offset",
+    "maximum"
+  ],
+  "readSize": [
+    "data"
+  ],
+  "readUIntBE": [
+    "buf",
+    "len"
+  ],
+  "readUIntBeAsBigInt": [
+    "buf",
+    "len"
+  ],
+  "getElementPath": [
+    "element"
+  ],
+  "FlacParser": {
+    "vorbisParser": [],
+    "streamInfo": [],
+    "metadataBuffer": [],
+    "parseAudioData": [],
+    "readToken": [
+      "token",
+      "position"
+    ],
+    "scanFramesForDuration": [],
+    "parseDataBlock": [
+      "blockHeader"
+    ],
+    "readBlockStreamInfo": [
+      "dataLen"
+    ],
+    "processsStreamInfo": [
+      "streamInfo"
+    ],
+    "readComment": [
+      "dataLen"
+    ],
+    "parseComment": [
+      "data"
+    ],
+    "parsePicture": [
+      "dataLen"
+    ],
+    "addPictureTag": [
+      "picture"
+    ],
+    "addTag": [
+      "id",
+      "value"
+    ]
+  },
+  "FlacContentError": {},
+  "computeCrc8": [
+    "data",
+    "start",
+    "end"
+  ],
+  "readUtf8CodedNumber": [
+    "buf",
+    "offset"
+  ],
+  "parseFlacFrameHeader": [
+    "buf",
+    "offset"
+  ],
+  "validateFlacFrameCrc8": [
+    "buf",
+    "crc8Position",
+    "storedCrc8"
+  ],
+  "flacChannelCount": [
+    "channelAssignment"
+  ],
+  "AbstractID3v1Parser": {
+    "parse": [],
+    "finalize": []
+  },
+  "ID3v1Parser": {
+    "apeHeader": [],
+    "constructor": [
+      "metadata",
+      "tokenizer",
+      "options"
+    ],
+    "getGenre": [
+      "genreIndex"
+    ],
+    "parse": [],
+    "addTag": [
+      "id",
+      "value"
+    ]
+  },
+  "Id3v1StringType": {
+    "len": [],
+    "stringType": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "hasID3v1Header": [
+    "tokenizer"
+  ],
+  "isID3v1Header": [
+    "bytes",
+    "offset"
+  ],
+  "ID3v1TagMapper": {
+    "constructor": []
+  },
+  "parseEmbeddedID3v2": [
+    "metadata",
+    "tokenizer",
+    "options",
+    "size"
+  ],
+  "Id3v24FrameLengthResolver": {
+    "data": [],
+    "paddingStart": [],
+    "frameSequences": [],
+    "examinationsLeft": [],
+    "constructor": [
+      "data",
+      "maxFrames"
+    ],
+    "getFrameLength": [
+      "offset",
+      "header",
+      "syncSafeLength"
+    ],
+    "isFrameSequence": [
+      "start"
+    ],
+    "frameLengthsAt": [
+      "offset"
+    ],
+    "getPaddingStart": []
+  },
+  "getFrameHeaderLength": [
+    "majorVer"
+  ],
+  "readFrameFlags": [
+    "b",
+    "majorVer"
+  ],
+  "readFrameHeader": [
+    "uint8Array",
+    "majorVer",
+    "warningCollector"
+  ],
+  "parseFrameHeaderV22": [
+    "uint8Array",
+    "majorVer",
+    "warningCollector"
+  ],
+  "parseFrameHeaderV23V24": [
+    "uint8Array",
+    "majorVer",
+    "warningCollector"
+  ],
+  "makeUnexpectedMajorVersionError": [
+    "majorVer"
+  ],
+  "FrameParser": {
+    "maxEntries": [],
+    "embeddedFrameDepth": [],
+    "major": [],
+    "warningCollector": [],
+    "constructor": [
+      "major",
+      "warningCollector",
+      "param"
+    ],
+    "validateTextValues": [],
+    "readData": [
+      "uint8Array",
+      "type",
+      "includeCovers"
+    ],
+    "readEmbeddedFrames": [
+      "data",
+      "offset",
+      "includeCovers"
+    ],
+    "readNullTerminatedString": [
+      "uint8Array",
+      "encoding"
+    ],
+    "fixPictureMimeType": [
+      "pictureType"
+    ],
+    "functionList": [
+      "entries"
+    ],
+    "splitValue": [
+      "tag",
+      "text",
+      "param"
+    ],
+    "trimArray": [
+      "values"
+    ],
+    "trimNullPadding": [
+      "value"
+    ],
+    "readIdentifierAndData": [
+      "uint8Array",
+      "encoding"
+    ],
+    "getNullTerminatorLength": [
+      "enc"
+    ]
+  },
+  "Id3v2ContentError": {},
+  "elementId": [
+    "id"
+  ],
+  "parseGenre": [
+    "origVal",
+    "param"
+  ],
+  "addGenre": [
+    "value"
+  ],
+  "parseGenreCode": [
+    "code"
+  ],
+  "ID3v22TagMapper": {
+    "constructor": [],
+    "postMap": [
+      "tag"
+    ]
+  },
+  "ID3v24TagMapper": {
+    "toRating": [
+      "popm"
+    ],
+    "constructor": [],
+    "getCustomName": [
+      "tag"
+    ],
+    "postMap": [
+      "tag",
+      "warnings"
+    ]
+  },
+  "toUrlTag": [
+    "tag"
+  ],
+  "isCustomTextFrame": [
+    "id"
+  ],
+  "parseID3v2": [
+    "metadata",
+    "tokenizer",
+    "options"
+  ],
+  "ID3v2Parser": {
+    "removeUnsyncBytes": [
+      "buffer"
+    ],
+    "readFrameData": [
+      "uint8Array",
+      "frameHeader",
+      "majorVer",
+      "includeCovers",
+      "warningCollector",
+      "maxEntries"
+    ],
+    "makeDescriptionTagName": [
+      "tag",
+      "description"
+    ],
+    "id3Header": [],
+    "headerType": [],
+    "parse": [],
+    "getExtendedHeaderSize": [
+      "data",
+      "major"
+    ],
+    "parseId3Data": [
+      "dataLen"
+    ],
+    "mapRecordingDate": [
+      "tags"
+    ],
+    "handleTag": [
+      "tag",
+      "values",
+      "descriptor",
+      "param"
+    ],
+    "addTag": [
+      "id",
+      "value"
+    ],
+    "frames": [
+      "data",
+      "header",
+      "warnings",
+      "maxEntries"
+    ],
+    "parseMetadata": [
+      "data"
+    ],
+    "mapId3v2Chapters": [
+      "id3Tags"
+    ]
+  },
+  "text": [
+    "type"
+  ],
+  "LyricsContentError": {},
+  "isLrc": [
+    "input"
+  ],
+  "parseLyrics": [
+    "input",
+    "param",
+    "param"
+  ],
+  "normalizeLyricsTag": [
+    "lyrics"
+  ],
+  "toUnsyncedLyrics": [
+    "lyrics"
+  ],
+  "parseLrc": [
+    "lrcString",
+    "param",
+    "param"
+  ],
+  "addLine": [
+    "text"
+  ],
+  "getLyricsHeaderLength": [
+    "beforeID3v1"
+  ],
+  "MatroskaParser": {
+    "tracksByUid": [],
+    "trackStatistics": [],
+    "seekHead": [],
+    "seekHeadOffset": [],
+    "selectedAudioTrackUid": [],
+    "albumCandidates": [],
+    "flagUseIndexToSkipClusters": [],
+    "flagScanClusterTiming": [],
+    "skippedClusterTiming": [],
+    "timecodeScaleNs": [],
+    "clusterTimecode": [],
+    "clusterTracks": [],
+    "selectedAudioTrackNumber": [],
+    "tracksRead": [],
+    "pendingClusterBlocks": [],
+    "pendingTrackBlocks": [],
+    "parse": [],
+    "processBlockPayload": [
+      "data",
+      "blockDuration",
+      "param"
+    ],
+    "processBlockTiming": [
+      "block",
+      "clusterTimestamp"
+    ],
+    "checkTimingEntryLimit": [
+      "count"
+    ],
+    "recordTimingEnd": [
+      "ends",
+      "timestamp",
+      "adjustmentNs"
+    ],
+    "applyClusterTiming": [],
+    "addNativeTag": [
+      "tagId",
+      "value"
+    ],
+    "resolveTrackAlbum": [],
+    "uidKey": [
+      "uid"
+    ],
+    "applyTrackStatistics": [],
+    "addTag": [
+      "tagId",
+      "value"
+    ]
+  },
+  "statisticsDuration": [
+    "value"
+  ],
+  "isCompleteTrack": [
+    "entry"
+  ],
+  "isCompleteFile": [
+    "file"
+  ],
+  "videoInfo": [
+    "video"
+  ],
+  "targetsSelectedAudio": [
+    "candidate"
+  ],
+  "targetsVideoOnly": [
+    "candidate"
+  ],
+  "number": [
+    "name"
+  ],
+  "MatroskaTagMapper": {
+    "constructor": [],
+    "mapGenericTag": [
+      "tag",
+      "warnings"
+    ]
+  },
+  "Atom": {
+    "payloadLength": [],
+    "reserveAtom": [],
+    "readAtom": [
+      "tokenizer",
+      "dataHandler",
+      "parent",
+      "remaining",
+      "param"
+    ],
+    "atomPath": [],
+    "header": [],
+    "extended": [],
+    "parent": [],
+    "constructor": [
+      "header",
+      "extended",
+      "parent",
+      "payloadLength",
+      "param"
+    ],
+    "getHeaderLength": [],
+    "getPayloadLength": [],
+    "readAtoms": [
+      "tokenizer",
+      "dataHandler",
+      "size"
+    ],
+    "readData": [
+      "tokenizer",
+      "dataHandler",
+      "remaining"
+    ]
+  },
+  "Mp4ContentError": {},
+  "FixedLengthAtom": {
+    "len": [],
+    "constructor": [
+      "len",
+      "expLen",
+      "atomId"
+    ]
+  },
+  "MdhdAtom": {
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "MvhdAtom": {
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "NameAtom": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "TrackHeaderAtom": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "StsdAtom": {
+    "maxEntries": [],
+    "len": [],
+    "constructor": [
+      "len",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "SimpleTableAtom": {
+    "maxEntries": [],
+    "len": [],
+    "token": [],
+    "constructor": [
+      "len",
+      "token",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "SttsAtom": {
+    "constructor": [
+      "len",
+      "maxEntries"
+    ]
+  },
+  "StscAtom": {
+    "constructor": [
+      "len",
+      "maxEntries"
+    ]
+  },
+  "StszAtom": {
+    "maxRetainedEntries": [],
+    "len": [],
+    "constructor": [
+      "len",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "StcoAtom": {
+    "constructor": [
+      "len",
+      "maxEntries"
+    ]
+  },
+  "Co64Atom": {
+    "constructor": [
+      "len",
+      "maxEntries"
+    ]
+  },
+  "ChapterText": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ChapterListAtom": {
+    "len": [],
+    "maxChapters": [],
+    "onLimit": [],
+    "isComplete": [],
+    "constructor": [
+      "len",
+      "param",
+      "onLimit"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "TrackFragmentHeaderBox": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "TrackRunBox": {
+    "maxSampleCount": [],
+    "len": [],
+    "constructor": [
+      "len",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "HandlerBox": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "ChapterTrackReferenceBox": {
+    "maxEntries": [],
+    "len": [],
+    "constructor": [
+      "len",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "readTimeHeader": [
+    "buf",
+    "off"
+  ],
+  "SampleDescriptionTable": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "readTokenTable": [
+    "buf",
+    "token",
+    "off",
+    "remainingLen",
+    "numberOfEntries",
+    "param"
+  ],
+  "chapterEditBounds": [
+    "data",
+    "movieScale",
+    "mediaScale"
+  ],
+  "MP4Parser": {
+    "maxChapterCount": [],
+    "read_BE_Integer": [
+      "array",
+      "signed"
+    ],
+    "validatePayloadLength": [
+      "length"
+    ],
+    "readToken": [
+      "token",
+      "position"
+    ],
+    "movieHeader": [],
+    "trackDefaults": [],
+    "tracks": [],
+    "mediaDataRanges": [],
+    "streamedChapters": [],
+    "streamedChapterCount": [],
+    "neroChapters": [],
+    "neroChaptersComplete": [],
+    "quickTimeChapters": [],
+    "hasVideoTrack": [],
+    "hasAudioTrack": [],
+    "remainingAtoms": [],
+    "maxMetadataEntries": [],
+    "metadataKeys": [],
+    "pendingTags": [],
+    "parse": [],
+    "handleAtom": [
+      "atom",
+      "remaining"
+    ],
+    "reserveAtom": [],
+    "assertRetainedEntryCapacity": [
+      "count",
+      "collection",
+      "param"
+    ],
+    "addTag": [
+      "id",
+      "value",
+      "scope"
+    ],
+    "parseMetadataKeys": [
+      "scope",
+      "length"
+    ],
+    "addWarning": [
+      "message"
+    ],
+    "parseMetadataItemData": [
+      "metaAtom"
+    ],
+    "parseValueAtom": [
+      "tagKey",
+      "metaAtom",
+      "scope"
+    ],
+    "getDuration": [
+      "header"
+    ],
+    "calculateTrackTiming": [
+      "track"
+    ],
+    "aggregateFragment": [
+      "track",
+      "header",
+      "run",
+      "decodeTime"
+    ],
+    "getTrackInfo": [
+      "track"
+    ],
+    "parseTrackBox": [
+      "trakBox"
+    ],
+    "parseTrackFragmentBox": [
+      "trafBox"
+    ],
+    "atomParsers": [],
+    "parseSoundSampleDescription": [
+      "sampleDescription"
+    ],
+    "readAudioConfig": [
+      "data",
+      "offset"
+    ],
+    "readDescriptors": [
+      "data",
+      "offset"
+    ],
+    "readEsdsAudioConfig": [
+      "data"
+    ],
+    "parseChapters": [
+      "mediaDataRanges",
+      "param"
+    ],
+    "parseChapterTrack": [
+      "chapterTrack",
+      "mediaDataRanges",
+      "forwardOnly"
+    ],
+    "chapterSampleOffset": [
+      "start",
+      "timeScale",
+      "sampleRate"
+    ]
+  },
+  "supportsSeeking": [
+    "tokenizer"
+  ],
+  "isAudioTrack": [
+    "track"
+  ],
+  "readAacLcChannels": [
+    "objectType",
+    "config"
+  ],
+  "MP4TagMapper": {
+    "constructor": [],
+    "postMap": [
+      "tag",
+      "_warnings"
+    ]
+  },
+  "AdtsFrameHeader": {
+    "profiles": [],
+    "samplingRates": [],
+    "channelCounts": [],
+    "container": [],
+    "codec": [],
+    "codecProfile": [],
+    "samplingRate": [],
+    "numberOfChannels": [],
+    "frameLength": [],
+    "headerLength": [],
+    "matches": [
+      "buf"
+    ],
+    "constructor": [
+      "buf"
+    ]
+  },
+  "MpegContentError": {},
+  "MpegFrameHeader": {
+    "len": [],
+    "versions": [],
+    "layers": [],
+    "sideInfoLengths": [],
+    "bitrates": [],
+    "samplingRates": [],
+    "samplesInFrameTable": [],
+    "container": [],
+    "codec": [],
+    "layer": [],
+    "isProtectedByCRC": [],
+    "bitrate": [],
+    "samplingRate": [],
+    "numberOfChannels": [],
+    "samplesPerFrame": [],
+    "frameSize": [],
+    "sideInfoLength": [],
+    "constructor": [
+      "buf"
+    ]
+  },
+  "MpegFrameReader": {
+    "ahead": [
+      "skip"
+    ],
+    "syncBuffer": []
+  },
+  "MpegParser": {
+    "frameCount": [],
+    "syncFrameCount": [],
+    "totalDataLength": [],
+    "audioFrameHeader": [],
+    "firstBitrate": [],
+    "constantBitrate": [],
+    "offset": [],
+    "frameSize": [],
+    "audioEnd": [],
+    "calculateEofDuration": [],
+    "countBuffer": [],
+    "countRetry": [],
+    "samplesPerFrame": [],
+    "frameHeaderBuffer": [],
+    "frameHeaderTail": [],
+    "adtsHeaderBuffer": [],
+    "sideInfoBuffer": [],
+    "mpegOffset": [],
+    "frameReader": [],
+    "parseAudioData": [],
+    "finalize": [],
+    "countFrames": [],
+    "walkFrames": [
+      "buffer",
+      "length",
+      "param"
+    ],
+    "findTrailer": [
+      "buffer",
+      "length"
+    ],
+    "sync": [],
+    "parseFrameHeader": [],
+    "parseMpegFrame": [
+      "header"
+    ],
+    "readVbriHeader": [
+      "header"
+    ],
+    "applyMpegFormat": [
+      "header"
+    ],
+    "parseAdts": [
+      "header"
+    ],
+    "skipSideInformation": [],
+    "readXtraInfoHeader": [],
+    "readXingInfoHeader": [],
+    "skipFrameData": [
+      "frameDataLeft"
+    ]
+  },
+  "getVbrCodecProfile": [
+    "vbrScale"
+  ],
+  "readXingHeader": [
+    "tokenizer"
+  ],
+  "MusepackContentError": {},
+  "MusepackParser": {
+    "parseAudioData": []
+  },
+  "BitReader": {
+    "pos": [],
+    "dword": [],
+    "tokenizer": [],
+    "constructor": [
+      "tokenizer"
+    ],
+    "read": [
+      "bits"
+    ],
+    "ignore": [
+      "bits"
+    ]
+  },
+  "MpcSv7Parser": {
+    "bitreader": [],
+    "audioLength": [],
+    "duration": [],
+    "parse": [],
+    "skipAudioData": [
+      "frameCount"
+    ]
+  },
+  "MpcSv8Parser": {
+    "audioLength": [],
+    "parse": [],
+    "parsePacket": []
+  },
+  "StreamReader": {
+    "_tokenizer": [],
+    "tokenizer": [
+      "value"
+    ],
+    "constructor": [
+      "_tokenizer"
+    ],
+    "readPacketHeader": [],
+    "readStreamHeader": [
+      "size"
+    ],
+    "readVariableSizeField": []
+  },
+  "crc": [
+    "data",
+    "param"
+  ],
+  "OggContentError": {},
+  "OggParser": {
+    "streams": [],
+    "parse": [],
+    "readPageHeader": [
+      "buffer"
+    ],
+    "peekTail": [
+      "currentHeader"
+    ],
+    "scanTail": [
+      "currentHeader",
+      "tailOffset"
+    ]
+  },
+  "OggStream": {
+    "metadata": [],
+    "streamSerial": [],
+    "lastPageHeader": [],
+    "payloadBytes": [],
+    "closed": [],
+    "options": [],
+    "pageConsumer": [],
+    "isSkeleton": [],
+    "constructor": [
+      "metadata",
+      "streamSerial",
+      "options"
+    ],
+    "parsePage": [
+      "tokenizer",
+      "header",
+      "segmentTable"
+    ]
+  },
+  "supportsTailLookup": [
+    "consumer"
+  ],
+  "OggStreamMetadata": {
+    "parent": [],
+    "constructor": [
+      "parent"
+    ],
+    "setFormat": [
+      "key",
+      "value"
+    ],
+    "registerTagType": [
+      "tagType"
+    ],
+    "addTag": [
+      "tagType",
+      "tagId",
+      "value"
+    ],
+    "addWarning": [
+      "warning"
+    ]
+  },
+  "SegmentTable": {
+    "len": [],
+    "constructor": [
+      "header"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "FlacStream": {
+    "metadata": [],
+    "options": [],
+    "flacParser": [],
+    "lastPageHeader": [],
+    "lastGranulePosition": [],
+    "durationOnLastPage": [],
+    "isMetadataComplete": [],
+    "identified": [],
+    "packetParts": [],
+    "packetLength": [],
+    "constructor": [
+      "metadata",
+      "options",
+      "tokenizer"
+    ],
+    "parsePage": [
+      "header",
+      "pageData",
+      "param"
+    ],
+    "parsePacket": [
+      "packet"
+    ],
+    "calculateDuration": [
+      "enfOfStream"
+    ],
+    "parseFirstPage": [
+      "packet"
+    ],
+    "parseDataBlock": [
+      "blockHeader",
+      "pageData"
+    ],
+    "validatePicture": [
+      "data"
+    ],
+    "flush": []
+  },
+  "OpusContentError": {},
+  "IdHeader": {
+    "len": [],
+    "constructor": [
+      "len"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "OpusStream": {
+    "idHeader": [],
+    "audioOffset": [],
+    "tokenizer": [],
+    "constructor": [
+      "metadata",
+      "options",
+      "tokenizer"
+    ],
+    "parseFirstPage": [
+      "_header",
+      "pageData"
+    ],
+    "parseFullPage": [
+      "pageData"
+    ],
+    "calculateDuration": [
+      "endOfStream",
+      "param"
+    ]
+  },
+  "SpeexStream": {
+    "commentHeaderParsed": [],
+    "constructor": [
+      "metadata",
+      "options",
+      "_tokenizer"
+    ],
+    "parseFirstPage": [
+      "_header",
+      "pageData"
+    ],
+    "parseFullPage": [
+      "pageData"
+    ]
+  },
+  "SpeexContentError": {},
+  "TheoraStream": {
+    "metadata": [],
+    "durationOnLastPage": [],
+    "identification": [],
+    "lastPageHeader": [],
+    "lastGranulePosition": [],
+    "constructor": [
+      "metadata",
+      "_options",
+      "_tokenizer"
+    ],
+    "parsePage": [
+      "header",
+      "pageData"
+    ],
+    "calculateDuration": [
+      "endOfStream"
+    ],
+    "parseFirstPage": [
+      "_header",
+      "pageData"
+    ],
+    "flush": []
+  },
+  "TheoraContentError": {},
+  "VorbisPictureToken": {
+    "options": [],
+    "fromBase64": [
+      "base64str"
+    ],
+    "fromBuffer": [
+      "buffer"
+    ],
+    "len": [],
+    "constructor": [
+      "len",
+      "param"
+    ],
+    "get": [
+      "buffer",
+      "offset"
+    ]
+  },
+  "VorbisDecoder": {
+    "data": [],
+    "offset": [],
+    "createError": [],
+    "maxComments": [],
+    "constructor": [
+      "data",
+      "param",
+      "param"
+    ],
+    "remaining": [],
+    "readInt32": [],
+    "readStringUtf8": [],
+    "parseCommentList": [
+      "param",
+      "param"
+    ],
+    "parseUserComment": [],
+    "parseUserComments": [
+      "count"
+    ]
+  },
+  "VorbisCommentError": {
+    "constructor": [
+      "message"
+    ]
+  },
+  "VorbisContentError": {},
+  "VorbisStream": {
+    "pageSegments": [],
+    "bufferedPageLength": [],
+    "metadata": [],
+    "options": [],
+    "lastPageHeader": [],
+    "parsePacketsOnPageEnd": [],
+    "maxBufferedSegments": [],
+    "durationOnLastPage": [],
+    "isMetadataComplete": [],
+    "constructor": [
+      "metadata",
+      "options"
+    ],
+    "parsePage": [
+      "header",
+      "pageData",
+      "lacingValues"
+    ],
+    "mergeUint8Arrays": [
+      "arrays"
+    ],
+    "flush": [],
+    "parseUserComment": [
+      "pageData",
+      "offset"
+    ],
+    "addTag": [
+      "id",
+      "value"
+    ],
+    "calculateDuration": [
+      "endOfStream",
+      "param"
+    ],
+    "parseFirstPage": [
+      "_header",
+      "pageData"
+    ],
+    "parseFullPage": [
+      "pageData"
+    ],
+    "parseUserCommentList": [
+      "pageData",
+      "offset"
+    ]
+  },
+  "VorbisTagMapper": {
+    "hasStandardDate": [],
+    "toRating": [
+      "email",
+      "rating",
+      "maxScore"
+    ],
+    "constructor": [],
+    "mapGenericTag": [
+      "tag",
+      "warnings"
+    ],
+    "postMap": [
+      "tag"
+    ]
+  },
+  "ListInfoTagValue": {
+    "encoding": [],
+    "len": [],
+    "tagHeader": [],
+    "constructor": [
+      "tagHeader",
+      "param"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "RiffInfoTagMapper": {
+    "constructor": []
+  },
+  "ensureAvailable": [
+    "data",
+    "offset",
+    "length"
+  ],
+  "pictureTypeToNumber": [
+    "type"
+  ],
+  "normalizePictureMimeType": [
+    "format"
+  ],
+  "decodePicture": [
+    "buffer",
+    "param",
+    "param"
+  ],
+  "attachedPictureType": [
+    "typeId"
+  ],
+  "validateMaxComments": [
+    "maxComments"
+  ],
+  "parseVorbisComment": [
+    "data"
+  ],
+  "BroadcastAudioExtensionChunk": {
+    "len": [],
+    "constructor": [
+      "length"
+    ],
+    "get": [
+      "uint8array",
+      "off"
+    ]
+  },
+  "WaveContentError": {},
+  "Format": {
+    "len": [],
+    "constructor": [
+      "header"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "FactChunk": {
+    "len": [],
+    "constructor": [
+      "header"
+    ],
+    "get": [
+      "buf",
+      "off"
+    ]
+  },
+  "hasStandardSubFormatGuid": [
+    "buf",
+    "off"
+  ],
+  "isLosslessWaveFormat": [
+    "wFormatTag"
+  ],
+  "getBitsPerSample": [
+    "format"
+  ],
+  "WaveParser": {
+    "codePage": [],
+    "pendingInfoTags": [],
+    "fact": [],
+    "blockAlign": [],
+    "avgBytesPerSec": [],
+    "parse": [],
+    "parseRiffChunk": [
+      "chunkSize"
+    ],
+    "readWaveChunk": [
+      "remaining"
+    ],
+    "readAviChunk": [
+      "remaining"
+    ],
+    "readCharacterSet": [
+      "header"
+    ],
+    "addAviHeader": [
+      "data"
+    ],
+    "parseListTag": [
+      "listHeader"
+    ],
+    "parseRiffInfoTags": [
+      "chunkSize"
+    ],
+    "addInfoTag": [
+      "header",
+      "bytes"
+    ],
+    "flushInfoTags": [],
+    "getInfoEncoding": []
+  },
+  "WavPackContentError": {},
+  "WavPackParser": {
+    "audioDataSize": [],
+    "sampleRate": [],
+    "dsdMultiplier": [],
+    "physicalEof": [],
+    "parse": [],
+    "parseWavPackBlocks": [],
+    "parseMetadataSubBlock": [
+      "header",
+      "remainingLength"
+    ]
+  },
+  "MediaFile": {
+    "filePath": [],
+    "metadata": [],
+    "snapshot": [],
+    "pendingSave": [],
+    "constructor": [
+      "filePath",
+      "metadata"
+    ],
+    "open": [
+      "filePath",
+      "options"
+    ],
+    "save": [
+      "options"
+    ]
+  },
+  "buildApeUpdate": [
+    "source",
+    "patch",
+    "options",
+    "format"
+  ],
+  "buildShadowedApeUpdate": [
+    "source",
+    "patch"
+  ],
+  "existingNumberPair": [
+    "items",
+    "field"
+  ],
+  "aliasesOf": [
+    "field"
+  ],
+  "readTag": [
+    "source",
+    "param"
+  ],
+  "endsInApeTag": [
+    "source",
+    "length",
+    "param"
+  ],
+  "validateFooter": [
+    "bytes",
+    "header",
+    "param"
+  ],
+  "validateAudioBoundary": [
+    "source",
+    "end",
+    "format"
+  ],
+  "validKey": [
+    "key"
+  ],
+  "applyPatch": [
+    "objects",
+    "patch",
+    "streams",
+    "languages"
+  ],
+  "replace": [
+    "key",
+    "value"
+  ],
+  "ratingKeys": [
+    "items"
+  ],
+  "ratingItems": [
+    "value"
+  ],
+  "textItem": [
+    "key",
+    "values"
+  ],
+  "textSize": [
+    "values",
+    "key"
+  ],
+  "serializeTag": [
+    "items"
+  ],
+  "envelope": [
+    "offset",
+    "flags"
+  ],
+  "itemSize": [
+    "item"
+  ],
+  "itemBytes": [
+    "item"
+  ],
+  "buildAsfUpdate": [
+    "source",
+    "patch",
+    "options"
+  ],
+  "validateExtendedStream": [
+    "bytes",
+    "streams"
+  ],
+  "parseObjects": [
+    "bytes",
+    "start",
+    "count"
+  ],
+  "parse": [
+    "data",
+    "offset",
+    "expected",
+    "param"
+  ],
+  "parseAttributes": [
+    "bytes",
+    "extended"
+  ],
+  "safeSize": [
+    "bytes",
+    "offset"
+  ],
+  "unicode": [
+    "bytes"
+  ],
+  "textLength": [
+    "value"
+  ],
+  "encodeUnicode": [
+    "value"
+  ],
+  "objectBytes": [
+    "guid",
+    "body"
+  ],
+  "attributeBytes": [
+    "attribute"
+  ],
+  "objectSize": [
+    "object"
+  ],
+  "attributeSize": [
+    "attribute",
+    "extended"
+  ],
+  "renderObject": [
+    "object"
+  ],
+  "all": [],
+  "remember": [
+    "object"
+  ],
+  "remove": [
+    "keys"
+  ],
+  "target": [
+    "guid"
+  ],
+  "append": [
+    "attributes"
+  ],
+  "previous": [
+    "keys",
+    "totalKey"
+  ],
+  "checkKey": [
+    "key"
+  ],
+  "attribute": [
+    "key",
+    "type",
+    "length",
+    "value"
+  ],
+  "stringAttributes": [
+    "key",
+    "values"
+  ],
+  "typedAttribute": [
+    "key",
+    "entry"
+  ],
+  "updateBuffer": [
+    "data",
+    "patch",
+    "param"
+  ],
+  "readUInt8": [
+    "data",
+    "offset"
+  ],
+  "readUInt16BE": [
+    "data",
+    "offset"
+  ],
+  "readUInt24BE": [
+    "data",
+    "offset"
+  ],
+  "readUInt32BE": [
+    "data",
+    "offset"
+  ],
+  "readUInt32LE": [
+    "data",
+    "offset"
+  ],
+  "readUInt64BE": [
+    "data",
+    "offset"
+  ],
+  "readBytes": [
+    "data",
+    "offset",
+    "length"
+  ],
+  "decodeUtf8": [
+    "data"
+  ],
+  "decodeAscii": [
+    "data"
+  ],
+  "encodeUtf8": [
+    "value"
+  ],
+  "concatBytes": [
+    "param"
+  ],
+  "writeBuffer": [
+    "chunks",
+    "param"
+  ],
+  "detectFormat": [
+    "source"
+  ],
+  "MetadataEditorError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "UnsupportedFormatError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "InvalidFileError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "InvalidPatchError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "UnsupportedFeatureError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "WriteError": {
+    "constructor": [
+      "message",
+      "options"
+    ]
+  },
+  "normalizeLyrics": [
+    "value"
+  ],
+  "lyricsText": [
+    "entry"
+  ],
+  "lrcLine": [
+    "ms",
+    "text"
+  ],
+  "lyricsToLrc": [
+    "entry"
+  ],
+  "combinedLrc": [
+    "entry"
+  ],
+  "normalizeEntry": [
+    "entry",
+    "index"
+  ],
+  "normalizeSyncText": [
+    "value",
+    "index"
+  ],
+  "optionalString": [
+    "value",
+    "label"
+  ],
+  "textValues": [
+    "value"
+  ],
+  "numberValue": [
+    "value"
+  ],
+  "normalizeComments": [
+    "value"
+  ],
+  "groupCustomTags": [
+    "value"
+  ],
+  "validateUrls": [
+    "value"
+  ],
+  "validatePictures": [
+    "value"
+  ],
+  "normalizeNumberPair": [
+    "value",
+    "label"
+  ],
+  "requireNonNegativeIntegerOrNull": [
+    "value",
+    "label"
+  ],
+  "buildUpdate": [
+    "source",
+    "patch",
+    "options"
+  ],
+  "buildShadowedUpdate": [
+    "source",
+    "patch"
+  ],
+  "updateSourceBuffer": [
+    "data",
+    "patch",
+    "options",
+    "open"
+  ],
+  "assertPatch": [
+    "patch"
+  ],
+  "assertSupported": [
+    "format"
+  ],
+  "isBlob": [
+    "input"
+  ],
+  "openSource": [
+    "input"
+  ],
+  "TokenizerSource": {
+    "tokenizer": [],
+    "constructor": [
+      "tokenizer"
+    ],
+    "size": [],
+    "read": [
+      "offset",
+      "length",
+      "target"
+    ],
+    "close": []
+  },
+  "isUint8Array": [
+    "value"
+  ],
+  "writeChunks": [
+    "filePath",
+    "source",
+    "chunks",
+    "options"
+  ],
+  "matchesSource": [
+    "source",
+    "chunks"
+  ],
+  "backupFile": [
+    "filePath"
+  ],
+  "writeAll": [
+    "handle",
+    "data"
+  ],
+  "isErrorCode": [
+    "error",
+    "code"
+  ],
+  "FileTagSnapshot": {
+    "chapters": [],
+    "customTags": [],
+    "urls": [],
+    "year": [],
+    "date": [],
+    "pendingDateReconciliations": [],
+    "movementNumber": [],
+    "movementTotal": [],
+    "constructor": [
+      "common"
+    ],
+    "normalize": [
+      "patch",
+      "param"
+    ],
+    "normalizeDate": [
+      "patch",
+      "reconciliation"
+    ],
+    "trackDateReconciliation": [
+      "input",
+      "date"
+    ],
+    "untrackDateReconciliation": [
+      "reconciliation"
+    ],
+    "recordSave": [
+      "movement"
+    ],
+    "recordChapters": [
+      "chapters",
+      "param"
+    ],
+    "recordCustomTags": [
+      "customTags",
+      "param"
+    ],
+    "recordUrls": [
+      "urls",
+      "param"
+    ],
+    "recordDate": [
+      "input",
+      "submitted",
+      "date",
+      "reconciliation"
+    ]
+  },
+  "writeFileTags": [
+    "filePath",
+    "input",
+    "param",
+    "snapshot",
+    "previousSave"
+  ],
+  "parseFlac": [
+    "source"
+  ],
+  "buildFlacUpdate": [
+    "source",
+    "patch",
+    "param"
+  ],
+  "applyFlacPatch": [
+    "source",
+    "patch"
+  ],
+  "hasNativePicture": [
+    "native"
+  ],
+  "decodeNativePicture": [
+    "value"
+  ],
+  "applyPicturePatch": [
+    "blocks",
+    "pictures"
+  ],
+  "calculatePadding": [
+    "oldMetadataSize",
+    "newMetadataSize",
+    "target"
+  ],
+  "serializeFlac": [
+    "id3Prefix",
+    "blocks"
+  ],
+  "validatePadding": [
+    "padding"
+  ],
+  "readSyncSafeUInt32": [
+    "data",
+    "offset"
+  ],
+  "assertLength": [
+    "value",
+    "label"
+  ],
+  "pictureValue": [
+    "value",
+    "label"
+  ],
+  "encodePicture": [
+    "picture"
+  ],
+  "milliseconds": [
+    "value",
+    "timeScale"
+  ],
+  "body": [
+    "param"
+  ],
+  "makeChapterFrames": [
+    "chapters"
+  ],
+  "unusedId": [
+    "prefix",
+    "start"
+  ],
+  "syncSafe": [
+    "data",
+    "offset"
+  ],
+  "encodeFrame": [
+    "frame"
+  ],
+  "decodeFrameData": [
+    "frame"
+  ],
+  "decodeText": [
+    "data"
+  ],
+  "utf8": [
+    "value"
+  ],
+  "latin": [
+    "value"
+  ],
+  "join": [
+    "param"
+  ],
+  "makeFrames": [
+    "key",
+    "value"
+  ],
+  "ratingBody": [
+    "data",
+    "unsynchronised",
+    "hasLengthIndicator"
+  ],
+  "isNotCarried": [
+    "frameId",
+    "data",
+    "major"
+  ],
+  "collectReplacedFrames": [
+    "frames",
+    "header",
+    "body",
+    "ratings"
+  ],
+  "collect": [
+    "param"
+  ],
+  "plain": [],
+  "validateAudioHeader": [
+    "audio",
+    "audioLength"
+  ],
+  "isMpegHeader": [
+    "header"
+  ],
+  "describeFrame": [
+    "header"
+  ],
+  "searchAudio": [
+    "source",
+    "start",
+    "end"
+  ],
+  "findNextTag": [
+    "source",
+    "offset",
+    "end"
+  ],
+  "detectAudio": [
+    "source",
+    "offset",
+    "end"
+  ],
+  "buildId3Update": [
+    "source",
+    "patch",
+    "options",
+    "param"
+  ],
+  "descriptionOf": [
+    "frame"
+  ],
+  "updateFile": [
+    "filePath",
+    "patch",
+    "param"
+  ],
+  "normalizeCommonPatch": [
+    "input"
+  ],
+  "commonText": [
+    "value",
+    "field"
+  ],
+  "structuredText": [
+    "patch"
+  ],
+  "previousNumberPair": [
+    "frames",
+    "id"
+  ],
+  "ratingFrames": [
+    "frames",
+    "ratings"
+  ],
+  "userTextId": [
+    "description"
+  ],
+  "isCustomFrame": [
+    "frame"
+  ],
+  "replaceUrls": [
+    "frames",
+    "urls"
+  ],
+  "isUrlFrame": [
+    "frame"
+  ],
+  "replaceCustomTags": [
+    "frames",
+    "tags"
+  ],
+  "applyId3Patch": [
+    "frames",
+    "patch",
+    "replace"
+  ],
+  "isCddbComment": [
+    "frame"
+  ],
+  "commentDescriptor": [
+    "frame"
+  ],
+  "frameValues": [
+    "frames",
+    "id"
+  ],
+  "hasCommentDescriptor": [
+    "frame",
+    "descriptor"
+  ],
+  "writeArtists": [
+    "frames",
+    "patch",
+    "replace"
+  ],
+  "isUserArtists": [
+    "frame"
+  ],
+  "musicianCredits": [
+    "performers"
+  ],
+  "applyVorbisPatch": [
+    "fields",
+    "patch",
+    "param"
+  ],
+  "applyNumberPair": [
+    "comments",
+    "pair",
+    "numberField",
+    "totalFields"
+  ],
+  "findFieldValue": [
+    "comments",
+    "key"
+  ],
+  "setField": [
+    "comments",
+    "key",
+    "values"
+  ],
+  "removeField": [
+    "comments",
+    "key"
+  ],
+  "validateFieldName": [
+    "key"
+  ],
+  "fourcc": [
+    "bytes",
+    "offset"
+  ],
+  "u32": [
+    "n"
+  ],
+  "atom": [
+    "type",
+    "param"
+  ],
+  "header": [
+    "bytes",
+    "start",
+    "end"
+  ],
+  "boxes": [
+    "bytes",
+    "param",
+    "param",
+    "param"
+  ],
+  "copyBox": [
+    "bytes",
+    "box"
+  ],
+  "trackHeader": [
+    "bytes",
+    "children"
+  ],
+  "chapterUpdate": [
+    "bytes",
+    "root",
+    "chapters"
+  ],
+  "timestamp": [
+    "value",
+    "scale"
+  ],
+  "readBox": [
+    "source",
+    "box"
+  ],
+  "moved": [
+    "offset",
+    "movieEnd",
+    "delta"
+  ],
+  "followsMovie": [
+    "base",
+    "dataOffset",
+    "movieEnd"
+  ],
+  "auxiliaryOffsets": [
+    "bytes",
+    "box"
+  ],
+  "relocateTrackFragment": [
+    "bytes",
+    "moof",
+    "children",
+    "previous",
+    "movieEnd",
+    "delta"
+  ],
+  "relocateFragments": [
+    "source",
+    "top",
+    "movieEnd",
+    "delta"
+  ],
+  "replacedRange": [
+    "source",
+    "start",
+    "end",
+    "replacements"
+  ],
+  "buildMp4Update": [
+    "source",
+    "patch",
+    "options"
+  ],
+  "containsMedia": [
+    "offset"
+  ],
+  "newMeta": [],
+  "rebuild": [
+    "bytes",
+    "box",
+    "delta",
+    "param",
+    "param"
+  ],
+  "build": [
+    "delta"
+  ],
+  "data": [
+    "type",
+    "value"
+  ],
+  "values": [
+    "value"
+  ],
+  "item": [
+    "key",
+    "value"
+  ],
+  "ratingItem": [
+    "value"
+  ],
+  "itemKey": [
+    "bytes",
+    "box",
+    "budget"
+  ],
+  "rawItem": [
+    "key",
+    "body"
+  ],
+  "editItems": [
+    "bytes",
+    "patch",
+    "param"
+  ],
+  "canonical": [
+    "key"
+  ],
+  "identifyCodec": [
+    "packet"
+  ],
+  "isHeaderComplete": [
+    "codec",
+    "packets"
+  ],
+  "patchHeaderPackets": [
+    "codec",
+    "packets",
+    "patch"
+  ],
+  "patchFlacPackets": [
+    "packets",
+    "patch"
+  ],
+  "checkPageCount": [
+    "count"
+  ],
+  "buildOggUpdate": [
+    "source",
+    "patch",
+    "param"
+  ],
+  "parseVorbisCommentWithSuffix": [
+    "data"
+  ],
+  "readLength": [
+    "label"
+  ],
+  "parseShared": [
+    "data",
+    "options"
+  ],
+  "serializeVorbisComment": [
+    "fields"
+  ],
+  "buildWavUpdate": [
+    "source",
+    "patch",
+    "options"
+  ],
+  "removeInfoFields": [
+    "source",
+    "chunks",
+    "info",
+    "patch"
+  ]
+}
