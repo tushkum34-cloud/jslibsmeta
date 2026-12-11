@@ -1,0 +1,368 @@
+{
+  "CustomProvider": {
+    "_customProviderOptions": [],
+    "_app": [],
+    "constructor": [
+      "_customProviderOptions"
+    ],
+    "getToken": [
+      "isLimitedUse"
+    ],
+    "initialize": [
+      "app"
+    ],
+    "isEqual": [
+      "otherProvider"
+    ]
+  },
+  "ReCaptchaEnterpriseProvider": {
+    "_siteKey": [],
+    "_app": [],
+    "_heartbeatServiceProvider": [],
+    "_throttleData": [],
+    "constructor": [
+      "_siteKey"
+    ],
+    "getToken": [
+      "isLimitedUse",
+      "signal"
+    ],
+    "initialize": [
+      "app"
+    ],
+    "isEqual": [
+      "otherProvider"
+    ]
+  },
+  "ReCaptchaV3Provider": {
+    "_siteKey": [],
+    "_app": [],
+    "_heartbeatServiceProvider": [],
+    "_throttleData": [],
+    "constructor": [
+      "_siteKey"
+    ],
+    "getToken": [
+      "isLimitedUse",
+      "signal"
+    ],
+    "initialize": [
+      "app"
+    ],
+    "isEqual": [
+      "otherProvider"
+    ]
+  },
+  "getStateReference": [
+    "app"
+  ],
+  "setInitialState": [
+    "app",
+    "state"
+  ],
+  "getDebugState": [],
+  "Refresher": {
+    "operation": [],
+    "retryPolicy": [],
+    "getWaitDuration": [],
+    "lowerBound": [],
+    "upperBound": [],
+    "nextErrorWaitInterval": [],
+    "generation": [],
+    "running": [],
+    "timeoutId": [],
+    "dueAt": [],
+    "constructor": [
+      "operation",
+      "retryPolicy",
+      "getWaitDuration",
+      "lowerBound",
+      "upperBound"
+    ],
+    "start": [],
+    "stop": [],
+    "isRunning": [],
+    "reschedule": [],
+    "syncTimer": [
+      "minDueAt"
+    ],
+    "isCurrentRun": [],
+    "schedule": [],
+    "run": [],
+    "getNextRun": []
+  },
+  "getRecaptcha": [
+    "param"
+  ],
+  "isRecaptchaClientLoaded": [
+    "grecaptcha"
+  ],
+  "ensureActivated": [
+    "app"
+  ],
+  "exchangeTimeoutError": [],
+  "throwIfGivenUp": [
+    "signal"
+  ],
+  "getDefaultEnv": [],
+  "canTrustOnLine": [
+    "env"
+  ],
+  "isTabHidden": [
+    "param"
+  ],
+  "isOffline": [
+    "param"
+  ],
+  "isHiddenOrOffline": [
+    "param"
+  ],
+  "getNetworkEventTarget": [
+    "env"
+  ],
+  "subscribeVisibilityAndNetworkChanges": [
+    "onChange",
+    "param"
+  ],
+  "getDurationString": [
+    "durationInMillis"
+  ],
+  "pad": [
+    "value"
+  ],
+  "exchangeToken": [
+    "param",
+    "heartbeatServiceProvider",
+    "signal"
+  ],
+  "getExchangeRecaptchaV3TokenRequest": [
+    "app",
+    "reCAPTCHAToken"
+  ],
+  "getExchangeRecaptchaEnterpriseTokenRequest": [
+    "app",
+    "reCAPTCHAToken"
+  ],
+  "getExchangeDebugTokenRequest": [
+    "app",
+    "debugToken"
+  ],
+  "getDBPromise": [],
+  "readTokenFromIndexedDB": [
+    "app"
+  ],
+  "writeTokenToIndexedDB": [
+    "app",
+    "token"
+  ],
+  "writeDebugTokenToIndexedDB": [
+    "token"
+  ],
+  "readDebugTokenFromIndexedDB": [],
+  "write": [
+    "key",
+    "value"
+  ],
+  "onError": [
+    "event"
+  ],
+  "read": [
+    "key"
+  ],
+  "computeKey": [
+    "app"
+  ],
+  "readTokenFromStorage": [
+    "app"
+  ],
+  "writeTokenToStorage": [
+    "app",
+    "token"
+  ],
+  "readOrCreateDebugTokenFromStorage": [
+    "app"
+  ],
+  "isDebugMode": [],
+  "getDebugToken": [],
+  "initializeDebugMode": [
+    "app"
+  ],
+  "formatDummyToken": [
+    "tokenErrorData"
+  ],
+  "updateToken": [
+    "app",
+    "token",
+    "param"
+  ],
+  "getThrottleInfo": [
+    "error"
+  ],
+  "isLockoutError": [
+    "error"
+  ],
+  "notifyFailure": [
+    "app",
+    "error"
+  ],
+  "appDeletedError": [],
+  "startExchange": [
+    "appCheck",
+    "exchange"
+  ],
+  "clearInFlight": [],
+  "cancel": [],
+  "getToken$2": [
+    "appCheck",
+    "param",
+    "param"
+  ],
+  "getLimitedUseToken$1": [
+    "appCheck"
+  ],
+  "addTokenListener": [
+    "appCheck",
+    "type",
+    "listener",
+    "onError"
+  ],
+  "removeTokenListener": [
+    "app",
+    "listener"
+  ],
+  "registerEventListeners": [
+    "appCheck"
+  ],
+  "syncTokenRefresher": [
+    "appCheck",
+    "param"
+  ],
+  "cleanUpForDelete": [
+    "app"
+  ],
+  "getNextRefreshTimeMillis": [
+    "token"
+  ],
+  "createTokenRefresher": [
+    "appCheck"
+  ],
+  "shouldStop": [],
+  "notifyTokenListeners": [
+    "app",
+    "token"
+  ],
+  "isValid": [
+    "token"
+  ],
+  "makeDummyTokenResult": [
+    "error"
+  ],
+  "AppCheckService": {
+    "app": [],
+    "heartbeatServiceProvider": [],
+    "constructor": [
+      "app",
+      "heartbeatServiceProvider"
+    ],
+    "_delete": []
+  },
+  "factory": [
+    "app",
+    "heartbeatServiceProvider"
+  ],
+  "internalFactory": [
+    "appCheck"
+  ],
+  "initializeV3": [
+    "app",
+    "siteKey"
+  ],
+  "initializeEnterprise": [
+    "app",
+    "siteKey"
+  ],
+  "initialize": [
+    "app",
+    "siteKey",
+    "isEnterprise",
+    "param"
+  ],
+  "cleanup": [],
+  "fail": [
+    "removeApiScript"
+  ],
+  "failInitialization": [
+    "app",
+    "initialized"
+  ],
+  "queueWidgetRender": [
+    "app",
+    "siteKey",
+    "isEnterprise",
+    "grecaptcha",
+    "container",
+    "initialized",
+    "onSettled",
+    "onFail"
+  ],
+  "awaitWithSignal": [
+    "promise",
+    "signal",
+    "onAbortCallback"
+  ],
+  "onAbort": [],
+  "makeDiv": [
+    "app"
+  ],
+  "getToken$1": [
+    "app",
+    "signal"
+  ],
+  "renderInvisibleWidget": [
+    "app",
+    "siteKey",
+    "grecaptcha",
+    "container"
+  ],
+  "loadReCAPTCHAScript": [
+    "url",
+    "onload",
+    "onerror"
+  ],
+  "setBackoff": [
+    "httpStatus",
+    "throttleData"
+  ],
+  "throwIfThrottled": [
+    "throttleData"
+  ],
+  "initializeAppCheck": [
+    "param",
+    "options"
+  ],
+  "_activate": [
+    "app",
+    "provider",
+    "param"
+  ],
+  "setTokenAutoRefreshEnabled": [
+    "appCheckInstance",
+    "isTokenAutoRefreshEnabled"
+  ],
+  "getToken": [
+    "appCheckInstance",
+    "forceRefresh"
+  ],
+  "getLimitedUseToken": [
+    "appCheckInstance"
+  ],
+  "onTokenChanged": [
+    "appCheckInstance",
+    "onNextOrObserver",
+    "onError",
+    "onCompletion"
+  ],
+  "nextFn": [],
+  "errorFn": [],
+  "registerAppCheck": []
+}
