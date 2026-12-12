@@ -1,0 +1,374 @@
+{
+  "DSSESignatureContent": {
+    "env": [],
+    "constructor": [
+      "env"
+    ],
+    "compareDigest": [
+      "digest"
+    ],
+    "compareSignedDigest": [
+      "digest"
+    ],
+    "compareSignature": [
+      "signature"
+    ],
+    "verifySignature": [
+      "key"
+    ],
+    "signature": [],
+    "preAuthEncoding": []
+  },
+  "toSignedEntity": [
+    "bundle",
+    "artifact"
+  ],
+  "signatureContent": [
+    "bundle",
+    "artifact"
+  ],
+  "key": [
+    "bundle"
+  ],
+  "MessageSignatureContent": {
+    "signature": [],
+    "messageDigest": [],
+    "artifact": [],
+    "hashAlgorithm": [],
+    "constructor": [
+      "messageSignature",
+      "artifact"
+    ],
+    "compareSignature": [
+      "signature"
+    ],
+    "compareDigest": [
+      "digest"
+    ],
+    "compareSignedDigest": [
+      "digest"
+    ],
+    "verifySignature": [
+      "key"
+    ]
+  },
+  "BaseError": {
+    "code": [],
+    "cause": [],
+    "constructor": [
+      "param"
+    ]
+  },
+  "VerificationError": {},
+  "PolicyError": {},
+  "CertificateChainVerifier": {
+    "untrustedCert": [],
+    "trustedCerts": [],
+    "localCerts": [],
+    "timestamp": [],
+    "purpose": [],
+    "constructor": [
+      "opts"
+    ],
+    "verify": [],
+    "sort": [],
+    "buildPaths": [
+      "certificate"
+    ],
+    "findIssuer": [
+      "certificate"
+    ],
+    "checkPath": [
+      "path"
+    ]
+  },
+  "verifySigningCertificateProfile": [
+    "leaf"
+  ],
+  "verifyCertificateChain": [
+    "timestamp",
+    "leaf",
+    "certificateAuthorities",
+    "purpose"
+  ],
+  "dedupeCertificates": [
+    "certs"
+  ],
+  "verifyPublicKey": [
+    "hint",
+    "timestamps",
+    "trustMaterial"
+  ],
+  "verifyCertificate": [
+    "leaf",
+    "timestamps",
+    "trustMaterial"
+  ],
+  "getSigner": [
+    "cert"
+  ],
+  "verifySCTs": [
+    "cert",
+    "issuer",
+    "ctlogs"
+  ],
+  "verifySubjectAlternativeName": [
+    "policyIdentity",
+    "signerIdentity"
+  ],
+  "verifyExtensions": [
+    "policyExtensions",
+    "param"
+  ],
+  "verifyOIDs": [
+    "policyOIDs",
+    "param"
+  ],
+  "isFulcioV2OID": [
+    "oid"
+  ],
+  "encodeUTF8String": [
+    "value"
+  ],
+  "oidEquals": [
+    "a",
+    "b"
+  ],
+  "getTSATimestamp": [
+    "timestamp",
+    "data",
+    "timestampAuthorities"
+  ],
+  "getTLogTimestamp": [
+    "entry"
+  ],
+  "verifyRFC3161Timestamp": [
+    "timestamp",
+    "data",
+    "timestampAuthorities"
+  ],
+  "verifyTimestampForCA": [
+    "timestamp",
+    "data",
+    "ca"
+  ],
+  "filterCAsBySerialAndIssuer": [
+    "timestampAuthorities",
+    "criteria"
+  ],
+  "LogCheckpoint": {
+    "origin": [],
+    "logSize": [],
+    "logHash": [],
+    "rest": [],
+    "constructor": [
+      "origin",
+      "logSize",
+      "logHash",
+      "rest"
+    ],
+    "fromString": [
+      "note"
+    ]
+  },
+  "verifyCheckpoint": [
+    "entry",
+    "tlogs"
+  ],
+  "verifySignedNote": [
+    "signedNote",
+    "tlogs"
+  ],
+  "SignedNote": {
+    "note": [],
+    "signatures": [],
+    "constructor": [
+      "note",
+      "signatures"
+    ],
+    "fromString": [
+      "envelope"
+    ]
+  },
+  "verifyDSSETLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyDSSETLogBodyV2": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyDSSE001TLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyDSSE002TLogBody": [
+    "spec",
+    "content",
+    "signingKey"
+  ],
+  "verifyHashedRekordTLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyHashedRekordTLogBodyV2": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyHashedrekord001TLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyHashedrekord002TLogBody": [
+    "spec",
+    "content",
+    "signingKey"
+  ],
+  "verifyTLogBody": [
+    "entry",
+    "sigContent",
+    "signingKey"
+  ],
+  "verifyTLogInclusion": [
+    "entry",
+    "tlogAuthorities"
+  ],
+  "isTLogEntryWithInclusionPromise": [
+    "entry"
+  ],
+  "isTLogEntryWithInclusionProof": [
+    "entry"
+  ],
+  "verifyIntotoTLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "verifyIntoto002TLogBody": [
+    "tlogEntry",
+    "content",
+    "signingKey"
+  ],
+  "base64Decode": [
+    "str"
+  ],
+  "verifyTLogKey": [
+    "entryKey",
+    "signingKey"
+  ],
+  "compareKey": [
+    "entryKey",
+    "signingKey"
+  ],
+  "rekorV1KeyToDER": [
+    "value"
+  ],
+  "rekorV2VerifierToDER": [
+    "verifier"
+  ],
+  "verifyMerkleInclusion": [
+    "entry",
+    "checkpoint"
+  ],
+  "decompInclProof": [
+    "index",
+    "size"
+  ],
+  "chainInner": [
+    "seed",
+    "hashes",
+    "index"
+  ],
+  "chainBorderRight": [
+    "seed",
+    "hashes"
+  ],
+  "innerProofSize": [
+    "index",
+    "size"
+  ],
+  "onesCount": [
+    "num"
+  ],
+  "bitLength": [
+    "n"
+  ],
+  "hashChildren": [
+    "left",
+    "right"
+  ],
+  "hashLeaf": [
+    "leaf"
+  ],
+  "verifyTLogSET": [
+    "entry",
+    "tlogs"
+  ],
+  "toVerificationPayload": [
+    "entry"
+  ],
+  "filterCertAuthorities": [
+    "certAuthorities",
+    "timestamp"
+  ],
+  "filterTLogAuthorities": [
+    "tlogAuthorities",
+    "criteria"
+  ],
+  "toTrustMaterial": [
+    "root",
+    "keys"
+  ],
+  "createTLogAuthority": [
+    "tlogInstance"
+  ],
+  "createCertAuthority": [
+    "ca"
+  ],
+  "keyLocator": [
+    "keys"
+  ],
+  "Verifier": {
+    "trustMaterial": [],
+    "options": [],
+    "constructor": [
+      "trustMaterial",
+      "param"
+    ],
+    "verify": [
+      "entity",
+      "policy"
+    ],
+    "verifyLimits": [
+      "param"
+    ],
+    "verifyTimestamps": [
+      "entity"
+    ],
+    "verifySigningKey": [
+      "param",
+      "timestamps"
+    ],
+    "verifyTLogs": [
+      "param",
+      "signer"
+    ],
+    "verifySignature": [
+      "entity",
+      "signer"
+    ],
+    "verifyPolicy": [
+      "policy",
+      "identity"
+    ]
+  },
+  "containsDupes": [
+    "arr"
+  ]
+}
