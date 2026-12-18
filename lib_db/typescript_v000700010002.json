@@ -1,0 +1,7314 @@
+{
+  "API": {
+    "client": [],
+    "sourceFileCache": [],
+    "toPath": [],
+    "decoder": [],
+    "currentDirectory": [],
+    "caseSensitivity": [],
+    "initialized": [],
+    "initializing": [],
+    "activeSnapshots": [],
+    "activeBuildOrchestrators": [],
+    "activeSourceFileLeases": [],
+    "printer": [],
+    "debug": [],
+    "constructor": [
+      "param"
+    ],
+    "getSymbol": [],
+    "fetchDeclarationSymbol": [],
+    "fromLSPConnection": [],
+    "batch": [
+      "param"
+    ],
+    "ensureInitialized": [],
+    "initializeWorker": [],
+    "getCurrentDirectory": [],
+    "getCanonicalFileName": [
+      "fileName"
+    ],
+    "getCaseSensitivity": [],
+    "getNewLine": [],
+    "createBuildOrchestrator": [],
+    "getDefaultFormatCodeSettings": [],
+    "getEffectiveTypeRoots": [],
+    "getTsBuildInfoEmitOutputFilePath": [],
+    "parseConfigFile": [],
+    "parseCommandLine": [],
+    "readConfigFile": [],
+    "parseConfigFileTextToJson": [],
+    "parseJsonConfigFileContent": [],
+    "createSourceFile": [],
+    "createSourceFileFromFile": [],
+    "retainSourceFile": [],
+    "retainSourceFileResponse": [
+      "data"
+    ],
+    "addSourceFileLease": [
+      "sourceFile",
+      "lease"
+    ],
+    "transpileModule": [],
+    "transpileModuleFromFile": [],
+    "transpileDeclaration": [],
+    "transpileDeclarationFromFile": [],
+    "createSnapshot": [],
+    "updateSnapshot": [],
+    "prepareCreateSnapshotParams": [
+      "params"
+    ],
+    "prepareLanguageServerSnapshotChanges": [
+      "changes"
+    ],
+    "createSnapshotUpdater": [
+      "getSnapshot"
+    ],
+    "getCurrentLanguageServerSnapshot": [],
+    "close": [],
+    "createModuleResolver": [],
+    "clearSourceFileCache": [],
+    "runWithTemporaryFileUpdate": [],
+    "getTimingInfo": [],
+    "resetTimingInfo": [],
+    "createProgram": []
+  },
+  "RetainedSourceFile": {
+    "sourceFile": [],
+    "lease": [],
+    "onDispose": [],
+    "disposed": [],
+    "disposePromise": [],
+    "create": [
+      "sourceFile",
+      "lease",
+      "onDispose"
+    ],
+    "constructor": [
+      "sourceFile",
+      "lease",
+      "onDispose"
+    ],
+    "dispose": [],
+    "disposeWorker": []
+  },
+  "DebugHandlers": {
+    "client": [],
+    "ensureInitialized": [],
+    "create": [
+      "client",
+      "ensureInitialized"
+    ],
+    "constructor": [
+      "client",
+      "ensureInitialized"
+    ],
+    "startCPUProfile": [],
+    "stopCPUProfile": [],
+    "saveHeapProfile": []
+  },
+  "Snapshot": {
+    "id": [],
+    "operation": [],
+    "projectMap": [],
+    "toPath": [],
+    "api": [],
+    "disposed": [],
+    "disposePromise": [],
+    "onDispose": [],
+    "snapshotRegistry": [],
+    "projectDataMap": [],
+    "updateSnapshot": [],
+    "client": [],
+    "create": [
+      "data",
+      "toPath",
+      "api",
+      "onDispose",
+      "updateSnapshot",
+      "baseSnapshot"
+    ],
+    "constructor": [
+      "data",
+      "toPath",
+      "api",
+      "onDispose",
+      "updateSnapshot",
+      "baseSnapshot"
+    ],
+    "getProjects": [],
+    "getConfiguredProject": [
+      "configFileName"
+    ],
+    "getProject": [
+      "projectId"
+    ],
+    "getProgram": [
+      "projectId"
+    ],
+    "update": [],
+    "getDefaultProjectForFile": [],
+    "dispose": [],
+    "disposeWorker": [],
+    "isDisposed": [],
+    "ensureNotDisposed": [],
+    "requireProject": [
+      "projectId"
+    ]
+  },
+  "ModuleResolver": {
+    "id": [],
+    "client": [],
+    "disposeCallback": [],
+    "disposed": [],
+    "create": [
+      "id",
+      "client",
+      "disposeCallback"
+    ],
+    "constructor": [
+      "id",
+      "client",
+      "disposeCallback"
+    ],
+    "resolveModuleName": [],
+    "resolveTypeReferenceDirective": [],
+    "dispose": [],
+    "ensureNotDisposed": []
+  },
+  "Project": {
+    "api": [],
+    "id": [],
+    "handle": [],
+    "configFileName": [],
+    "currentDirectory": [],
+    "dirty": [],
+    "parsedCommandLine": [],
+    "program": [],
+    "checker": [],
+    "languageService": [],
+    "create": [
+      "data",
+      "snapshotId",
+      "toPath",
+      "api",
+      "snapshotRegistry"
+    ],
+    "constructor": [
+      "data",
+      "snapshotId",
+      "toPath",
+      "api",
+      "snapshotRegistry"
+    ],
+    "dispose": []
+  },
+  "LanguageService": {
+    "snapshotId": [],
+    "project": [],
+    "objectRegistry": [],
+    "client": [],
+    "create": [
+      "snapshotId",
+      "project",
+      "objectRegistry"
+    ],
+    "constructor": [
+      "snapshotId",
+      "project",
+      "objectRegistry"
+    ],
+    "getImportAdderEdits": [],
+    "getImportEditsForSymbols": [],
+    "getReferencedSymbolsForNode": [],
+    "getSignatureUsage": [],
+    "getCompletionsAtPosition": [],
+    "formatNodeForInsertion": []
+  },
+  "Program": {
+    "snapshotId": [],
+    "id": [],
+    "project": [],
+    "toPath": [],
+    "decoder": [],
+    "sourceFileMetadataCache": [],
+    "ownedSnapshot": [],
+    "disposePromise": [],
+    "client": [],
+    "sourceFileCache": [],
+    "create": [
+      "snapshotId",
+      "project",
+      "toPath"
+    ],
+    "constructor": [
+      "snapshotId",
+      "project",
+      "toPath"
+    ],
+    "getCurrentDirectory": [],
+    "getCanonicalFileName": [
+      "fileName"
+    ],
+    "getNewLine": [],
+    "setOwnedSnapshot": [
+      "snapshot"
+    ],
+    "dispose": [],
+    "disposeWorker": [],
+    "getCompilerOptions": [],
+    "getRootFileNames": [],
+    "getProjectReferences": [],
+    "getStatistics": [],
+    "getSourceFile": [],
+    "getSourceFileByPath": [],
+    "getSourceFileWorker": [],
+    "getResolvedModule": [],
+    "getModeForUsageLocation": [],
+    "getModeForResolutionAtIndex": [],
+    "getResolvedModuleFromModuleSpecifier": [],
+    "getResolvedTypeReferenceDirective": [],
+    "getResolvedTypeReferenceDirectiveFromTypeReferenceDirective": [],
+    "getSourceFileNames": [],
+    "getSourceFileMetadata": [],
+    "getSourceFileMetadataByPath": [],
+    "fetchSourceFileMetadata": [],
+    "pathKeyForFileName": [
+      "fileName"
+    ],
+    "isSourceFileFromExternalLibrary": [],
+    "isSourceFileDefaultLibrary": [],
+    "getConfigFileNames": [],
+    "getConfigSourceFile": [],
+    "getSyntacticDiagnostics": [],
+    "getBindDiagnostics": [],
+    "getSemanticDiagnostics": [],
+    "getSuggestionDiagnostics": [],
+    "getDeclarationDiagnostics": [],
+    "getProgramDiagnostics": [],
+    "getGlobalDiagnostics": [],
+    "getConfigFileParsingDiagnostics": [],
+    "emit": [],
+    "emitToString": [],
+    "getJavaScriptEmit": [],
+    "getDeclarationEmit": [],
+    "getProject": []
+  },
+  "BuildOrchestrator": {
+    "client": [],
+    "id": [],
+    "disposed": [],
+    "disposePromise": [],
+    "onDispose": [],
+    "create": [
+      "client",
+      "orchestratorResponse",
+      "onDispose"
+    ],
+    "constructor": [
+      "client",
+      "orchestratorResponse",
+      "onDispose"
+    ],
+    "dispose": [],
+    "disposeWorker": [],
+    "build": [],
+    "buildReferences": [],
+    "clean": [],
+    "cleanReferences": [],
+    "isDisposed": [],
+    "ensureNotDisposed": []
+  },
+  "Checker": {
+    "getRootSymbols": [],
+    "getTypeArgumentsForResolvedSignature": [],
+    "getTypeOfAssignmentPattern": [],
+    "getSymbolsOfParameterPropertyDeclaration": [],
+    "isValidPropertyAccess": [],
+    "isOptionalParameter": [],
+    "snapshotId": [],
+    "project": [],
+    "objectRegistry": [],
+    "wellKnownSymbols": [],
+    "wellKnownSignatures": [],
+    "client": [],
+    "create": [
+      "snapshotId",
+      "project",
+      "objectRegistry"
+    ],
+    "constructor": [
+      "snapshotId",
+      "project",
+      "objectRegistry"
+    ],
+    "dispose": [],
+    "getMergedSymbol": [],
+    "getSymbolOfNode": [],
+    "getSymbolOfDeclaration": [],
+    "getParentOfSymbol": [],
+    "getSymbolAtLocation": [],
+    "getSymbolAtPosition": [],
+    "getSymbolOfSourceFile": [],
+    "getTypeOfSymbol": [],
+    "getDeclaredTypeOfSymbol": [],
+    "getNonMissingTypeOfSymbol": [],
+    "getReferencesToSymbolInFile": [],
+    "getTypeAtLocation": [],
+    "getSignaturesOfType": [],
+    "getResolvedSignature": [],
+    "getTypeAtPosition": [],
+    "resolveName": [],
+    "getSymbolsInScope": [],
+    "getResolvedSymbol": [],
+    "getContextualType": [],
+    "getContextualTypeForArgumentAtIndex": [],
+    "getAwaitedType": [],
+    "getBaseTypeOfLiteralType": [],
+    "getNonNullableType": [],
+    "getNullableType": [],
+    "getTypeFromTypeNode": [],
+    "getWidenedType": [],
+    "getParameterType": [],
+    "isArrayLikeType": [],
+    "isTypeAssignableTo": [],
+    "getShorthandAssignmentValueSymbol": [],
+    "getTypeOfSymbolAtLocation": [],
+    "getIntrinsicType": [],
+    "getAnyType": [],
+    "getStringType": [],
+    "getNumberType": [],
+    "getBooleanType": [],
+    "getVoidType": [],
+    "getUndefinedType": [],
+    "getNullType": [],
+    "getNeverType": [],
+    "getUnknownType": [],
+    "getBigIntType": [],
+    "getESSymbolType": [],
+    "getNonPrimitiveType": [],
+    "getFalseType": [],
+    "getTrueType": [],
+    "getStringLiteralType": [],
+    "getNumberLiteralType": [],
+    "getBigIntLiteralType": [],
+    "getJsxIntrinsicTagNamesAt": [],
+    "getPrivateIdentifierPropertyOfType": [],
+    "typeToTypeNode": [],
+    "signatureToSignatureDeclaration": [],
+    "symbolToEntityName": [],
+    "symbolToExpression": [],
+    "symbolToParameterDeclaration": [],
+    "symbolToTypeParameterDeclarations": [],
+    "typeParameterToDeclaration": [],
+    "indexInfoToIndexSignatureDeclaration": [],
+    "typePredicateToString": [],
+    "signatureToString": [],
+    "symbolToString": [],
+    "typeToString": [],
+    "isContextSensitive": [],
+    "isArrayType": [],
+    "isTupleType": [],
+    "isTupleTypeTarget": [],
+    "isReadonlySymbol": [],
+    "isImplementationOfOverload": [],
+    "getPropertySymbolOfDestructuringAssignment": [],
+    "getAmbientModules": [],
+    "getReturnTypeOfSignature": [],
+    "getRestTypeOfSignature": [],
+    "getTypePredicateOfSignature": [],
+    "getBaseTypes": [],
+    "getApparentType": [],
+    "getReducedType": [],
+    "getPropertiesOfType": [],
+    "getIndexInfosOfType": [],
+    "getIndexInfoOfType": [],
+    "getIndexTypeOfType": [],
+    "getTypeOfPropertyOfType": [],
+    "getConstraintOfTypeParameter": [],
+    "getDefaultFromTypeParameter": [],
+    "getBaseConstraintOfType": [],
+    "getPropertyOfType": [],
+    "getConstantValue": [],
+    "getSignatureFromDeclaration": [],
+    "getExportSpecifierLocalTargetSymbol": [],
+    "getAliasedSymbol": [],
+    "getSymbolFlags": [],
+    "getFullyQualifiedName": [],
+    "getImmediateAliasedSymbol": [],
+    "getTargetSymbol": [],
+    "getExportSymbolOfSymbol": [],
+    "getWellKnownSymbols": [],
+    "isUnknownSymbol": [],
+    "isUndefinedSymbol": [],
+    "isArgumentsSymbol": [],
+    "getWellKnownSignatures": [],
+    "isUnknownSignature": [],
+    "getExportsOfModule": [],
+    "getMemberInModuleExports": [],
+    "getJsDocTagsOfSymbol": [],
+    "getDocumentationCommentOfSymbol": [],
+    "getTypeArguments": []
+  },
+  "Printer": {
+    "client": [],
+    "create": [
+      "client"
+    ],
+    "constructor": [
+      "client"
+    ],
+    "printNode": [],
+    "printFile": [],
+    "createEmitContext": []
+  },
+  "NodeHandle": {
+    "canonicalProject": [],
+    "fileOwner": [],
+    "index": [],
+    "kind": [],
+    "sourceFileId": [],
+    "path": [],
+    "create": [
+      "handle",
+      "canonicalProject",
+      "fileOwner"
+    ],
+    "constructor": [
+      "handle",
+      "canonicalProject",
+      "fileOwner"
+    ],
+    "resolve": [],
+    "resolveInFile": [
+      "sourceFile"
+    ],
+    "fetchOwnerFile": []
+  },
+  "Symbol": {
+    "storage": [],
+    "id": [],
+    "escapedName": [],
+    "name": [],
+    "flags": [],
+    "checkFlags": [],
+    "reference": [],
+    "declarationHandles": [],
+    "valueDeclarationHandle": [],
+    "declarationsCache": [],
+    "valueDeclarationCache": [],
+    "parent": [],
+    "exportSymbol": [],
+    "membersCache": [],
+    "exportsCache": [],
+    "create": [
+      "data",
+      "storage"
+    ],
+    "constructor": [
+      "data",
+      "storage"
+    ],
+    "declarations": [],
+    "valueDeclaration": [],
+    "createDeclarationHandle": [
+      "handle"
+    ],
+    "getParent": [],
+    "getMembers": [],
+    "getExports": [],
+    "fetchSymbolTable": [],
+    "getExportSymbol": [],
+    "getJsDocTags": [],
+    "getDocumentationComment": [],
+    "fetchSymbol": [],
+    "fetchSymbols": [],
+    "internFileSymbol": [
+      "fileOwner",
+      "data"
+    ]
+  },
+  "Signature": {
+    "flags": [],
+    "objectRegistry": [],
+    "id": [],
+    "project": [],
+    "declarationHandle": [],
+    "declarationCache": [],
+    "typeParameters": [],
+    "parameters": [],
+    "thisParameter": [],
+    "target": [],
+    "returnType": [],
+    "typeArguments": [],
+    "create": [
+      "data",
+      "project",
+      "objectRegistry"
+    ],
+    "constructor": [
+      "data",
+      "project",
+      "objectRegistry"
+    ],
+    "declaration": [],
+    "getTypeParameters": [],
+    "getTypeArguments": [],
+    "getParameters": [],
+    "getThisParameter": [],
+    "getTarget": [],
+    "getReturnType": [],
+    "getTypeParameterAtPosition": [],
+    "hasRestParameter": [],
+    "isConstruct": [],
+    "isAbstract": []
+  },
+  "registerModuleResolutionCallback": [
+    "client",
+    "callback",
+    "getSnapshot"
+  ],
+  "prepareOptions": [
+    "options"
+  ],
+  "update": [
+    "updated",
+    "original"
+  ],
+  "isRemoteNode": [
+    "node"
+  ],
+  "getRemoteSourceFile": [
+    "node"
+  ],
+  "getNodeAPI": [
+    "node"
+  ],
+  "getSymbol": [
+    "node"
+  ],
+  "SnapshotObjectRegistry": {
+    "symbols": [],
+    "nodeHandles": [],
+    "projectRegistries": [],
+    "snapshotId": [],
+    "disposed": [],
+    "constructor": [
+      "snapshotId"
+    ],
+    "addProjectRegistry": [
+      "registry"
+    ],
+    "getOrCreateSymbol": [
+      "data"
+    ],
+    "getSymbol": [
+      "id"
+    ],
+    "getOrCreateNodeHandle": [
+      "handle",
+      "project"
+    ],
+    "clear": []
+  },
+  "ProjectObjectRegistry": {
+    "snapshotId": [],
+    "project": [],
+    "snapshotRegistry": [],
+    "types": [],
+    "conditionalRoots": [],
+    "signatures": [],
+    "disposed": [],
+    "client": [],
+    "sourceFileCache": [],
+    "constructor": [
+      "snapshotId",
+      "project",
+      "snapshotRegistry"
+    ],
+    "getOrCreateSymbol": [
+      "data"
+    ],
+    "getCachedSymbol": [
+      "reference"
+    ],
+    "getOrCreateType": [
+      "data"
+    ],
+    "getType": [
+      "id"
+    ],
+    "createNodeHandle": [
+      "handle"
+    ],
+    "getOrCreateSignature": [
+      "data"
+    ],
+    "getSignature": [
+      "id"
+    ],
+    "clear": [],
+    "ensureNotDisposed": [],
+    "fetchConditionalRoot": [],
+    "fetchOptionalType": [],
+    "fetchType": [],
+    "fetchSymbol": [],
+    "fetchSignature": [],
+    "fetchTypes": [],
+    "fetchSymbols": [],
+    "fetchSymbolsFromServer": [],
+    "fetchBaseTypes": [],
+    "fetchPropertiesOfType": [],
+    "fetchApparentPropertiesOfType": [],
+    "fetchPropertyOfType": [],
+    "fetchSignaturesOfType": [],
+    "fetchIndexInfosOfType": [],
+    "fetchTypeParameterAtPosition": []
+  },
+  "toEmitOutput": [
+    "response"
+  ],
+  "encodeNumberLiteralValue": [
+    "value"
+  ],
+  "isNodeLocation": [
+    "location"
+  ],
+  "ConditionalTypeRootObject": {
+    "node": [],
+    "checkType": [],
+    "extendsType": [],
+    "isDistributive": [],
+    "inferTypeParameters": [],
+    "outerTypeParameters": [],
+    "alias": [],
+    "constructor": [
+      "data",
+      "node",
+      "registry"
+    ]
+  },
+  "TypeObject": {
+    "conditionalRootNode": [],
+    "objectRegistry": [],
+    "id": [],
+    "flags": [],
+    "objectFlags": [],
+    "symbol": [],
+    "value": [],
+    "intrinsicName": [],
+    "escapedName": [],
+    "isThisType": [],
+    "freshType": [],
+    "regularType": [],
+    "origin": [],
+    "target": [],
+    "tupleType": [],
+    "typeParameters": [],
+    "outerTypeParameters": [],
+    "localTypeParameters": [],
+    "thisType": [],
+    "aliasTypeArguments": [],
+    "aliasSymbol": [],
+    "elementFlags": [],
+    "fixedLength": [],
+    "readonly": [],
+    "labeledElementDeclarations": [],
+    "texts": [],
+    "objectType": [],
+    "indexType": [],
+    "checkType": [],
+    "extendsType": [],
+    "baseType": [],
+    "substConstraint": [],
+    "typeParameter": [],
+    "constraintType": [],
+    "nameType": [],
+    "templateType": [],
+    "trueType": [],
+    "falseType": [],
+    "constraint": [],
+    "default": [],
+    "nonNullableType": [],
+    "apparentType": [],
+    "reducedType": [],
+    "properties": [],
+    "apparentProperties": [],
+    "callSignatures": [],
+    "constructSignatures": [],
+    "indexInfos": [],
+    "baseTypes": [],
+    "types": [],
+    "stringIndexType": [],
+    "numberIndexType": [],
+    "constructor": [
+      "data",
+      "objectRegistry"
+    ],
+    "getSymbol": [],
+    "getProperties": [],
+    "getProperty": [],
+    "getApparentProperties": [],
+    "getCallSignatures": [],
+    "getConstructSignatures": [],
+    "getNonNullableType": [],
+    "getStringIndexType": [],
+    "getStringIndexTypeWorker": [],
+    "getNumberIndexType": [],
+    "getNumberIndexTypeWorker": [],
+    "getApparentType": [],
+    "getReducedType": [],
+    "getIndexInfos": [],
+    "getAliasSymbol": [],
+    "getTarget": [],
+    "getFreshType": [],
+    "getRegularType": [],
+    "getOrigin": [],
+    "getTypes": [],
+    "getTypeParameters": [],
+    "getOuterTypeParameters": [],
+    "getLocalTypeParameters": [],
+    "getThisType": [],
+    "getAliasTypeArguments": [],
+    "getTypeParameter": [],
+    "getConstraintType": [],
+    "getNameType": [],
+    "getTemplateType": [],
+    "getObjectType": [],
+    "getIndexType": [],
+    "getRoot": [],
+    "getCheckType": [],
+    "getExtendsType": [],
+    "getBaseType": [],
+    "getConstraint": [],
+    "getDefault": [],
+    "getTrueType": [],
+    "getFalseType": [],
+    "getBaseTypes": [],
+    "isClassOrInterface": [],
+    "isUnionType": [],
+    "isIntersectionType": [],
+    "isObjectType": [],
+    "isIntrinsicType": [],
+    "isErrorType": [],
+    "isLiteralType": [],
+    "isStringLiteralType": [],
+    "isNumberLiteralType": [],
+    "isBigIntLiteralType": [],
+    "isBooleanLiteralType": [],
+    "isUniqueESSymbolType": [],
+    "isTypeReference": [],
+    "isTupleType": [],
+    "isTupleTypeTarget": [],
+    "isIndexType": [],
+    "isIndexedAccessType": [],
+    "isConditionalType": [],
+    "isSubstitutionType": [],
+    "isTemplateLiteralType": [],
+    "isStringMappingType": [],
+    "isTypeParameter": [],
+    "isMappedType": []
+  },
+  "isUnionType": [
+    "type"
+  ],
+  "isIntersectionType": [
+    "type"
+  ],
+  "isObjectType": [
+    "type"
+  ],
+  "isClassOrInterfaceType": [
+    "type"
+  ],
+  "isIntrinsicType": [
+    "type"
+  ],
+  "isErrorType": [
+    "type"
+  ],
+  "isLiteralType": [
+    "type"
+  ],
+  "isStringLiteralType": [
+    "type"
+  ],
+  "isNumberLiteralType": [
+    "type"
+  ],
+  "isBigIntLiteralType": [
+    "type"
+  ],
+  "isBooleanLiteralType": [
+    "type"
+  ],
+  "isUniqueESSymbolType": [
+    "type"
+  ],
+  "isTypeReference": [
+    "type"
+  ],
+  "isTupleType": [
+    "type"
+  ],
+  "isTupleTypeTarget": [
+    "type"
+  ],
+  "isIndexType": [
+    "type"
+  ],
+  "isIndexedAccessType": [
+    "type"
+  ],
+  "isConditionalType": [
+    "type"
+  ],
+  "isSubstitutionType": [
+    "type"
+  ],
+  "isTemplateLiteralType": [
+    "type"
+  ],
+  "isStringMappingType": [
+    "type"
+  ],
+  "isTypeParameter": [
+    "type"
+  ],
+  "RpcClient": {
+    "socket": [],
+    "process": [],
+    "connection": [],
+    "jsonrpc": [],
+    "options": [],
+    "connected": [],
+    "closed": [],
+    "connecting": [],
+    "timing": [],
+    "timingDump": [],
+    "closing": [],
+    "batchedRequests": [],
+    "nextBatch": [],
+    "constructor": [
+      "options"
+    ],
+    "connect": [],
+    "connectWorker": [],
+    "connectViaSpawn": [
+      "options"
+    ],
+    "connectViaSocket": [
+      "options"
+    ],
+    "registerFSCallbacks": [
+      "connection",
+      "fs",
+      "configuration"
+    ],
+    "requestType": [
+      "method"
+    ],
+    "sendRequestWithTiming": [
+      "requestType",
+      "params"
+    ],
+    "registerCallback": [
+      "name",
+      "callback"
+    ],
+    "doBatch": [],
+    "scheduleImmediateBatch": [],
+    "batchContext": [],
+    "apiRequest": [
+      "method",
+      "params"
+    ],
+    "apiRequestBinary": [
+      "method",
+      "params"
+    ],
+    "getTimingCollector": [],
+    "getTimingInfo": [],
+    "resetTimingInfo": [],
+    "fetchServerTiming": [],
+    "close": [],
+    "closeWorker": []
+  },
+  "createClient": [
+    "options"
+  ],
+  "MessageBuffer": {
+    "emptyBuffer": [],
+    "constructor": [
+      "param"
+    ],
+    "fromString": [
+      "value",
+      "encoding"
+    ],
+    "toString": [
+      "value",
+      "encoding"
+    ],
+    "asNative": [
+      "buffer",
+      "length"
+    ],
+    "allocNative": [
+      "length"
+    ]
+  },
+  "listen": [
+    "stream",
+    "event",
+    "listener"
+  ],
+  "installRuntime": [],
+  "createStreamConnection": [
+    "readable",
+    "writable"
+  ],
+  "callback": [
+    "error"
+  ],
+  "TransportClient": {
+    "encoder": [],
+    "timing": [],
+    "transport": [],
+    "maxResponseBytesPerPage": [],
+    "constructor": [
+      "transport",
+      "collectTiming",
+      "maxResponseBytesPerPage"
+    ],
+    "apiRequest": [
+      "method",
+      "params"
+    ],
+    "registerCallback": [
+      "name",
+      "callback"
+    ],
+    "batchRequests": [
+      "requests"
+    ],
+    "echo": [
+      "payload"
+    ],
+    "echoBinary": [
+      "payload"
+    ],
+    "apiRequestBinary": [
+      "method",
+      "params"
+    ],
+    "getTimingCollector": [],
+    "getTimingInfo": [],
+    "resetTimingInfo": [],
+    "close": [],
+    "recordTiming": [
+      "method",
+      "start"
+    ]
+  },
+  "createTransportClient": [
+    "options"
+  ],
+  "isPromiseLike": [
+    "value"
+  ],
+  "diagnosticCategoryName": [
+    "category"
+  ],
+  "getCategoryFormat": [
+    "category"
+  ],
+  "formatColorAndReset": [
+    "text",
+    "formatStyle"
+  ],
+  "diagnosticPrefix": [
+    "diagnostic"
+  ],
+  "flattenDiagnosticMessage": [
+    "diagnostic",
+    "newLine",
+    "param"
+  ],
+  "relativeFileName": [
+    "fileName",
+    "host"
+  ],
+  "formatLocation": [
+    "diagnostic",
+    "host"
+  ],
+  "formatCodeSpan": [
+    "diagnostic",
+    "lineIndent",
+    "squiggleColor",
+    "host"
+  ],
+  "formatDiagnostics": [
+    "diagnostics",
+    "host"
+  ],
+  "formatDiagnosticsWithColorAndContext": [
+    "diagnostics",
+    "host"
+  ],
+  "sortAndDeduplicateDiagnostics": [
+    "diagnostics"
+  ],
+  "compareValues": [
+    "a",
+    "b"
+  ],
+  "compareDiagnostics": [
+    "a",
+    "b"
+  ],
+  "compareMessageChainSize": [
+    "a",
+    "b"
+  ],
+  "compareDiagnosticLists": [
+    "a",
+    "b"
+  ],
+  "createFileSystem": [
+    "files",
+    "param"
+  ],
+  "createFileSystemWithLib": [
+    "files",
+    "param"
+  ],
+  "createFileSystemLayer": [
+    "files",
+    "param"
+  ],
+  "createFileSystemFromSnapshot": [
+    "snapshot",
+    "fileSystem"
+  ],
+  "createRequestFileSystem": [
+    "kind",
+    "files",
+    "options"
+  ],
+  "configureFileSystemCallbacks": [
+    "fs"
+  ],
+  "encodeFileSystemCallbackResult": [
+    "name",
+    "result"
+  ],
+  "isStringArray": [
+    "value"
+  ],
+  "getServerFSSentinelName": [
+    "sentinel"
+  ],
+  "getNodeDataType": [
+    "kind"
+  ],
+  "getNodeCommonData": [
+    "node"
+  ],
+  "StringTable": {
+    "parts": [],
+    "byteLen": [],
+    "offsets": [],
+    "constructor": [],
+    "add": [
+      "text"
+    ],
+    "encode": [],
+    "stringByteLength": [],
+    "offsetsCount": []
+  },
+  "getChildrenPropertyMask": [
+    "node"
+  ],
+  "isChildPresent": [
+    "v"
+  ],
+  "recordNodeStrings": [
+    "node",
+    "strs"
+  ],
+  "encodeFileReferences": [
+    "refs",
+    "writer"
+  ],
+  "recordExtendedData": [
+    "node",
+    "strs",
+    "extendedData",
+    "structuredWriter"
+  ],
+  "getNodeData": [
+    "node",
+    "strs",
+    "extendedData",
+    "structuredWriter"
+  ],
+  "getChildPropertiesForNode": [
+    "node"
+  ],
+  "isNodeArray": [
+    "array"
+  ],
+  "encodeSourceFile": [
+    "sourceFile"
+  ],
+  "encodeNode": [
+    "node",
+    "onNodeEncoded"
+  ],
+  "visitNode": [
+    "node",
+    "visitor",
+    "test"
+  ],
+  "visitNodeList": [
+    "list"
+  ],
+  "visitChildren": [
+    "node"
+  ],
+  "sourceFileResponseToUint8Array": [
+    "response"
+  ],
+  "MsgpackWriter": {
+    "buf": [],
+    "view": [],
+    "pos": [],
+    "constructor": [
+      "param"
+    ],
+    "ensure": [
+      "n"
+    ],
+    "writeArrayHeader": [
+      "length"
+    ],
+    "writeUint": [
+      "value"
+    ],
+    "writeString": [
+      "str"
+    ],
+    "writeBool": [
+      "value"
+    ],
+    "finish": []
+  },
+  "MsgpackReader": {
+    "buf": [],
+    "view": [],
+    "pos": [],
+    "constructor": [
+      "data",
+      "param"
+    ],
+    "readArrayHeader": [],
+    "readUint": [],
+    "readString": [],
+    "readBool": []
+  },
+  "binHeaderSize": [
+    "len"
+  ],
+  "writeBinHeader": [
+    "buf",
+    "off",
+    "len"
+  ],
+  "RemoteSourceFile": {
+    "api": [],
+    "symbolCache": [],
+    "nodes": [],
+    "_offsetNodes": [],
+    "_offsetStringTableOffsets": [],
+    "_offsetStringTable": [],
+    "_offsetExtendedData": [],
+    "_offsetStructuredData": [],
+    "_decoder": [],
+    "_timing": [],
+    "_lineStarts": [],
+    "_cachedText": [],
+    "_cachedReferencedFiles": [],
+    "_cachedTypeReferenceDirectives": [],
+    "_cachedLibReferenceDirectives": [],
+    "_cachedImports": [],
+    "_cachedModuleAugmentations": [],
+    "_cachedAmbientModuleNames": [],
+    "_cachedSpanMap": [],
+    "_spanMapRead": [],
+    "_cachedSupplementalSourceFileNames": [],
+    "_cachedDiagnosticDirectives": [],
+    "_diagnosticDirectivesRead": [],
+    "_handleFileKey": [],
+    "constructor": [
+      "data",
+      "decoder",
+      "timing",
+      "api"
+    ],
+    "contentHash": [],
+    "parseOptionsKey": [],
+    "nodeId": [],
+    "hasServerIdentity": [],
+    "handleFileKey": [],
+    "readFileReferences": [
+      "structuredDataOffset"
+    ],
+    "readNodeIndexArray": [
+      "structuredDataOffset"
+    ],
+    "readStringArray": [
+      "structuredDataOffset"
+    ],
+    "getOrCreateNodeAtIndex": [
+      "index"
+    ],
+    "extendedDataOffset": [],
+    "getFileName": [
+      "stringIndex"
+    ],
+    "getPathKey": [
+      "stringIndex"
+    ],
+    "readFileNameArray": [
+      "structuredDataOffset"
+    ],
+    "fileName": [],
+    "path": [],
+    "languageVariant": [],
+    "scriptKind": [],
+    "referencedFiles": [],
+    "typeReferenceDirectives": [],
+    "libReferenceDirectives": [],
+    "imports": [],
+    "moduleAugmentations": [],
+    "ambientModuleNames": [],
+    "externalModuleIndicator": [],
+    "commonJsModuleIndicator": [],
+    "originalText": [],
+    "spanMap": [],
+    "supplementalSourceFileNames": [],
+    "canonicalSourceFileName": [],
+    "contentMapper": [],
+    "virtualFileName": [],
+    "diagnosticDirectives": [],
+    "isDeclarationFile": [],
+    "text": [],
+    "getLineStarts": [],
+    "getLineAndCharacterOfPosition": [
+      "position"
+    ],
+    "getPositionOfLineAndCharacter": [
+      "line",
+      "character"
+    ]
+  },
+  "RemoteNodeList": {
+    "parent": [],
+    "transformFlags": [],
+    "view": [],
+    "index": [],
+    "_byteIndex": [],
+    "_cursorIndex": [],
+    "_cursorNodeIndex": [],
+    "pos": [],
+    "end": [],
+    "next": [],
+    "firstNodeIndex": [],
+    "data": [],
+    "hasTrailingComma": [],
+    "sourceFile": [],
+    "constructor": [
+      "view",
+      "index",
+      "parent",
+      "sourceFile",
+      "offsetNodes"
+    ],
+    "forEachNode": [
+      "visitNode"
+    ],
+    "at": [
+      "index"
+    ],
+    "getOrCreateChildAtNodeIndex": [
+      "index"
+    ],
+    "__print": []
+  },
+  "RemoteNode": {
+    "NODE_LEN": [],
+    "sourceFile": [],
+    "_sourceFile": [],
+    "id": [],
+    "constructor": [
+      "view",
+      "index",
+      "parent",
+      "sourceFile",
+      "offsetNodes"
+    ],
+    "forEachChild": [
+      "visitNode",
+      "visitList"
+    ],
+    "childrenIter": [],
+    "jsDoc": [],
+    "getSourceFile": [],
+    "getStart": [
+      "sourceFile",
+      "includeJsDocComment"
+    ],
+    "getFullStart": [],
+    "getEnd": [],
+    "getWidth": [
+      "sourceFile"
+    ],
+    "getFullWidth": [],
+    "getLeadingTriviaWidth": [
+      "sourceFile"
+    ],
+    "getFullText": [
+      "sourceFile"
+    ],
+    "getText": [
+      "sourceFile"
+    ],
+    "getChildCount": [
+      "sourceFile"
+    ],
+    "getChildAt": [
+      "index",
+      "sourceFile"
+    ],
+    "getChildren": [
+      "sourceFile"
+    ],
+    "getFirstToken": [
+      "sourceFile"
+    ],
+    "getLastToken": [
+      "sourceFile"
+    ],
+    "getString": [
+      "index"
+    ],
+    "getOrCreateChildAtNodeIndex": [
+      "index"
+    ],
+    "hasChildren": [],
+    "getNamedChild": [
+      "propertyName"
+    ],
+    "getChildAtOrder": [
+      "order"
+    ],
+    "__print": [],
+    "__printChildren": [],
+    "__printSubtree": [],
+    "containsOnlyTriviaWhiteSpaces": [],
+    "isArrayType": [],
+    "isBracketed": [],
+    "isExportEquals": [],
+    "isNameFirst": [],
+    "isTypeOf": [],
+    "isTypeOnly": [],
+    "multiLine": [],
+    "keyword": [],
+    "keywordToken": [],
+    "operator": [],
+    "phaseModifier": [],
+    "token": [],
+    "templateFlags": [],
+    "tokenFlags": [],
+    "argument": [],
+    "argumentExpression": [],
+    "arguments": [],
+    "assertsModifier": [],
+    "asteriskToken": [],
+    "attributes": [],
+    "awaitModifier": [],
+    "block": [],
+    "body": [],
+    "caseBlock": [],
+    "catchClause": [],
+    "checkType": [],
+    "children": [],
+    "className": [],
+    "clauses": [],
+    "closingElement": [],
+    "closingFragment": [],
+    "colonToken": [],
+    "comment": [],
+    "condition": [],
+    "constraint": [],
+    "declarationList": [],
+    "declarations": [],
+    "defaultType": [],
+    "dotDotDotToken": [],
+    "elements": [],
+    "elementType": [],
+    "elseStatement": [],
+    "endOfFileToken": [],
+    "equalsGreaterThanToken": [],
+    "equalsToken": [],
+    "exclamationToken": [],
+    "exportClause": [],
+    "expression": [],
+    "exprName": [],
+    "extendsType": [],
+    "falseType": [],
+    "finallyBlock": [],
+    "head": [],
+    "heritageClauses": [],
+    "importClause": [],
+    "incrementor": [],
+    "indexType": [],
+    "initializer": [],
+    "jsdocPropertyTags": [],
+    "label": [],
+    "left": [],
+    "literal": [],
+    "members": [],
+    "modifiers": [],
+    "moduleReference": [],
+    "moduleSpecifier": [],
+    "name": [],
+    "namedBindings": [],
+    "nameExpression": [],
+    "namespace": [],
+    "nameType": [],
+    "objectAssignmentInitializer": [],
+    "objectType": [],
+    "openingElement": [],
+    "openingFragment": [],
+    "operand": [],
+    "operatorToken": [],
+    "parameterName": [],
+    "parameters": [],
+    "postfixToken": [],
+    "properties": [],
+    "propertyName": [],
+    "qualifier": [],
+    "questionDotToken": [],
+    "questionToken": [],
+    "readonlyToken": [],
+    "right": [],
+    "statement": [],
+    "statements": [],
+    "tag": [],
+    "tagName": [],
+    "tags": [],
+    "template": [],
+    "templateSpans": [],
+    "thenStatement": [],
+    "thisArg": [],
+    "trueType": [],
+    "tryBlock": [],
+    "tupleNameSource": [],
+    "type": [],
+    "typeArguments": [],
+    "typeExpression": [],
+    "typeName": [],
+    "typeParameter": [],
+    "typeParameters": [],
+    "types": [],
+    "value": [],
+    "variableDeclaration": [],
+    "whenFalse": [],
+    "whenTrue": [],
+    "text": [],
+    "rawText": [],
+    "getModifiers": [],
+    "flags": [],
+    "modifierFlags": []
+  },
+  "RemoteNodeBase": {
+    "parent": [],
+    "view": [],
+    "index": [],
+    "_byteIndex": [],
+    "constructor": [
+      "view",
+      "index",
+      "parent",
+      "byteIndex"
+    ],
+    "kind": [],
+    "pos": [],
+    "end": [],
+    "next": [],
+    "parentIndex": [],
+    "data": [],
+    "dataType": [],
+    "childMask": [],
+    "getFileText": [
+      "start",
+      "end"
+    ],
+    "sourceFile": []
+  },
+  "readSourceFileHash": [
+    "data"
+  ],
+  "readParseOptionsKey": [
+    "data"
+  ],
+  "readSourceFileLease": [
+    "data"
+  ],
+  "readSourceFileNodeId": [
+    "data"
+  ],
+  "hex8": [
+    "n"
+  ],
+  "computeLineOfPosition": [
+    "lineStarts",
+    "position"
+  ],
+  "findDescendant": [
+    "root",
+    "pos",
+    "end",
+    "kind"
+  ],
+  "parseNodeHandleFromCompiler": [
+    "handle"
+  ],
+  "decodeNode": [
+    "data"
+  ],
+  "sourceFileDescriptor": [
+    "sourceFile"
+  ],
+  "getRemoteNodeLocation": [
+    "node"
+  ],
+  "getNodeId": [
+    "node"
+  ],
+  "getNodeRequestHandle": [
+    "node"
+  ],
+  "Wtf8Decoder": {
+    "decode": [
+      "input",
+      "options"
+    ]
+  },
+  "isWtf8Surrogate": [
+    "bytes",
+    "index"
+  ],
+  "getSurrogateCodeUnit": [
+    "bytes",
+    "index"
+  ],
+  "hasSurrogateLeadByte": [
+    "bytes"
+  ],
+  "hasReplacementCharacter": [
+    "bytes"
+  ],
+  "toUint8Array": [
+    "input"
+  ],
+  "encodeWtf8": [
+    "text"
+  ],
+  "nodeProcess": [],
+  "getDefaultExePath": [],
+  "isSpawnOptions": [
+    "options"
+  ],
+  "isTransportOptions": [
+    "options"
+  ],
+  "resolveExePath": [
+    "options"
+  ],
+  "getAPIProcessArgs": [
+    "options",
+    "async"
+  ],
+  "inferUseCaseSensitiveFileNames": [],
+  "isAnyDirectorySeparator": [
+    "charCode"
+  ],
+  "isVolumeCharacter": [
+    "charCode"
+  ],
+  "getFileUrlVolumeSeparatorEnd": [
+    "url",
+    "start"
+  ],
+  "getRootLength": [
+    "path"
+  ],
+  "getEncodedRootLength": [
+    "path"
+  ],
+  "getPathComponents": [
+    "path"
+  ],
+  "pathComponents": [
+    "path",
+    "rootLength"
+  ],
+  "lastOrUndefined": [
+    "array"
+  ],
+  "hasTrailingDirectorySeparator": [
+    "path"
+  ],
+  "removeTrailingDirectorySeparator": [
+    "path"
+  ],
+  "ensureTrailingDirectorySeparator": [
+    "path"
+  ],
+  "normalizeSlashes": [
+    "path"
+  ],
+  "combinePaths": [
+    "path",
+    "param"
+  ],
+  "simpleNormalizePath": [
+    "path"
+  ],
+  "getNormalizedAbsolutePath": [
+    "path",
+    "currentDirectory"
+  ],
+  "normalizePath": [
+    "path"
+  ],
+  "isRootedDiskPath": [
+    "path"
+  ],
+  "convertToRelativePath": [
+    "absoluteOrRelativePath",
+    "basePath",
+    "getCanonicalFileName"
+  ],
+  "pathFromComponents": [
+    "components"
+  ],
+  "pathKey": [
+    "path",
+    "caseSensitivity"
+  ],
+  "tryPathKeyFromCanonical": [
+    "path"
+  ],
+  "toRootedPath": [
+    "path",
+    "currentDirectory"
+  ],
+  "rootedPathFromNormalized": [
+    "path"
+  ],
+  "tryRootedPathFromNormalized": [
+    "path"
+  ],
+  "hasRootedURLSuffix": [
+    "path"
+  ],
+  "hasURLRoot": [
+    "path"
+  ],
+  "hasRelativePathSegment": [
+    "path",
+    "start"
+  ],
+  "toRootedFilePath": [
+    "fileName",
+    "currentDirectory"
+  ],
+  "toRootedDirectoryPath": [
+    "directory",
+    "currentDirectory"
+  ],
+  "rootedFilePathFromPath": [
+    "path"
+  ],
+  "rootedDirectoryPathFromPath": [
+    "path"
+  ],
+  "canonicalize": [
+    "text",
+    "caseSensitivity"
+  ],
+  "isCaseSensitive": [
+    "caseSensitivity"
+  ],
+  "isCaseInsensitive": [
+    "caseSensitivity"
+  ],
+  "toLowerCasePerCodePoint": [
+    "text"
+  ],
+  "toFileNameLowerCase": [
+    "fileName"
+  ],
+  "isBundled": [
+    "path"
+  ],
+  "isDynamicFileName": [
+    "fileName"
+  ],
+  "splitVolumePath": [
+    "path"
+  ],
+  "splitVolumePathPreservingCase": [
+    "path"
+  ],
+  "extraEscape": [
+    "s"
+  ],
+  "fileNameToDocumentURI": [
+    "fileName"
+  ],
+  "documentURIToFileName": [
+    "uri"
+  ],
+  "encodeDynamicURIPath": [
+    "path",
+    "param"
+  ],
+  "encodeDynamicURIPathWithSuffix": [
+    "path",
+    "suffix"
+  ],
+  "dynamicURIPathNeedsEncoding": [
+    "path"
+  ],
+  "dynamicURIPathSegmentNeedsEncoding": [
+    "segment"
+  ],
+  "encodeDynamicURIPathSegment": [
+    "segment",
+    "preserveExtension"
+  ],
+  "forceEncodeDynamicURIPathSegment": [
+    "segment",
+    "preserveExtension"
+  ],
+  "forceEncodeDynamicURIPathSegmentWithSuffix": [
+    "segment",
+    "suffix"
+  ],
+  "splitDynamicURIFileExtension": [
+    "segment"
+  ],
+  "getDynamicURIFileExtension": [
+    "segment"
+  ],
+  "decodeDynamicURIPath": [
+    "path"
+  ],
+  "decodeDynamicURIPathSegment": [
+    "segment"
+  ],
+  "encodeDynamicURINoPath": [
+    "suffix"
+  ],
+  "decodeDynamicURINoPath": [
+    "path"
+  ],
+  "prepareCompilerOptions": [
+    "options",
+    "currentDirectory"
+  ],
+  "encodePrintNode": [
+    "node",
+    "emitContext"
+  ],
+  "createEmitContext": [],
+  "getOrCreateEmitNode": [
+    "node"
+  ],
+  "getFirstChild": [
+    "node"
+  ],
+  "getLastChild": [
+    "node"
+  ],
+  "nodeIsPresent": [
+    "node"
+  ],
+  "validateSymbolOwner": [
+    "owner"
+  ],
+  "validateSymbolResponse": [
+    "response"
+  ],
+  "resolveFileName": [
+    "identifier"
+  ],
+  "resolveDocumentURI": [
+    "identifier"
+  ],
+  "SourceFileCache": {
+    "cache": [],
+    "snapshotProjectPaths": [],
+    "leasePaths": [],
+    "recordsByNodeId": [],
+    "getRetained": [
+      "path",
+      "snapshotId",
+      "projectId"
+    ],
+    "get": [
+      "file"
+    ],
+    "getOrCreateRecord": [
+      "file",
+      "snapshotId",
+      "projectId"
+    ],
+    "findRecord": [
+      "nodeId"
+    ],
+    "retainRecord": [
+      "record",
+      "snapshotId",
+      "projectId"
+    ],
+    "attachFile": [
+      "record",
+      "file"
+    ],
+    "getOrCreateSymbol": [
+      "record",
+      "file",
+      "id",
+      "create"
+    ],
+    "set": [
+      "file",
+      "snapshotId",
+      "projectId"
+    ],
+    "setForLease": [
+      "file",
+      "leaseId"
+    ],
+    "setWithRef": [
+      "file",
+      "ref"
+    ],
+    "addRecord": [
+      "entries",
+      "record"
+    ],
+    "retainRecordForSnapshot": [
+      "record",
+      "snapshotId",
+      "projectId"
+    ],
+    "find": [
+      "file",
+      "param"
+    ],
+    "findDescriptor": [
+      "file",
+      "param"
+    ],
+    "retainForSnapshot": [
+      "newSnapshotId",
+      "previousSnapshotId",
+      "changes"
+    ],
+    "releaseSnapshot": [
+      "snapshotId"
+    ],
+    "releaseLease": [
+      "leaseId"
+    ],
+    "releaseRef": [
+      "path",
+      "ref"
+    ],
+    "trackPath": [
+      "snapshotId",
+      "projectId",
+      "path"
+    ],
+    "clear": [],
+    "size": [],
+    "has": [
+      "path"
+    ]
+  },
+  "snapshotRefKey": [
+    "snapshotId",
+    "projectId"
+  ],
+  "leaseRefKey": [
+    "leaseId"
+  ],
+  "descriptorFromFile": [
+    "file"
+  ],
+  "descriptorsEqual": [
+    "left",
+    "right"
+  ],
+  "gen": [
+    "file",
+    "positionOrPositions"
+  ],
+  "createSnapshot": [
+    "params"
+  ],
+  "getCurrentLanguageServerSnapshot": [
+    "param"
+  ],
+  "getSymbolGenerator": [
+    "node"
+  ],
+  "getSymbolAtLocation": [
+    "nodeOrNodes"
+  ],
+  "getSymbolAtPosition": [
+    "file",
+    "positionOrPositions"
+  ],
+  "getSymbolOfSourceFile": [
+    "fileOrFiles"
+  ],
+  "getTypeOfSymbol": [
+    "symbolOrSymbols"
+  ],
+  "getTypeAtLocation": [
+    "nodeOrNodes"
+  ],
+  "getTypeAtPosition": [
+    "file",
+    "positionOrPositions"
+  ],
+  "Client": {
+    "channel": [],
+    "timingDump": [],
+    "closed": [],
+    "constructor": [
+      "options"
+    ],
+    "close": []
+  },
+  "cacheGeneratorMethod": [
+    "owner",
+    "name",
+    "sync",
+    "gen"
+  ],
+  "apiRequest": [
+    "method",
+    "params"
+  ],
+  "markExecuted": [
+    "generator"
+  ],
+  "all": [
+    "param"
+  ],
+  "AllRequestGenerator": {
+    "allGeneratorMarker": [],
+    "generators": [],
+    "done": [],
+    "constructor": [
+      "generators"
+    ],
+    "next": [
+      "value"
+    ],
+    "return": [
+      "value"
+    ],
+    "throw": [
+      "error"
+    ]
+  },
+  "executeRequestGenerators": [
+    "requestGenerators",
+    "executeRequests"
+  ],
+  "addRequest": [
+    "request"
+  ],
+  "advanceGenerator": [
+    "state",
+    "value",
+    "failure"
+  ],
+  "addGenerator": [
+    "generator",
+    "parent"
+  ],
+  "removeGenerator": [
+    "state"
+  ],
+  "startGroup": [
+    "generators",
+    "parent"
+  ],
+  "getGroupResults": [
+    "group"
+  ],
+  "failGroup": [
+    "group",
+    "error"
+  ],
+  "cancelGroup": [
+    "group"
+  ],
+  "isDeferredGenerator": [
+    "generator"
+  ],
+  "isRequestGroup": [
+    "request"
+  ],
+  "getRequestDeduplicationKey": [
+    "request"
+  ],
+  "defer": [
+    "gen"
+  ],
+  "DeferredRequestGenerator": {
+    "deferredGeneratorMarker": [],
+    "generator": [],
+    "constructor": [
+      "generator"
+    ],
+    "next": [],
+    "return": [
+      "value"
+    ],
+    "throw": [
+      "error"
+    ]
+  },
+  "SyncRpcChannel": {
+    "child": [],
+    "readFd": [],
+    "writeFd": [],
+    "pipeFd": [],
+    "callbacks": [],
+    "callbackFailure": [],
+    "methodBufCache": [],
+    "collectTiming": [],
+    "lastBytesSent": [],
+    "lastBytesReceived": [],
+    "fs": [],
+    "emptyBuf": [],
+    "_msgType": [],
+    "_msgName": [],
+    "_msgPayload": [],
+    "headerBuf": [],
+    "readBuf": [],
+    "readBufPos": [],
+    "readBufLen": [],
+    "writeBuf": [],
+    "constructor": [
+      "exe",
+      "args",
+      "param"
+    ],
+    "requestSync": [
+      "method",
+      "payload"
+    ],
+    "requestBinarySync": [
+      "method",
+      "payload"
+    ],
+    "registerCallback": [
+      "name",
+      "callback"
+    ],
+    "unregisterCallback": [
+      "name"
+    ],
+    "close": [],
+    "ensureOpen": [],
+    "getMethodBuf": [
+      "method"
+    ],
+    "requestBytesSync": [
+      "method",
+      "payload"
+    ],
+    "handleCall": [
+      "name",
+      "payload"
+    ],
+    "writeTuple": [
+      "type",
+      "name",
+      "payload"
+    ],
+    "readTuple": [],
+    "readBin": [],
+    "eofError": [],
+    "readByte": [],
+    "readExact": [
+      "length"
+    ],
+    "fillReadBuffer": [],
+    "readExactInto": [
+      "buffer",
+      "length"
+    ],
+    "writeAllBuf": [
+      "data",
+      "length"
+    ]
+  },
+  "sleep": [
+    "ms"
+  ],
+  "trackChild": [
+    "process",
+    "child"
+  ],
+  "createPipePath": [],
+  "TimingCollector": {
+    "totals": [],
+    "ring": [],
+    "head": [],
+    "record": [
+      "sample"
+    ],
+    "recordMaterialization": [],
+    "recordSourceFileFetched": [
+      "materializableNodeCount"
+    ],
+    "getInfo": [],
+    "reset": []
+  },
+  "emptyAccumulators": [],
+  "disabledTimingInfo": [],
+  "disabledServerTimingInfo": [],
+  "combineTimingInfo": [
+    "client",
+    "server"
+  ],
+  "TimingDump": {
+    "instanceId": [],
+    "startedAt": [],
+    "directory": [],
+    "mode": [],
+    "transport": [],
+    "fromEnvironment": [
+      "mode",
+      "transport"
+    ],
+    "constructor": [
+      "directory",
+      "mode",
+      "transport"
+    ],
+    "write": [
+      "client",
+      "server",
+      "serverTimingError"
+    ]
+  },
+  "fail": [
+    "error"
+  ],
+  "next": [],
+  "getTokenAtPosition": [
+    "sourceFile",
+    "position"
+  ],
+  "getTouchingPropertyName": [
+    "sourceFile",
+    "position"
+  ],
+  "getTouchingToken": [
+    "sourceFile",
+    "position"
+  ],
+  "findNextToken": [
+    "previousToken",
+    "parent",
+    "sourceFile"
+  ],
+  "find": [
+    "n",
+    "endPos"
+  ],
+  "visitChild": [
+    "node"
+  ],
+  "findPrecedingToken": [
+    "sourceFile",
+    "position"
+  ],
+  "getTokenAtPositionImpl": [
+    "sourceFile",
+    "position",
+    "allowPositionInLeadingTrivia",
+    "includePrecedingTokenAtEndPosition"
+  ],
+  "getIncludedPrecedingToken": [
+    "subtree"
+  ],
+  "testNode": [
+    "node"
+  ],
+  "getPosition": [
+    "node",
+    "sourceFile",
+    "allowPositionInLeadingTrivia"
+  ],
+  "getTokenPosOfNode": [
+    "node",
+    "sourceFile",
+    "includeJSDoc"
+  ],
+  "nodeIsMissing": [
+    "node"
+  ],
+  "findPrecedingTokenImpl": [
+    "sourceFile",
+    "position",
+    "startNode"
+  ],
+  "findRightmostValidToken": [
+    "sourceFile",
+    "endPos",
+    "containingNode",
+    "position"
+  ],
+  "isValidPrecedingNode": [
+    "node",
+    "sourceFile"
+  ],
+  "shouldSkipChild": [
+    "node"
+  ],
+  "isJSDocTag": [
+    "node"
+  ],
+  "isJSDocCommentChildKind": [
+    "kind"
+  ],
+  "isJSDocSingleCommentNodeList": [
+    "nodes"
+  ],
+  "acquireScanner": [
+    "sourceFile"
+  ],
+  "createPooledScanner": [
+    "sourceFile",
+    "pool"
+  ],
+  "withScanner": [
+    "sourceFile",
+    "pos",
+    "callback"
+  ],
+  "getPooledScannersForTesting": [
+    "sourceFile"
+  ],
+  "getOrCreateToken": [
+    "sourceFile",
+    "kind",
+    "pos",
+    "end",
+    "parent",
+    "_flags"
+  ],
+  "assertHasRealPosition": [
+    "node"
+  ],
+  "getChildren": [
+    "node",
+    "param"
+  ],
+  "createChildren": [
+    "node",
+    "sourceFile"
+  ],
+  "processNode": [
+    "child"
+  ],
+  "processNodes": [
+    "nodes"
+  ],
+  "addSyntheticNodes": [
+    "children",
+    "pos",
+    "end",
+    "parent",
+    "sourceFile",
+    "scanner"
+  ],
+  "createSyntaxListNode": [
+    "nodes",
+    "parent",
+    "sourceFile",
+    "scanner"
+  ],
+  "getFirstToken": [
+    "node",
+    "param"
+  ],
+  "getLastToken": [
+    "node",
+    "param"
+  ],
+  "binarySearchNodeList": [
+    "nodes",
+    "testNode",
+    "onLeft",
+    "onMatch"
+  ],
+  "binarySearchForPrecedingToken": [
+    "nodes",
+    "position"
+  ],
+  "isArray": [
+    "value"
+  ],
+  "forEachChildRecursively": [
+    "rootNode",
+    "cbNode",
+    "cbNodes"
+  ],
+  "gatherPossibleChildren": [
+    "node"
+  ],
+  "addWorkItem": [
+    "n"
+  ],
+  "setParentRecursive": [
+    "rootNode"
+  ],
+  "setTextRange": [
+    "node",
+    "range"
+  ],
+  "getSynthesizedDeepClone": [
+    "node"
+  ],
+  "getSynthesizedDeepClones": [
+    "nodes"
+  ],
+  "getSynthesizedDeepCloneWorker": [
+    "node"
+  ],
+  "NodeObject": {
+    "kind": [],
+    "flags": [],
+    "pos": [],
+    "end": [],
+    "parent": [],
+    "_data": [],
+    "constructor": [
+      "kind",
+      "data"
+    ],
+    "ambientModuleNames": [],
+    "argument": [],
+    "argumentExpression": [],
+    "arguments": [],
+    "assertsModifier": [],
+    "asteriskToken": [],
+    "attributes": [],
+    "awaitModifier": [],
+    "block": [],
+    "body": [],
+    "canonicalSourceFileName": [],
+    "caseBlock": [],
+    "catchClause": [],
+    "checkType": [],
+    "children": [],
+    "className": [],
+    "clauses": [],
+    "closingElement": [],
+    "closingFragment": [],
+    "colonToken": [],
+    "comment": [],
+    "commonJsModuleIndicator": [],
+    "condition": [],
+    "constraint": [],
+    "containsOnlyTriviaWhiteSpaces": [],
+    "contentMapper": [],
+    "declarationList": [],
+    "declarations": [],
+    "defaultType": [],
+    "diagnosticDirectives": [],
+    "dotDotDotToken": [],
+    "elementType": [],
+    "elements": [],
+    "elseStatement": [],
+    "endOfFileToken": [],
+    "equalsGreaterThanToken": [],
+    "equalsToken": [],
+    "exclamationToken": [],
+    "exportClause": [],
+    "exprName": [],
+    "expression": [],
+    "extendsType": [],
+    "externalModuleIndicator": [],
+    "falseType": [],
+    "fileName": [],
+    "finallyBlock": [],
+    "head": [],
+    "heritageClauses": [],
+    "importClause": [],
+    "imports": [],
+    "incrementor": [],
+    "indexType": [],
+    "initializer": [],
+    "isArrayType": [],
+    "isBracketed": [],
+    "isDeclarationFile": [],
+    "isExportEquals": [],
+    "isNameFirst": [],
+    "isSpread": [],
+    "isTypeOf": [],
+    "isTypeOnly": [],
+    "jsdocPropertyTags": [],
+    "keyword": [],
+    "keywordToken": [],
+    "label": [],
+    "languageVariant": [],
+    "left": [],
+    "libReferenceDirectives": [],
+    "literal": [],
+    "members": [],
+    "modifiers": [],
+    "moduleAugmentations": [],
+    "moduleReference": [],
+    "moduleSpecifier": [],
+    "multiLine": [],
+    "name": [],
+    "nameExpression": [],
+    "nameType": [],
+    "namedBindings": [],
+    "namespace": [],
+    "objectAssignmentInitializer": [],
+    "objectType": [],
+    "openingElement": [],
+    "openingFragment": [],
+    "operand": [],
+    "operator": [],
+    "operatorToken": [],
+    "originalText": [],
+    "parameterName": [],
+    "parameters": [],
+    "path": [],
+    "phaseModifier": [],
+    "postfixToken": [],
+    "properties": [],
+    "propertyName": [],
+    "qualifier": [],
+    "questionDotToken": [],
+    "questionToken": [],
+    "rawText": [],
+    "readonlyToken": [],
+    "referencedFiles": [],
+    "right": [],
+    "scriptKind": [],
+    "spanMap": [],
+    "statement": [],
+    "statements": [],
+    "supplementalSourceFileNames": [],
+    "tag": [],
+    "tagName": [],
+    "tags": [],
+    "template": [],
+    "templateFlags": [],
+    "templateSpans": [],
+    "text": [],
+    "thenStatement": [],
+    "thisArg": [],
+    "token": [],
+    "tokenCache": [],
+    "tokenFlags": [],
+    "trueType": [],
+    "tryBlock": [],
+    "tupleNameSource": [],
+    "type": [],
+    "typeArguments": [],
+    "typeExpression": [],
+    "typeName": [],
+    "typeParameter": [],
+    "typeParameters": [],
+    "typeReferenceDirectives": [],
+    "types": [],
+    "value": [],
+    "variableDeclaration": [],
+    "virtualFileName": [],
+    "whenFalse": [],
+    "whenTrue": [],
+    "modifierFlags": [],
+    "getModifiers": [],
+    "forEachChild": [
+      "visitor",
+      "visitArray"
+    ],
+    "childrenIter": [],
+    "getSourceFile": [],
+    "getStart": [
+      "sourceFile",
+      "includeJsDocComment"
+    ],
+    "getFullStart": [],
+    "getEnd": [],
+    "getWidth": [
+      "sourceFile"
+    ],
+    "getFullWidth": [],
+    "getLeadingTriviaWidth": [
+      "sourceFile"
+    ],
+    "getFullText": [
+      "sourceFile"
+    ],
+    "getText": [
+      "sourceFile"
+    ],
+    "getChildCount": [
+      "sourceFile"
+    ],
+    "getChildAt": [
+      "index",
+      "sourceFile"
+    ],
+    "getChildren": [
+      "sourceFile"
+    ],
+    "getFirstToken": [
+      "sourceFile"
+    ],
+    "getLastToken": [
+      "sourceFile"
+    ]
+  },
+  "createNodeArray": [
+    "elements",
+    "param",
+    "param"
+  ],
+  "cloneNode": [
+    "node"
+  ],
+  "cloneNodeData": [
+    "node"
+  ],
+  "emptyChildrenIter": [],
+  "visitNodes": [
+    "nodes",
+    "visitor"
+  ],
+  "createToken": [
+    "kind"
+  ],
+  "createIdentifier": [
+    "text"
+  ],
+  "createPrivateIdentifier": [
+    "text"
+  ],
+  "createQualifiedName": [
+    "left",
+    "right"
+  ],
+  "createComputedPropertyName": [
+    "expression"
+  ],
+  "createDecorator": [
+    "expression"
+  ],
+  "createEmptyStatement": [],
+  "createIfStatement": [
+    "expression",
+    "thenStatement",
+    "elseStatement"
+  ],
+  "createDoStatement": [
+    "statement",
+    "expression"
+  ],
+  "createWhileStatement": [
+    "expression",
+    "statement"
+  ],
+  "createForStatement": [
+    "initializer",
+    "condition",
+    "incrementor",
+    "statement"
+  ],
+  "createBreakStatement": [
+    "label"
+  ],
+  "createContinueStatement": [
+    "label"
+  ],
+  "createReturnStatement": [
+    "expression"
+  ],
+  "createWithStatement": [
+    "expression",
+    "statement"
+  ],
+  "createSwitchStatement": [
+    "expression",
+    "caseBlock"
+  ],
+  "createCaseBlock": [
+    "clauses"
+  ],
+  "createCaseClause": [
+    "expression",
+    "statements"
+  ],
+  "createDefaultClause": [
+    "statements"
+  ],
+  "createThrowStatement": [
+    "expression"
+  ],
+  "createTryStatement": [
+    "tryBlock",
+    "catchClause",
+    "finallyBlock"
+  ],
+  "createCatchClause": [
+    "variableDeclaration",
+    "block"
+  ],
+  "createDebuggerStatement": [],
+  "createLabeledStatement": [
+    "label",
+    "statement"
+  ],
+  "createExpressionStatement": [
+    "expression"
+  ],
+  "createBlock": [
+    "statements",
+    "param"
+  ],
+  "createVariableStatement": [
+    "modifiers",
+    "declarationList"
+  ],
+  "createVariableDeclaration": [
+    "name",
+    "exclamationToken",
+    "type",
+    "initializer"
+  ],
+  "createVariableDeclarationList": [
+    "declarations",
+    "flags"
+  ],
+  "createParameterDeclaration": [
+    "modifiers",
+    "dotDotDotToken",
+    "name",
+    "questionToken",
+    "type",
+    "initializer"
+  ],
+  "createBindingElement": [
+    "dotDotDotToken",
+    "propertyName",
+    "name",
+    "initializer"
+  ],
+  "createMissingDeclaration": [
+    "modifiers"
+  ],
+  "createFunctionDeclaration": [
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createClassDeclaration": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "createClassExpression": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "createHeritageClause": [
+    "token",
+    "types"
+  ],
+  "createInterfaceDeclaration": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "createTypeAliasDeclaration": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "type"
+  ],
+  "createEnumMember": [
+    "name",
+    "initializer"
+  ],
+  "createEnumDeclaration": [
+    "modifiers",
+    "name",
+    "members"
+  ],
+  "createModuleBlock": [
+    "statements"
+  ],
+  "createNotEmittedStatement": [],
+  "createNotEmittedTypeElement": [],
+  "createImportDeclaration": [
+    "modifiers",
+    "importClause",
+    "moduleSpecifier",
+    "attributes"
+  ],
+  "createExternalModuleReference": [
+    "expression"
+  ],
+  "createNamespaceImport": [
+    "name"
+  ],
+  "createNamedImports": [
+    "elements"
+  ],
+  "createExportAssignment": [
+    "modifiers",
+    "param",
+    "type",
+    "expression"
+  ],
+  "createNamespaceExportDeclaration": [
+    "modifiers",
+    "name"
+  ],
+  "createNamespaceExport": [
+    "name"
+  ],
+  "createNamedExports": [
+    "elements"
+  ],
+  "createExportSpecifier": [
+    "param",
+    "propertyName",
+    "name"
+  ],
+  "createCallSignatureDeclaration": [
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createConstructSignatureDeclaration": [
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createConstructorDeclaration": [
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createGetAccessorDeclaration": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createSetAccessorDeclaration": [
+    "modifiers",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createIndexSignatureDeclaration": [
+    "modifiers",
+    "parameters",
+    "type"
+  ],
+  "createMethodSignatureDeclaration": [
+    "modifiers",
+    "name",
+    "postfixToken",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createMethodDeclaration": [
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "postfixToken",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createPropertySignatureDeclaration": [
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "createPropertyDeclaration": [
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "createSemicolonClassElement": [],
+  "createClassStaticBlockDeclaration": [
+    "modifiers",
+    "body"
+  ],
+  "createOmittedExpression": [],
+  "createKeywordExpression": [
+    "kind"
+  ],
+  "createStringLiteral": [
+    "text",
+    "tokenFlags"
+  ],
+  "createNumericLiteral": [
+    "text",
+    "tokenFlags"
+  ],
+  "createBigIntLiteral": [
+    "text",
+    "tokenFlags"
+  ],
+  "createRegularExpressionLiteral": [
+    "text",
+    "tokenFlags"
+  ],
+  "createNoSubstitutionTemplateLiteral": [
+    "text",
+    "templateFlags"
+  ],
+  "createBinaryExpression": [
+    "modifiers",
+    "left",
+    "type",
+    "operatorToken",
+    "right"
+  ],
+  "createPrefixUnaryExpression": [
+    "operator",
+    "operand"
+  ],
+  "createPostfixUnaryExpression": [
+    "operand",
+    "operator"
+  ],
+  "createYieldExpression": [
+    "asteriskToken",
+    "expression"
+  ],
+  "createArrowFunction": [
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type",
+    "param",
+    "body"
+  ],
+  "createFunctionExpression": [
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "createAsExpression": [
+    "expression",
+    "type"
+  ],
+  "createSatisfiesExpression": [
+    "expression",
+    "type"
+  ],
+  "createConditionalExpression": [
+    "condition",
+    "questionToken",
+    "whenTrue",
+    "colonToken",
+    "whenFalse"
+  ],
+  "createPropertyAccessExpression": [
+    "expression",
+    "questionDotToken",
+    "name",
+    "flags"
+  ],
+  "createElementAccessExpression": [
+    "expression",
+    "questionDotToken",
+    "argumentExpression",
+    "flags"
+  ],
+  "createCallExpression": [
+    "expression",
+    "questionDotToken",
+    "typeArguments",
+    "arguments_",
+    "flags"
+  ],
+  "createNewExpression": [
+    "expression",
+    "typeArguments",
+    "arguments_"
+  ],
+  "createMetaProperty": [
+    "keywordToken",
+    "name"
+  ],
+  "createNonNullExpression": [
+    "expression",
+    "flags"
+  ],
+  "createSpreadElement": [
+    "expression"
+  ],
+  "createTemplateExpression": [
+    "head",
+    "templateSpans"
+  ],
+  "createTemplateSpan": [
+    "expression",
+    "literal"
+  ],
+  "createTaggedTemplateExpression": [
+    "tag",
+    "questionDotToken",
+    "typeArguments",
+    "template",
+    "flags"
+  ],
+  "createParenthesizedExpression": [
+    "expression"
+  ],
+  "createArrayLiteralExpression": [
+    "elements",
+    "param"
+  ],
+  "createObjectLiteralExpression": [
+    "properties",
+    "param"
+  ],
+  "createSpreadAssignment": [
+    "expression"
+  ],
+  "createPropertyAssignment": [
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "createShorthandPropertyAssignment": [
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "equalsToken",
+    "objectAssignmentInitializer"
+  ],
+  "createDeleteExpression": [
+    "expression"
+  ],
+  "createTypeOfExpression": [
+    "expression"
+  ],
+  "createVoidExpression": [
+    "expression"
+  ],
+  "createAwaitExpression": [
+    "expression"
+  ],
+  "createTypeAssertion": [
+    "type",
+    "expression"
+  ],
+  "createKeywordTypeNode": [
+    "kind"
+  ],
+  "createUnionTypeNode": [
+    "types"
+  ],
+  "createIntersectionTypeNode": [
+    "types"
+  ],
+  "createConditionalTypeNode": [
+    "checkType",
+    "extendsType",
+    "trueType",
+    "falseType"
+  ],
+  "createTypeOperatorNode": [
+    "operator",
+    "type"
+  ],
+  "createInferTypeNode": [
+    "typeParameter"
+  ],
+  "createArrayTypeNode": [
+    "elementType"
+  ],
+  "createIndexedAccessTypeNode": [
+    "objectType",
+    "indexType"
+  ],
+  "createTypeReferenceNode": [
+    "typeName",
+    "typeArguments"
+  ],
+  "createExpressionWithTypeArguments": [
+    "expression",
+    "typeArguments"
+  ],
+  "createLiteralTypeNode": [
+    "literal"
+  ],
+  "createThisTypeNode": [],
+  "createTypePredicateNode": [
+    "assertsModifier",
+    "parameterName",
+    "type"
+  ],
+  "createImportAttribute": [
+    "name",
+    "value"
+  ],
+  "createImportAttributes": [
+    "token",
+    "attributes",
+    "param"
+  ],
+  "createTypeQueryNode": [
+    "exprName",
+    "typeArguments"
+  ],
+  "createMappedTypeNode": [
+    "readonlyToken",
+    "typeParameter",
+    "nameType",
+    "questionToken",
+    "type",
+    "members"
+  ],
+  "createTypeLiteralNode": [
+    "members"
+  ],
+  "createTupleTypeNode": [
+    "elements"
+  ],
+  "createNamedTupleMember": [
+    "dotDotDotToken",
+    "name",
+    "questionToken",
+    "type"
+  ],
+  "createOptionalTypeNode": [
+    "type"
+  ],
+  "createRestTypeNode": [
+    "type"
+  ],
+  "createParenthesizedTypeNode": [
+    "type"
+  ],
+  "createFunctionTypeNode": [
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createConstructorTypeNode": [
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createTemplateHead": [
+    "text",
+    "rawText",
+    "templateFlags"
+  ],
+  "createTemplateMiddle": [
+    "text",
+    "rawText",
+    "templateFlags"
+  ],
+  "createTemplateTail": [
+    "text",
+    "rawText",
+    "templateFlags"
+  ],
+  "createTemplateLiteralTypeNode": [
+    "head",
+    "templateSpans"
+  ],
+  "createTemplateLiteralTypeSpan": [
+    "type",
+    "literal"
+  ],
+  "createSyntheticExpression": [
+    "type",
+    "param",
+    "tupleNameSource"
+  ],
+  "createPartiallyEmittedExpression": [
+    "expression"
+  ],
+  "createJsxElement": [
+    "openingElement",
+    "children",
+    "closingElement"
+  ],
+  "createJsxAttributes": [
+    "properties"
+  ],
+  "createJsxNamespacedName": [
+    "namespace",
+    "name"
+  ],
+  "createJsxOpeningElement": [
+    "tagName",
+    "typeArguments",
+    "attributes"
+  ],
+  "createJsxSelfClosingElement": [
+    "tagName",
+    "typeArguments",
+    "attributes"
+  ],
+  "createJsxFragment": [
+    "openingFragment",
+    "children",
+    "closingFragment"
+  ],
+  "createJsxOpeningFragment": [],
+  "createJsxClosingFragment": [],
+  "createJsxAttribute": [
+    "name",
+    "initializer"
+  ],
+  "createJsxSpreadAttribute": [
+    "expression"
+  ],
+  "createJsxClosingElement": [
+    "tagName"
+  ],
+  "createJsxExpression": [
+    "dotDotDotToken",
+    "expression"
+  ],
+  "createJsxText": [
+    "text",
+    "param"
+  ],
+  "createSyntaxList": [
+    "children"
+  ],
+  "createJSDoc": [
+    "comment",
+    "tags"
+  ],
+  "createJSDocTypeExpression": [
+    "type"
+  ],
+  "createJSDocNonNullableType": [
+    "type"
+  ],
+  "createJSDocNullableType": [
+    "type"
+  ],
+  "createJSDocAllType": [],
+  "createJSDocVariadicType": [
+    "type"
+  ],
+  "createJSDocOptionalType": [
+    "type"
+  ],
+  "createJSDocTypeTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocUnknownTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocTemplateTag": [
+    "tagName",
+    "constraint",
+    "typeParameters",
+    "comment"
+  ],
+  "createJSDocReturnTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocPublicTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocPrivateTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocProtectedTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocReadonlyTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocOverrideTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocDeprecatedTag": [
+    "tagName",
+    "comment"
+  ],
+  "createJSDocSeeTag": [
+    "tagName",
+    "nameExpression",
+    "comment"
+  ],
+  "createJSDocImplementsTag": [
+    "tagName",
+    "className",
+    "comment"
+  ],
+  "createJSDocAugmentsTag": [
+    "tagName",
+    "className",
+    "comment"
+  ],
+  "createJSDocSatisfiesTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocThrowsTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocThisTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocImportTag": [
+    "tagName",
+    "importClause",
+    "moduleSpecifier",
+    "attributes",
+    "comment"
+  ],
+  "createJSDocCallbackTag": [
+    "tagName",
+    "typeExpression",
+    "name",
+    "comment"
+  ],
+  "createJSDocOverloadTag": [
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "createJSDocTypedefTag": [
+    "tagName",
+    "typeExpression",
+    "name",
+    "comment"
+  ],
+  "createJSDocSignature": [
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "createJSDocNameReference": [
+    "name"
+  ],
+  "createModuleDeclaration": [
+    "modifiers",
+    "keyword",
+    "name",
+    "attributes",
+    "body"
+  ],
+  "createImportEqualsDeclaration": [
+    "modifiers",
+    "param",
+    "name",
+    "moduleReference"
+  ],
+  "createExportDeclaration": [
+    "modifiers",
+    "param",
+    "exportClause",
+    "moduleSpecifier",
+    "attributes"
+  ],
+  "createImportTypeNode": [
+    "param",
+    "argument",
+    "attributes",
+    "qualifier",
+    "typeArguments"
+  ],
+  "createImportClause": [
+    "phaseModifier",
+    "name",
+    "namedBindings"
+  ],
+  "createImportSpecifier": [
+    "param",
+    "propertyName",
+    "name"
+  ],
+  "createJSDocText": [
+    "text"
+  ],
+  "createJSDocLink": [
+    "name",
+    "text"
+  ],
+  "createJSDocLinkPlain": [
+    "name",
+    "text"
+  ],
+  "createJSDocLinkCode": [
+    "name",
+    "text"
+  ],
+  "createTypeParameterDeclaration": [
+    "modifiers",
+    "name",
+    "constraint",
+    "expression",
+    "defaultType"
+  ],
+  "createSyntheticReferenceExpression": [
+    "expression",
+    "thisArg"
+  ],
+  "createJSDocTypeLiteral": [
+    "jsdocPropertyTags",
+    "param"
+  ],
+  "createForInStatement": [
+    "awaitModifier",
+    "initializer",
+    "expression",
+    "statement"
+  ],
+  "createForOfStatement": [
+    "awaitModifier",
+    "initializer",
+    "expression",
+    "statement"
+  ],
+  "createObjectBindingPattern": [
+    "elements"
+  ],
+  "createArrayBindingPattern": [
+    "elements"
+  ],
+  "createJSDocParameterTag": [
+    "tagName",
+    "name",
+    "isBracketed",
+    "typeExpression",
+    "isNameFirst",
+    "comment"
+  ],
+  "createJSDocPropertyTag": [
+    "tagName",
+    "name",
+    "isBracketed",
+    "typeExpression",
+    "isNameFirst",
+    "comment"
+  ],
+  "updateQualifiedName": [
+    "node",
+    "left",
+    "right"
+  ],
+  "updateComputedPropertyName": [
+    "node",
+    "expression"
+  ],
+  "updateDecorator": [
+    "node",
+    "expression"
+  ],
+  "updateIfStatement": [
+    "node",
+    "expression",
+    "thenStatement",
+    "elseStatement"
+  ],
+  "updateDoStatement": [
+    "node",
+    "statement",
+    "expression"
+  ],
+  "updateWhileStatement": [
+    "node",
+    "expression",
+    "statement"
+  ],
+  "updateForStatement": [
+    "node",
+    "initializer",
+    "condition",
+    "incrementor",
+    "statement"
+  ],
+  "updateBreakStatement": [
+    "node",
+    "label"
+  ],
+  "updateContinueStatement": [
+    "node",
+    "label"
+  ],
+  "updateReturnStatement": [
+    "node",
+    "expression"
+  ],
+  "updateWithStatement": [
+    "node",
+    "expression",
+    "statement"
+  ],
+  "updateSwitchStatement": [
+    "node",
+    "expression",
+    "caseBlock"
+  ],
+  "updateCaseBlock": [
+    "node",
+    "clauses"
+  ],
+  "updateCaseClause": [
+    "node",
+    "expression",
+    "statements"
+  ],
+  "updateDefaultClause": [
+    "node",
+    "statements"
+  ],
+  "updateThrowStatement": [
+    "node",
+    "expression"
+  ],
+  "updateTryStatement": [
+    "node",
+    "tryBlock",
+    "catchClause",
+    "finallyBlock"
+  ],
+  "updateCatchClause": [
+    "node",
+    "variableDeclaration",
+    "block"
+  ],
+  "updateLabeledStatement": [
+    "node",
+    "label",
+    "statement"
+  ],
+  "updateExpressionStatement": [
+    "node",
+    "expression"
+  ],
+  "updateBlock": [
+    "node",
+    "statements"
+  ],
+  "updateVariableStatement": [
+    "node",
+    "modifiers",
+    "declarationList"
+  ],
+  "updateVariableDeclaration": [
+    "node",
+    "name",
+    "exclamationToken",
+    "type",
+    "initializer"
+  ],
+  "updateVariableDeclarationList": [
+    "node",
+    "declarations"
+  ],
+  "updateParameterDeclaration": [
+    "node",
+    "modifiers",
+    "dotDotDotToken",
+    "name",
+    "questionToken",
+    "type",
+    "initializer"
+  ],
+  "updateBindingElement": [
+    "node",
+    "dotDotDotToken",
+    "propertyName",
+    "name",
+    "initializer"
+  ],
+  "updateMissingDeclaration": [
+    "node",
+    "modifiers"
+  ],
+  "updateFunctionDeclaration": [
+    "node",
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updateClassDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "updateClassExpression": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "updateHeritageClause": [
+    "node",
+    "types"
+  ],
+  "updateInterfaceDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "heritageClauses",
+    "members"
+  ],
+  "updateTypeAliasDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "type"
+  ],
+  "updateEnumMember": [
+    "node",
+    "name",
+    "initializer"
+  ],
+  "updateEnumDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "members"
+  ],
+  "updateModuleBlock": [
+    "node",
+    "statements"
+  ],
+  "updateImportDeclaration": [
+    "node",
+    "modifiers",
+    "importClause",
+    "moduleSpecifier",
+    "attributes"
+  ],
+  "updateExternalModuleReference": [
+    "node",
+    "expression"
+  ],
+  "updateNamespaceImport": [
+    "node",
+    "name"
+  ],
+  "updateNamedImports": [
+    "node",
+    "elements"
+  ],
+  "updateExportAssignment": [
+    "node",
+    "modifiers",
+    "type",
+    "expression"
+  ],
+  "updateNamespaceExportDeclaration": [
+    "node",
+    "modifiers",
+    "name"
+  ],
+  "updateNamespaceExport": [
+    "node",
+    "name"
+  ],
+  "updateNamedExports": [
+    "node",
+    "elements"
+  ],
+  "updateExportSpecifier": [
+    "node",
+    "propertyName",
+    "name"
+  ],
+  "updateCallSignatureDeclaration": [
+    "node",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateConstructSignatureDeclaration": [
+    "node",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateConstructorDeclaration": [
+    "node",
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updateGetAccessorDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updateSetAccessorDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updateIndexSignatureDeclaration": [
+    "node",
+    "modifiers",
+    "parameters",
+    "type"
+  ],
+  "updateMethodSignatureDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "postfixToken",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateMethodDeclaration": [
+    "node",
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "postfixToken",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updatePropertySignatureDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "updatePropertyDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "updateClassStaticBlockDeclaration": [
+    "node",
+    "modifiers",
+    "body"
+  ],
+  "updateBinaryExpression": [
+    "node",
+    "modifiers",
+    "left",
+    "type",
+    "operatorToken",
+    "right"
+  ],
+  "updatePrefixUnaryExpression": [
+    "node",
+    "operand"
+  ],
+  "updatePostfixUnaryExpression": [
+    "node",
+    "operand"
+  ],
+  "updateYieldExpression": [
+    "node",
+    "asteriskToken",
+    "expression"
+  ],
+  "updateArrowFunction": [
+    "node",
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type",
+    "equalsGreaterThanToken",
+    "body"
+  ],
+  "updateFunctionExpression": [
+    "node",
+    "modifiers",
+    "asteriskToken",
+    "name",
+    "typeParameters",
+    "parameters",
+    "type",
+    "body"
+  ],
+  "updateAsExpression": [
+    "node",
+    "expression",
+    "type"
+  ],
+  "updateSatisfiesExpression": [
+    "node",
+    "expression",
+    "type"
+  ],
+  "updateConditionalExpression": [
+    "node",
+    "condition",
+    "questionToken",
+    "whenTrue",
+    "colonToken",
+    "whenFalse"
+  ],
+  "updatePropertyAccessExpression": [
+    "node",
+    "expression",
+    "questionDotToken",
+    "name"
+  ],
+  "updateElementAccessExpression": [
+    "node",
+    "expression",
+    "questionDotToken",
+    "argumentExpression"
+  ],
+  "updateCallExpression": [
+    "node",
+    "expression",
+    "questionDotToken",
+    "typeArguments",
+    "arguments_"
+  ],
+  "updateNewExpression": [
+    "node",
+    "expression",
+    "typeArguments",
+    "arguments_"
+  ],
+  "updateMetaProperty": [
+    "node",
+    "name"
+  ],
+  "updateNonNullExpression": [
+    "node",
+    "expression"
+  ],
+  "updateSpreadElement": [
+    "node",
+    "expression"
+  ],
+  "updateTemplateExpression": [
+    "node",
+    "head",
+    "templateSpans"
+  ],
+  "updateTemplateSpan": [
+    "node",
+    "expression",
+    "literal"
+  ],
+  "updateTaggedTemplateExpression": [
+    "node",
+    "tag",
+    "questionDotToken",
+    "typeArguments",
+    "template"
+  ],
+  "updateParenthesizedExpression": [
+    "node",
+    "expression"
+  ],
+  "updateArrayLiteralExpression": [
+    "node",
+    "elements"
+  ],
+  "updateObjectLiteralExpression": [
+    "node",
+    "properties"
+  ],
+  "updateSpreadAssignment": [
+    "node",
+    "expression"
+  ],
+  "updatePropertyAssignment": [
+    "node",
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "initializer"
+  ],
+  "updateShorthandPropertyAssignment": [
+    "node",
+    "modifiers",
+    "name",
+    "postfixToken",
+    "type",
+    "equalsToken",
+    "objectAssignmentInitializer"
+  ],
+  "updateDeleteExpression": [
+    "node",
+    "expression"
+  ],
+  "updateTypeOfExpression": [
+    "node",
+    "expression"
+  ],
+  "updateVoidExpression": [
+    "node",
+    "expression"
+  ],
+  "updateAwaitExpression": [
+    "node",
+    "expression"
+  ],
+  "updateTypeAssertion": [
+    "node",
+    "type",
+    "expression"
+  ],
+  "updateUnionTypeNode": [
+    "node",
+    "types"
+  ],
+  "updateIntersectionTypeNode": [
+    "node",
+    "types"
+  ],
+  "updateConditionalTypeNode": [
+    "node",
+    "checkType",
+    "extendsType",
+    "trueType",
+    "falseType"
+  ],
+  "updateTypeOperatorNode": [
+    "node",
+    "type"
+  ],
+  "updateInferTypeNode": [
+    "node",
+    "typeParameter"
+  ],
+  "updateArrayTypeNode": [
+    "node",
+    "elementType"
+  ],
+  "updateIndexedAccessTypeNode": [
+    "node",
+    "objectType",
+    "indexType"
+  ],
+  "updateTypeReferenceNode": [
+    "node",
+    "typeName",
+    "typeArguments"
+  ],
+  "updateExpressionWithTypeArguments": [
+    "node",
+    "expression",
+    "typeArguments"
+  ],
+  "updateLiteralTypeNode": [
+    "node",
+    "literal"
+  ],
+  "updateTypePredicateNode": [
+    "node",
+    "assertsModifier",
+    "parameterName",
+    "type"
+  ],
+  "updateImportAttribute": [
+    "node",
+    "name",
+    "value"
+  ],
+  "updateImportAttributes": [
+    "node",
+    "attributes"
+  ],
+  "updateTypeQueryNode": [
+    "node",
+    "exprName",
+    "typeArguments"
+  ],
+  "updateMappedTypeNode": [
+    "node",
+    "readonlyToken",
+    "typeParameter",
+    "nameType",
+    "questionToken",
+    "type",
+    "members"
+  ],
+  "updateTypeLiteralNode": [
+    "node",
+    "members"
+  ],
+  "updateTupleTypeNode": [
+    "node",
+    "elements"
+  ],
+  "updateNamedTupleMember": [
+    "node",
+    "dotDotDotToken",
+    "name",
+    "questionToken",
+    "type"
+  ],
+  "updateOptionalTypeNode": [
+    "node",
+    "type"
+  ],
+  "updateRestTypeNode": [
+    "node",
+    "type"
+  ],
+  "updateParenthesizedTypeNode": [
+    "node",
+    "type"
+  ],
+  "updateFunctionTypeNode": [
+    "node",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateConstructorTypeNode": [
+    "node",
+    "modifiers",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateTemplateLiteralTypeNode": [
+    "node",
+    "head",
+    "templateSpans"
+  ],
+  "updateTemplateLiteralTypeSpan": [
+    "node",
+    "type",
+    "literal"
+  ],
+  "updateSyntheticExpression": [
+    "node",
+    "tupleNameSource"
+  ],
+  "updatePartiallyEmittedExpression": [
+    "node",
+    "expression"
+  ],
+  "updateJsxElement": [
+    "node",
+    "openingElement",
+    "children",
+    "closingElement"
+  ],
+  "updateJsxAttributes": [
+    "node",
+    "properties"
+  ],
+  "updateJsxNamespacedName": [
+    "node",
+    "namespace",
+    "name"
+  ],
+  "updateJsxOpeningElement": [
+    "node",
+    "tagName",
+    "typeArguments",
+    "attributes"
+  ],
+  "updateJsxSelfClosingElement": [
+    "node",
+    "tagName",
+    "typeArguments",
+    "attributes"
+  ],
+  "updateJsxFragment": [
+    "node",
+    "openingFragment",
+    "children",
+    "closingFragment"
+  ],
+  "updateJsxAttribute": [
+    "node",
+    "name",
+    "initializer"
+  ],
+  "updateJsxSpreadAttribute": [
+    "node",
+    "expression"
+  ],
+  "updateJsxClosingElement": [
+    "node",
+    "tagName"
+  ],
+  "updateJsxExpression": [
+    "node",
+    "dotDotDotToken",
+    "expression"
+  ],
+  "updateSyntaxList": [
+    "node",
+    "children"
+  ],
+  "updateJSDoc": [
+    "node",
+    "comment",
+    "tags"
+  ],
+  "updateJSDocTypeExpression": [
+    "node",
+    "type"
+  ],
+  "updateJSDocNonNullableType": [
+    "node",
+    "type"
+  ],
+  "updateJSDocNullableType": [
+    "node",
+    "type"
+  ],
+  "updateJSDocVariadicType": [
+    "node",
+    "type"
+  ],
+  "updateJSDocOptionalType": [
+    "node",
+    "type"
+  ],
+  "updateJSDocTypeTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocUnknownTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocTemplateTag": [
+    "node",
+    "tagName",
+    "constraint",
+    "typeParameters",
+    "comment"
+  ],
+  "updateJSDocReturnTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocPublicTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocPrivateTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocProtectedTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocReadonlyTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocOverrideTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocDeprecatedTag": [
+    "node",
+    "tagName",
+    "comment"
+  ],
+  "updateJSDocSeeTag": [
+    "node",
+    "tagName",
+    "nameExpression",
+    "comment"
+  ],
+  "updateJSDocImplementsTag": [
+    "node",
+    "tagName",
+    "className",
+    "comment"
+  ],
+  "updateJSDocAugmentsTag": [
+    "node",
+    "tagName",
+    "className",
+    "comment"
+  ],
+  "updateJSDocSatisfiesTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocThrowsTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocThisTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocImportTag": [
+    "node",
+    "tagName",
+    "importClause",
+    "moduleSpecifier",
+    "attributes",
+    "comment"
+  ],
+  "updateJSDocCallbackTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "name",
+    "comment"
+  ],
+  "updateJSDocOverloadTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocTypedefTag": [
+    "node",
+    "tagName",
+    "typeExpression",
+    "name",
+    "comment"
+  ],
+  "updateJSDocSignature": [
+    "node",
+    "typeParameters",
+    "parameters",
+    "type"
+  ],
+  "updateJSDocNameReference": [
+    "node",
+    "name"
+  ],
+  "updateModuleDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "attributes",
+    "body"
+  ],
+  "updateImportEqualsDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "moduleReference"
+  ],
+  "updateExportDeclaration": [
+    "node",
+    "modifiers",
+    "exportClause",
+    "moduleSpecifier",
+    "attributes"
+  ],
+  "updateImportTypeNode": [
+    "node",
+    "argument",
+    "attributes",
+    "qualifier",
+    "typeArguments"
+  ],
+  "updateImportClause": [
+    "node",
+    "name",
+    "namedBindings"
+  ],
+  "updateImportSpecifier": [
+    "node",
+    "propertyName",
+    "name"
+  ],
+  "updateJSDocLink": [
+    "node",
+    "name"
+  ],
+  "updateJSDocLinkPlain": [
+    "node",
+    "name"
+  ],
+  "updateJSDocLinkCode": [
+    "node",
+    "name"
+  ],
+  "updateTypeParameterDeclaration": [
+    "node",
+    "modifiers",
+    "name",
+    "constraint",
+    "expression",
+    "defaultType"
+  ],
+  "updateSyntheticReferenceExpression": [
+    "node",
+    "expression",
+    "thisArg"
+  ],
+  "updateJSDocTypeLiteral": [
+    "node",
+    "jsdocPropertyTags"
+  ],
+  "updateForInStatement": [
+    "node",
+    "awaitModifier",
+    "initializer",
+    "expression",
+    "statement"
+  ],
+  "updateForOfStatement": [
+    "node",
+    "awaitModifier",
+    "initializer",
+    "expression",
+    "statement"
+  ],
+  "updateObjectBindingPattern": [
+    "node",
+    "elements"
+  ],
+  "updateArrayBindingPattern": [
+    "node",
+    "elements"
+  ],
+  "updateJSDocParameterTag": [
+    "node",
+    "tagName",
+    "name",
+    "typeExpression",
+    "comment"
+  ],
+  "updateJSDocPropertyTag": [
+    "node",
+    "tagName",
+    "name",
+    "typeExpression",
+    "comment"
+  ],
+  "createSourceFile": [
+    "statements",
+    "endOfFileToken",
+    "text",
+    "fileName",
+    "path"
+  ],
+  "cloneSourceFileWithChanges": [
+    "source",
+    "statements",
+    "endOfFileToken"
+  ],
+  "updateSourceFile": [
+    "node",
+    "statements",
+    "endOfFileToken"
+  ],
+  "isToken": [
+    "node"
+  ],
+  "isIdentifier": [
+    "node"
+  ],
+  "isPrivateIdentifier": [
+    "node"
+  ],
+  "isQualifiedName": [
+    "node"
+  ],
+  "isComputedPropertyName": [
+    "node"
+  ],
+  "isDecorator": [
+    "node"
+  ],
+  "isEmptyStatement": [
+    "node"
+  ],
+  "isIfStatement": [
+    "node"
+  ],
+  "isDoStatement": [
+    "node"
+  ],
+  "isWhileStatement": [
+    "node"
+  ],
+  "isForStatement": [
+    "node"
+  ],
+  "isBreakStatement": [
+    "node"
+  ],
+  "isContinueStatement": [
+    "node"
+  ],
+  "isReturnStatement": [
+    "node"
+  ],
+  "isWithStatement": [
+    "node"
+  ],
+  "isSwitchStatement": [
+    "node"
+  ],
+  "isCaseBlock": [
+    "node"
+  ],
+  "isCaseClause": [
+    "node"
+  ],
+  "isDefaultClause": [
+    "node"
+  ],
+  "isThrowStatement": [
+    "node"
+  ],
+  "isTryStatement": [
+    "node"
+  ],
+  "isCatchClause": [
+    "node"
+  ],
+  "isDebuggerStatement": [
+    "node"
+  ],
+  "isLabeledStatement": [
+    "node"
+  ],
+  "isExpressionStatement": [
+    "node"
+  ],
+  "isBlock": [
+    "node"
+  ],
+  "isVariableStatement": [
+    "node"
+  ],
+  "isVariableDeclaration": [
+    "node"
+  ],
+  "isVariableDeclarationList": [
+    "node"
+  ],
+  "isParameterDeclaration": [
+    "node"
+  ],
+  "isBindingElement": [
+    "node"
+  ],
+  "isMissingDeclaration": [
+    "node"
+  ],
+  "isFunctionDeclaration": [
+    "node"
+  ],
+  "isClassDeclaration": [
+    "node"
+  ],
+  "isClassExpression": [
+    "node"
+  ],
+  "isHeritageClause": [
+    "node"
+  ],
+  "isInterfaceDeclaration": [
+    "node"
+  ],
+  "isTypeAliasDeclaration": [
+    "node"
+  ],
+  "isEnumMember": [
+    "node"
+  ],
+  "isEnumDeclaration": [
+    "node"
+  ],
+  "isModuleBlock": [
+    "node"
+  ],
+  "isNotEmittedStatement": [
+    "node"
+  ],
+  "isNotEmittedTypeElement": [
+    "node"
+  ],
+  "isImportDeclaration": [
+    "node"
+  ],
+  "isExternalModuleReference": [
+    "node"
+  ],
+  "isNamespaceImport": [
+    "node"
+  ],
+  "isNamedImports": [
+    "node"
+  ],
+  "isExportAssignment": [
+    "node"
+  ],
+  "isNamespaceExportDeclaration": [
+    "node"
+  ],
+  "isNamespaceExport": [
+    "node"
+  ],
+  "isNamedExports": [
+    "node"
+  ],
+  "isExportSpecifier": [
+    "node"
+  ],
+  "isCallSignatureDeclaration": [
+    "node"
+  ],
+  "isConstructSignatureDeclaration": [
+    "node"
+  ],
+  "isConstructorDeclaration": [
+    "node"
+  ],
+  "isGetAccessorDeclaration": [
+    "node"
+  ],
+  "isSetAccessorDeclaration": [
+    "node"
+  ],
+  "isIndexSignatureDeclaration": [
+    "node"
+  ],
+  "isMethodSignatureDeclaration": [
+    "node"
+  ],
+  "isMethodDeclaration": [
+    "node"
+  ],
+  "isPropertySignatureDeclaration": [
+    "node"
+  ],
+  "isPropertyDeclaration": [
+    "node"
+  ],
+  "isSemicolonClassElement": [
+    "node"
+  ],
+  "isClassStaticBlockDeclaration": [
+    "node"
+  ],
+  "isOmittedExpression": [
+    "node"
+  ],
+  "isKeywordExpression": [
+    "node"
+  ],
+  "isStringLiteral": [
+    "node"
+  ],
+  "isNumericLiteral": [
+    "node"
+  ],
+  "isBigIntLiteral": [
+    "node"
+  ],
+  "isRegularExpressionLiteral": [
+    "node"
+  ],
+  "isNoSubstitutionTemplateLiteral": [
+    "node"
+  ],
+  "isBinaryExpression": [
+    "node"
+  ],
+  "isPrefixUnaryExpression": [
+    "node"
+  ],
+  "isPostfixUnaryExpression": [
+    "node"
+  ],
+  "isYieldExpression": [
+    "node"
+  ],
+  "isArrowFunction": [
+    "node"
+  ],
+  "isFunctionExpression": [
+    "node"
+  ],
+  "isAsExpression": [
+    "node"
+  ],
+  "isSatisfiesExpression": [
+    "node"
+  ],
+  "isConditionalExpression": [
+    "node"
+  ],
+  "isPropertyAccessExpression": [
+    "node"
+  ],
+  "isElementAccessExpression": [
+    "node"
+  ],
+  "isCallExpression": [
+    "node"
+  ],
+  "isNewExpression": [
+    "node"
+  ],
+  "isMetaProperty": [
+    "node"
+  ],
+  "isNonNullExpression": [
+    "node"
+  ],
+  "isSpreadElement": [
+    "node"
+  ],
+  "isTemplateExpression": [
+    "node"
+  ],
+  "isTemplateSpan": [
+    "node"
+  ],
+  "isTaggedTemplateExpression": [
+    "node"
+  ],
+  "isParenthesizedExpression": [
+    "node"
+  ],
+  "isArrayLiteralExpression": [
+    "node"
+  ],
+  "isObjectLiteralExpression": [
+    "node"
+  ],
+  "isSpreadAssignment": [
+    "node"
+  ],
+  "isPropertyAssignment": [
+    "node"
+  ],
+  "isShorthandPropertyAssignment": [
+    "node"
+  ],
+  "isDeleteExpression": [
+    "node"
+  ],
+  "isTypeOfExpression": [
+    "node"
+  ],
+  "isVoidExpression": [
+    "node"
+  ],
+  "isAwaitExpression": [
+    "node"
+  ],
+  "isTypeAssertion": [
+    "node"
+  ],
+  "isKeywordTypeNode": [
+    "node"
+  ],
+  "isUnionTypeNode": [
+    "node"
+  ],
+  "isIntersectionTypeNode": [
+    "node"
+  ],
+  "isConditionalTypeNode": [
+    "node"
+  ],
+  "isTypeOperatorNode": [
+    "node"
+  ],
+  "isInferTypeNode": [
+    "node"
+  ],
+  "isArrayTypeNode": [
+    "node"
+  ],
+  "isIndexedAccessTypeNode": [
+    "node"
+  ],
+  "isTypeReferenceNode": [
+    "node"
+  ],
+  "isExpressionWithTypeArguments": [
+    "node"
+  ],
+  "isLiteralTypeNode": [
+    "node"
+  ],
+  "isThisTypeNode": [
+    "node"
+  ],
+  "isTypePredicateNode": [
+    "node"
+  ],
+  "isImportAttribute": [
+    "node"
+  ],
+  "isImportAttributes": [
+    "node"
+  ],
+  "isTypeQueryNode": [
+    "node"
+  ],
+  "isMappedTypeNode": [
+    "node"
+  ],
+  "isTypeLiteralNode": [
+    "node"
+  ],
+  "isTupleTypeNode": [
+    "node"
+  ],
+  "isNamedTupleMember": [
+    "node"
+  ],
+  "isOptionalTypeNode": [
+    "node"
+  ],
+  "isRestTypeNode": [
+    "node"
+  ],
+  "isParenthesizedTypeNode": [
+    "node"
+  ],
+  "isFunctionTypeNode": [
+    "node"
+  ],
+  "isConstructorTypeNode": [
+    "node"
+  ],
+  "isTemplateHead": [
+    "node"
+  ],
+  "isTemplateMiddle": [
+    "node"
+  ],
+  "isTemplateTail": [
+    "node"
+  ],
+  "isTemplateLiteralTypeNode": [
+    "node"
+  ],
+  "isTemplateLiteralTypeSpan": [
+    "node"
+  ],
+  "isSyntheticExpression": [
+    "node"
+  ],
+  "isPartiallyEmittedExpression": [
+    "node"
+  ],
+  "isJsxElement": [
+    "node"
+  ],
+  "isJsxAttributes": [
+    "node"
+  ],
+  "isJsxNamespacedName": [
+    "node"
+  ],
+  "isJsxOpeningElement": [
+    "node"
+  ],
+  "isJsxSelfClosingElement": [
+    "node"
+  ],
+  "isJsxFragment": [
+    "node"
+  ],
+  "isJsxOpeningFragment": [
+    "node"
+  ],
+  "isJsxClosingFragment": [
+    "node"
+  ],
+  "isJsxAttribute": [
+    "node"
+  ],
+  "isJsxSpreadAttribute": [
+    "node"
+  ],
+  "isJsxClosingElement": [
+    "node"
+  ],
+  "isJsxExpression": [
+    "node"
+  ],
+  "isJsxText": [
+    "node"
+  ],
+  "isSyntaxList": [
+    "node"
+  ],
+  "isJSDoc": [
+    "node"
+  ],
+  "isJSDocTypeExpression": [
+    "node"
+  ],
+  "isJSDocNonNullableType": [
+    "node"
+  ],
+  "isJSDocNullableType": [
+    "node"
+  ],
+  "isJSDocAllType": [
+    "node"
+  ],
+  "isJSDocVariadicType": [
+    "node"
+  ],
+  "isJSDocOptionalType": [
+    "node"
+  ],
+  "isJSDocTypeTag": [
+    "node"
+  ],
+  "isJSDocUnknownTag": [
+    "node"
+  ],
+  "isJSDocTemplateTag": [
+    "node"
+  ],
+  "isJSDocReturnTag": [
+    "node"
+  ],
+  "isJSDocPublicTag": [
+    "node"
+  ],
+  "isJSDocPrivateTag": [
+    "node"
+  ],
+  "isJSDocProtectedTag": [
+    "node"
+  ],
+  "isJSDocReadonlyTag": [
+    "node"
+  ],
+  "isJSDocOverrideTag": [
+    "node"
+  ],
+  "isJSDocDeprecatedTag": [
+    "node"
+  ],
+  "isJSDocSeeTag": [
+    "node"
+  ],
+  "isJSDocImplementsTag": [
+    "node"
+  ],
+  "isJSDocAugmentsTag": [
+    "node"
+  ],
+  "isJSDocSatisfiesTag": [
+    "node"
+  ],
+  "isJSDocThrowsTag": [
+    "node"
+  ],
+  "isJSDocThisTag": [
+    "node"
+  ],
+  "isJSDocImportTag": [
+    "node"
+  ],
+  "isJSDocCallbackTag": [
+    "node"
+  ],
+  "isJSDocOverloadTag": [
+    "node"
+  ],
+  "isJSDocTypedefTag": [
+    "node"
+  ],
+  "isJSDocSignature": [
+    "node"
+  ],
+  "isJSDocNameReference": [
+    "node"
+  ],
+  "isSourceFile": [
+    "node"
+  ],
+  "isModuleDeclaration": [
+    "node"
+  ],
+  "isImportEqualsDeclaration": [
+    "node"
+  ],
+  "isExportDeclaration": [
+    "node"
+  ],
+  "isImportTypeNode": [
+    "node"
+  ],
+  "isImportClause": [
+    "node"
+  ],
+  "isImportSpecifier": [
+    "node"
+  ],
+  "isJSDocText": [
+    "node"
+  ],
+  "isJSDocLink": [
+    "node"
+  ],
+  "isJSDocLinkPlain": [
+    "node"
+  ],
+  "isJSDocLinkCode": [
+    "node"
+  ],
+  "isTypeParameterDeclaration": [
+    "node"
+  ],
+  "isSyntheticReferenceExpression": [
+    "node"
+  ],
+  "isJSDocTypeLiteral": [
+    "node"
+  ],
+  "isForInStatement": [
+    "node"
+  ],
+  "isForOfStatement": [
+    "node"
+  ],
+  "isObjectBindingPattern": [
+    "node"
+  ],
+  "isArrayBindingPattern": [
+    "node"
+  ],
+  "isJSDocParameterTag": [
+    "node"
+  ],
+  "isJSDocPropertyTag": [
+    "node"
+  ],
+  "isHeritageClauseElement": [
+    "node"
+  ],
+  "isAccessExpression": [
+    "node"
+  ],
+  "isDeclarationName": [
+    "node"
+  ],
+  "isModuleName": [
+    "node"
+  ],
+  "isModuleExportName": [
+    "node"
+  ],
+  "isPropertyName": [
+    "node"
+  ],
+  "isModuleBody": [
+    "node"
+  ],
+  "isJSDocFullName": [
+    "node"
+  ],
+  "isModuleReference": [
+    "node"
+  ],
+  "isNamedImportBindings": [
+    "node"
+  ],
+  "isNamedExportBindings": [
+    "node"
+  ],
+  "isMemberName": [
+    "node"
+  ],
+  "isEntityName": [
+    "node"
+  ],
+  "isBindingName": [
+    "node"
+  ],
+  "isModifierLike": [
+    "node"
+  ],
+  "isJsxChild": [
+    "node"
+  ],
+  "isJsxAttributeLike": [
+    "node"
+  ],
+  "isJsxAttributeName": [
+    "node"
+  ],
+  "isJsxAttributeValue": [
+    "node"
+  ],
+  "isCaseOrDefaultClause": [
+    "node"
+  ],
+  "isClassLikeDeclaration": [
+    "node"
+  ],
+  "isAccessorDeclaration": [
+    "node"
+  ],
+  "isLiteralLikeNode": [
+    "node"
+  ],
+  "isLiteralExpression": [
+    "node"
+  ],
+  "isUnionOrIntersectionTypeNode": [
+    "node"
+  ],
+  "isTemplateLiteralLikeNode": [
+    "node"
+  ],
+  "isTemplateMiddleOrTail": [
+    "node"
+  ],
+  "isTemplateLiteral": [
+    "node"
+  ],
+  "isTypePredicateParameterName": [
+    "node"
+  ],
+  "isImportAttributeName": [
+    "node"
+  ],
+  "isJSDocComment": [
+    "node"
+  ],
+  "isSignatureDeclaration": [
+    "node"
+  ],
+  "isStringLiteralLikeNode": [
+    "node"
+  ],
+  "isNumericOrStringLikeLiteral": [
+    "node"
+  ],
+  "isObjectLiteralLikeNode": [
+    "node"
+  ],
+  "isObjectTypeDeclaration": [
+    "node"
+  ],
+  "isJsxOpeningLikeElement": [
+    "node"
+  ],
+  "isNamedImportsOrExports": [
+    "node"
+  ],
+  "isBreakOrContinueStatement": [
+    "node"
+  ],
+  "isCallLikeExpression": [
+    "node"
+  ],
+  "isFunctionLikeDeclaration": [
+    "node"
+  ],
+  "isVariableOrParameterDeclaration": [
+    "node"
+  ],
+  "isVariableOrPropertyDeclaration": [
+    "node"
+  ],
+  "isCallOrNewExpression": [
+    "node"
+  ],
+  "isImportClauseOrBindingPattern": [
+    "node"
+  ],
+  "isAnyImportSyntax": [
+    "node"
+  ],
+  "isArrayBindingElement": [
+    "node"
+  ],
+  "isAssertionExpression": [
+    "node"
+  ],
+  "isBooleanLiteral": [
+    "node"
+  ],
+  "isDestructuringAssignment": [
+    "node"
+  ],
+  "isLiteralToken": [
+    "node"
+  ],
+  "isModifier": [
+    "node"
+  ],
+  "isObjectLiteralElementLike": [
+    "node"
+  ],
+  "isPropertyNameLiteral": [
+    "node"
+  ],
+  "isPseudoLiteralToken": [
+    "node"
+  ],
+  "isTemplateLiteralToken": [
+    "node"
+  ],
+  "isArrayDestructuringAssignment": [
+    "node"
+  ],
+  "isObjectDestructuringAssignment": [
+    "node"
+  ],
+  "isFunctionBody": [
+    "node"
+  ],
+  "isTriviaKind": [
+    "kind"
+  ],
+  "isPseudoLiteralKind": [
+    "kind"
+  ],
+  "isModifierKind": [
+    "kind"
+  ],
+  "isKeywordTypeKind": [
+    "kind"
+  ],
+  "isKeywordExpressionKind": [
+    "kind"
+  ],
+  "isJsxTokenKind": [
+    "kind"
+  ],
+  "isImportPhaseModifierKind": [
+    "kind"
+  ],
+  "isPostfixUnaryOperator": [
+    "kind"
+  ],
+  "isPrefixUnaryOperator": [
+    "kind"
+  ],
+  "isAssignmentOperator": [
+    "kind"
+  ],
+  "isBinaryOperator": [
+    "kind"
+  ],
+  "isExponentiationOperator": [
+    "kind"
+  ],
+  "isMultiplicativeOperator": [
+    "kind"
+  ],
+  "isMultiplicativeOperatorOrHigher": [
+    "kind"
+  ],
+  "isAdditiveOperator": [
+    "kind"
+  ],
+  "isAdditiveOperatorOrHigher": [
+    "kind"
+  ],
+  "isShiftOperator": [
+    "kind"
+  ],
+  "isShiftOperatorOrHigher": [
+    "kind"
+  ],
+  "isRelationalOperator": [
+    "kind"
+  ],
+  "isRelationalOperatorOrHigher": [
+    "kind"
+  ],
+  "isEqualityOperator": [
+    "kind"
+  ],
+  "isEqualityOperatorOrHigher": [
+    "kind"
+  ],
+  "isBitwiseOperator": [
+    "kind"
+  ],
+  "isBitwiseOperatorOrHigher": [
+    "kind"
+  ],
+  "isLogicalOperator": [
+    "kind"
+  ],
+  "isLogicalOperatorOrHigher": [
+    "kind"
+  ],
+  "isCompoundAssignmentOperator": [
+    "kind"
+  ],
+  "isAssignmentOperatorOrHigher": [
+    "kind"
+  ],
+  "isLogicalOrCoalescingAssignmentOperator": [
+    "kind"
+  ],
+  "isLiteralKind": [
+    "kind"
+  ],
+  "isPunctuationKind": [
+    "kind"
+  ],
+  "isKeywordKind": [
+    "kind"
+  ],
+  "isTokenKind": [
+    "kind"
+  ],
+  "isJSDocNodeKind": [
+    "kind"
+  ],
+  "isEndOfFile": [
+    "node"
+  ],
+  "isDotToken": [
+    "node"
+  ],
+  "isDotDotDotToken": [
+    "node"
+  ],
+  "isQuestionToken": [
+    "node"
+  ],
+  "isExclamationToken": [
+    "node"
+  ],
+  "isColonToken": [
+    "node"
+  ],
+  "isEqualsToken": [
+    "node"
+  ],
+  "isAsteriskToken": [
+    "node"
+  ],
+  "isEqualsGreaterThanToken": [
+    "node"
+  ],
+  "isPlusToken": [
+    "node"
+  ],
+  "isMinusToken": [
+    "node"
+  ],
+  "isQuestionDotToken": [
+    "node"
+  ],
+  "isAssertsKeyword": [
+    "node"
+  ],
+  "isAssertKeyword": [
+    "node"
+  ],
+  "isAwaitKeyword": [
+    "node"
+  ],
+  "isCaseKeyword": [
+    "node"
+  ],
+  "isAbstractKeyword": [
+    "node"
+  ],
+  "isAccessorKeyword": [
+    "node"
+  ],
+  "isAsyncKeyword": [
+    "node"
+  ],
+  "isConstKeyword": [
+    "node"
+  ],
+  "isDeclareKeyword": [
+    "node"
+  ],
+  "isDefaultKeyword": [
+    "node"
+  ],
+  "isExportKeyword": [
+    "node"
+  ],
+  "isInKeyword": [
+    "node"
+  ],
+  "isPrivateKeyword": [
+    "node"
+  ],
+  "isProtectedKeyword": [
+    "node"
+  ],
+  "isPublicKeyword": [
+    "node"
+  ],
+  "isReadonlyKeyword": [
+    "node"
+  ],
+  "isOutKeyword": [
+    "node"
+  ],
+  "isOverrideKeyword": [
+    "node"
+  ],
+  "isStaticKeyword": [
+    "node"
+  ],
+  "isBinaryOperatorToken": [
+    "node"
+  ],
+  "isAssignmentOperatorToken": [
+    "node"
+  ],
+  "isNullLiteral": [
+    "node"
+  ],
+  "isTrueLiteral": [
+    "node"
+  ],
+  "isFalseLiteral": [
+    "node"
+  ],
+  "isThisExpression": [
+    "node"
+  ],
+  "isSuperExpression": [
+    "node"
+  ],
+  "isImportExpression": [
+    "node"
+  ],
+  "canHaveDecorators": [
+    "node"
+  ],
+  "canHaveModifiers": [
+    "node"
+  ],
+  "isAutoAccessorPropertyDeclaration": [
+    "node"
+  ],
+  "isTypeNode": [
+    "node"
+  ],
+  "isTypeNodeKind": [
+    "kind"
+  ],
+  "isStatement": [
+    "node"
+  ],
+  "isExpression": [
+    "node"
+  ],
+  "isValidTypeOnlyAliasUseSite": [
+    "useSite"
+  ],
+  "isInJSDoc": [
+    "node"
+  ],
+  "isPartOfTypeQuery": [
+    "node"
+  ],
+  "isIdentifierInNonEmittingHeritageClause": [
+    "node"
+  ],
+  "isPartOfPossiblyValidTypeOrAbstractComputedPropertyName": [
+    "node"
+  ],
+  "isShorthandPropertyNameUseSite": [
+    "useSite"
+  ],
+  "findAncestor": [
+    "node",
+    "callback"
+  ],
+  "isExpressionNode": [
+    "node"
+  ],
+  "isImportCall": [
+    "node"
+  ],
+  "isJSDocLinkLike": [
+    "node"
+  ],
+  "isInJSDocNameReference": [
+    "node"
+  ],
+  "isInExpressionContext": [
+    "node"
+  ],
+  "isPartOfTypeExpressionWithTypeArguments": [
+    "node"
+  ],
+  "isForStatementExpression": [
+    "node",
+    "parent"
+  ],
+  "isForInOrOfStatementExpression": [
+    "node",
+    "parent"
+  ],
+  "isJSXTagName": [
+    "node"
+  ],
+  "isBlockOrExpression": [
+    "node"
+  ],
+  "isLeftHandSideExpression": [
+    "node"
+  ],
+  "skipPartiallyEmittedExpressions": [
+    "node"
+  ],
+  "isLeftHandSideExpressionKind": [
+    "kind"
+  ],
+  "isUnaryExpression": [
+    "node"
+  ],
+  "isUnaryExpressionKind": [
+    "kind"
+  ],
+  "isOuterExpression": [
+    "node",
+    "param"
+  ],
+  "skipOuterExpressions": [
+    "node",
+    "param"
+  ],
+  "isJSDocTypeAssertion": [
+    "node"
+  ],
+  "isBindingPattern": [
+    "node"
+  ],
+  "isConciseBody": [
+    "node"
+  ],
+  "isForInitializer": [
+    "node"
+  ],
+  "isQuestionOrExclamationToken": [
+    "node"
+  ],
+  "isIdentifierOrThisTypeNode": [
+    "node"
+  ],
+  "isReadonlyKeywordOrPlusOrMinusToken": [
+    "node"
+  ],
+  "isQuestionOrPlusOrMinusToken": [
+    "node"
+  ],
+  "isTemplateMiddleOrTemplateTail": [
+    "node"
+  ],
+  "isLiteralTypeLiteral": [
+    "node"
+  ],
+  "isIdentifierOrJSDocNamespaceDeclaration": [
+    "node"
+  ],
+  "isJSDocTypeExpressionOrJSDocTypeLiteral": [
+    "node"
+  ],
+  "isJsxTagNameExpression": [
+    "node"
+  ],
+  "isCallChain": [
+    "node"
+  ],
+  "isClassElement": [
+    "node"
+  ],
+  "isConstTypeReference": [
+    "node"
+  ],
+  "isDeclarationStatement": [
+    "node"
+  ],
+  "isElementAccessChain": [
+    "node"
+  ],
+  "isEmptyBindingElement": [
+    "node"
+  ],
+  "isEmptyBindingPattern": [
+    "node"
+  ],
+  "isFunctionLike": [
+    "node"
+  ],
+  "isFunctionOrConstructorTypeNode": [
+    "node"
+  ],
+  "isImportOrExportSpecifier": [
+    "node"
+  ],
+  "isIterationStatement": [
+    "node",
+    "lookInLabeledStatements"
+  ],
+  "isJsxCallLike": [
+    "node"
+  ],
+  "isNonNullChain": [
+    "node"
+  ],
+  "isNullishCoalesce": [
+    "node"
+  ],
+  "isObjectLiteralElement": [
+    "node"
+  ],
+  "isOptionalChain": [
+    "node"
+  ],
+  "isParameterPropertyDeclaration": [
+    "node",
+    "parent"
+  ],
+  "isPropertyAccessChain": [
+    "node"
+  ],
+  "isPropertyAccessOrQualifiedName": [
+    "node"
+  ],
+  "isRestParameter": [
+    "node"
+  ],
+  "isStringLiteralOrJsxExpression": [
+    "node"
+  ],
+  "isStringTextContainingNode": [
+    "node"
+  ],
+  "isTypeElement": [
+    "node"
+  ],
+  "isClassOrTypeElement": [
+    "node"
+  ],
+  "isTypeOnlyImportDeclaration": [
+    "node"
+  ],
+  "isTypeOnlyExportDeclaration": [
+    "node"
+  ],
+  "isTypeOnlyImportOrExportDeclaration": [
+    "node"
+  ],
+  "isPartOfTypeOnlyImportOrExportDeclaration": [
+    "node"
+  ],
+  "isPartOfTypeNode": [
+    "node"
+  ],
+  "isTypeExpression": [
+    "node"
+  ],
+  "getJSDocTags": [
+    "node"
+  ],
+  "getAllJSDocTags": [
+    "node",
+    "predicate"
+  ],
+  "getAllJSDocTagsOfKind": [
+    "node",
+    "kind"
+  ],
+  "getTextOfJSDocComment": [
+    "comment"
+  ],
+  "isVariableLike": [
+    "node"
+  ],
+  "getJSDocNodes": [
+    "node"
+  ],
+  "ownsJSDocTag": [
+    "hostNode",
+    "tag"
+  ],
+  "filterOwnedJSDocTags": [
+    "hostNode",
+    "comments"
+  ],
+  "getJSDocParameterTags": [
+    "param"
+  ],
+  "getJSDocTypeParameterTags": [
+    "typeParam"
+  ],
+  "getNextJSDocCommentLocation": [
+    "node"
+  ],
+  "getJSDocCommentsAndTags": [
+    "hostNode"
+  ],
+  "formatJSDocLink": [
+    "link"
+  ],
+  "entityNameToString": [
+    "name"
+  ],
+  "getModifiers": [
+    "node"
+  ],
+  "modifierToFlag": [
+    "kind"
+  ],
+  "tokenIsIdentifierOrKeyword": [
+    "token"
+  ],
+  "tokenIsIdentifierOrKeywordOrGreaterThan": [
+    "token"
+  ],
+  "identifierToKeywordKind": [
+    "node"
+  ],
+  "hasJSDocTag": [
+    "text",
+    "offset",
+    "param"
+  ],
+  "scanJSDocCommentForTags": [
+    "text",
+    "tokenFlags"
+  ],
+  "lookupInUnicodeMap": [
+    "code",
+    "map"
+  ],
+  "isUnicodeIdentifierStart": [
+    "code"
+  ],
+  "isUnicodeIdentifierPart": [
+    "code"
+  ],
+  "makeReverseMap": [
+    "source"
+  ],
+  "tokenToString": [
+    "t"
+  ],
+  "stringToToken": [
+    "s"
+  ],
+  "characterCodeToRegularExpressionFlag": [
+    "ch"
+  ],
+  "computeLineStarts": [
+    "text"
+  ],
+  "isWhiteSpaceLike": [
+    "ch"
+  ],
+  "isWhiteSpaceSingleLine": [
+    "ch"
+  ],
+  "isLineBreak": [
+    "ch"
+  ],
+  "isDigit": [
+    "ch"
+  ],
+  "isHexDigit": [
+    "ch"
+  ],
+  "isOctalDigit": [
+    "ch"
+  ],
+  "couldStartTrivia": [
+    "text",
+    "pos"
+  ],
+  "skipTrivia": [
+    "text",
+    "pos",
+    "stopAfterLineBreak",
+    "stopAtComments",
+    "inJSDoc"
+  ],
+  "isConflictMarkerTrivia": [
+    "text",
+    "pos"
+  ],
+  "scanConflictMarkerTrivia": [
+    "text",
+    "pos"
+  ],
+  "isShebangTrivia": [
+    "text",
+    "pos"
+  ],
+  "scanShebangTrivia": [
+    "text",
+    "pos"
+  ],
+  "iterateCommentRanges": [
+    "reduce",
+    "text",
+    "pos",
+    "trailing",
+    "cb",
+    "state",
+    "initial"
+  ],
+  "appendCommentRange": [
+    "pos",
+    "end",
+    "kind",
+    "hasTrailingNewLine",
+    "_state",
+    "param"
+  ],
+  "forEachLeadingCommentRange": [
+    "text",
+    "pos",
+    "cb",
+    "state"
+  ],
+  "forEachTrailingCommentRange": [
+    "text",
+    "pos",
+    "cb",
+    "state"
+  ],
+  "reduceEachLeadingCommentRange": [
+    "text",
+    "pos",
+    "cb",
+    "state",
+    "initial"
+  ],
+  "reduceEachTrailingCommentRange": [
+    "text",
+    "pos",
+    "cb",
+    "state",
+    "initial"
+  ],
+  "getLeadingCommentRanges": [
+    "text",
+    "pos"
+  ],
+  "getTrailingCommentRanges": [
+    "text",
+    "pos"
+  ],
+  "getShebang": [
+    "text"
+  ],
+  "isIdentifierStart": [
+    "ch",
+    "_languageVersion"
+  ],
+  "isIdentifierPart": [
+    "ch",
+    "_languageVersion",
+    "identifierVariant"
+  ],
+  "isIdentifierText": [
+    "name",
+    "_languageVersion",
+    "identifierVariant"
+  ],
+  "codePointAt": [
+    "s",
+    "i"
+  ],
+  "charSize": [
+    "ch"
+  ],
+  "utf16EncodeAsString": [
+    "codePoint"
+  ],
+  "parsePseudoBigInt": [
+    "stringValue"
+  ],
+  "createScanner": [
+    "skipTrivia",
+    "param",
+    "textInitial",
+    "start",
+    "length"
+  ],
+  "codePointUnchecked": [
+    "pos"
+  ],
+  "codePointChecked": [
+    "pos"
+  ],
+  "charCodeUnchecked": [
+    "pos"
+  ],
+  "charCodeChecked": [
+    "pos"
+  ],
+  "scanNumberFragment": [],
+  "scanNumber": [],
+  "checkForIdentifierStartAfterNumericLiteral": [],
+  "scanDigits": [],
+  "scanExactNumberOfHexDigits": [
+    "count",
+    "canHaveSeparators"
+  ],
+  "scanMinimumNumberOfHexDigits": [
+    "count",
+    "canHaveSeparators"
+  ],
+  "scanHexDigits": [
+    "minCount",
+    "scanAsManyAsPossible",
+    "canHaveSeparators"
+  ],
+  "scanString": [
+    "param"
+  ],
+  "scanTemplateAndSetTokenValue": [
+    "shouldEmitInvalidEscapeError"
+  ],
+  "scanEscapeSequence": [
+    "flags"
+  ],
+  "scanExtendedUnicodeEscape": [],
+  "peekUnicodeEscape": [],
+  "peekExtendedUnicodeEscape": [],
+  "scanIdentifierParts": [],
+  "getIdentifierToken": [],
+  "scanBinaryOrOctalDigits": [
+    "base"
+  ],
+  "checkBigIntSuffix": [],
+  "scan": [],
+  "reScanInvalidIdentifier": [],
+  "scanIdentifier": [
+    "startCharacter"
+  ],
+  "reScanGreaterToken": [],
+  "reScanAsteriskEqualsToken": [],
+  "reScanSlashToken": [],
+  "appendIfCommentDirective": [
+    "commentDirectives",
+    "text",
+    "commentDirectiveRegEx",
+    "lineStart"
+  ],
+  "getDirectiveFromComment": [
+    "text",
+    "commentDirectiveRegEx"
+  ],
+  "reScanTemplateToken": [
+    "isTaggedTemplate"
+  ],
+  "reScanTemplateHeadOrNoSubstitutionTemplate": [],
+  "reScanJsxToken": [
+    "param"
+  ],
+  "reScanLessThanToken": [],
+  "reScanHashToken": [],
+  "reScanQuestionToken": [],
+  "scanJsxToken": [
+    "param"
+  ],
+  "scanJsxIdentifier": [],
+  "scanJsxAttributeValue": [],
+  "reScanJsxAttributeValue": [],
+  "scanJSDocCommentTextToken": [
+    "inBackticks"
+  ],
+  "scanJsDocToken": [],
+  "speculationHelper": [
+    "callback",
+    "isLookahead"
+  ],
+  "scanRange": [
+    "start",
+    "length",
+    "callback"
+  ],
+  "lookAhead": [
+    "callback"
+  ],
+  "tryScan": [
+    "callback"
+  ],
+  "getText": [],
+  "clearCommentDirectives": [],
+  "setText": [
+    "newText",
+    "start",
+    "length"
+  ],
+  "setLanguageVariant": [
+    "variant"
+  ],
+  "resetTokenState": [
+    "position"
+  ],
+  "setSkipJsDocLeadingAsterisks": [
+    "skip"
+  ],
+  "SpanMap": {
+    "segments": [],
+    "originalIndex": [],
+    "constructor": [
+      "segments"
+    ],
+    "isExact": [
+      "fidelity"
+    ],
+    "isSingleSegment": [
+      "fidelity"
+    ],
+    "isNone": [
+      "fidelity"
+    ],
+    "virtualToOriginalSpan": [
+      "range"
+    ],
+    "virtualToOriginalSpanForFeature": [
+      "range",
+      "feature"
+    ],
+    "virtualToOriginalPosition": [
+      "position"
+    ],
+    "virtualToOriginalPositionForFeature": [
+      "position",
+      "feature"
+    ],
+    "originalToVirtualPositions": [
+      "position",
+      "feature"
+    ],
+    "originalToVirtualSpans": [
+      "range",
+      "feature"
+    ],
+    "mapRange": [
+      "range",
+      "segments",
+      "reverse"
+    ],
+    "mapPoint": [
+      "position",
+      "segments",
+      "reverse"
+    ],
+    "getOriginalIndex": [],
+    "virtualRangeSupportsFeature": [
+      "range",
+      "feature"
+    ]
+  },
+  "originalStartProjections": [
+    "segments",
+    "start",
+    "feature"
+  ],
+  "originalEndProjections": [
+    "segments",
+    "end",
+    "feature"
+  ],
+  "originalToVirtualSpansInSegments": [
+    "segments",
+    "start",
+    "end",
+    "feature"
+  ],
+  "sameOriginalRange": [
+    "left",
+    "right"
+  ],
+  "segmentsAtOriginalPosition": [
+    "index",
+    "position"
+  ],
+  "segmentsEndingAtOrAfter": [
+    "index",
+    "limit",
+    "position",
+    "includeEnd"
+  ],
+  "collectSegmentsEndingAtOrAfter": [
+    "index",
+    "node",
+    "start",
+    "end",
+    "limit",
+    "position",
+    "includeEnd",
+    "results"
+  ],
+  "firstOriginalSegmentAtOrAfter": [
+    "segments",
+    "position"
+  ],
+  "firstOriginalSegmentAfter": [
+    "segments",
+    "position"
+  ],
+  "segmentGroupsAtOriginalPosition": [
+    "index",
+    "position"
+  ],
+  "supportsFeature": [
+    "segment",
+    "feature"
+  ],
+  "segmentIndexAt": [
+    "segments",
+    "position",
+    "reverse"
+  ],
+  "insertionPoint": [
+    "segments",
+    "previous",
+    "reverse"
+  ],
+  "mapVerbatimPosition": [
+    "segment",
+    "position",
+    "reverse"
+  ],
+  "mapBoundary": [
+    "segments",
+    "position",
+    "index",
+    "inside",
+    "reverse",
+    "high"
+  ],
+  "targetRange": [
+    "segment",
+    "reverse"
+  ],
+  "clamp": [
+    "value",
+    "low",
+    "high"
+  ],
+  "getSyntaxKindNames": [],
+  "formatSyntaxKind": [
+    "kind"
+  ],
+  "setOriginalNode": [
+    "node",
+    "original"
+  ],
+  "getOriginalNode": [
+    "node"
+  ],
+  "unescapeLeadingUnderscores": [
+    "identifier"
+  ],
+  "symbolName": [
+    "symbol"
+  ],
+  "escapeLeadingUnderscores": [
+    "identifier"
+  ],
+  "tryGetAmbientModuleNameFromSymbolName": [
+    "name"
+  ],
+  "tryCast": [
+    "value",
+    "test"
+  ],
+  "cast": [
+    "value",
+    "test"
+  ],
+  "hasExpression": [
+    "node"
+  ],
+  "hasInitializer": [
+    "node"
+  ],
+  "hasObjectAssignmentInitializer": [
+    "node"
+  ],
+  "isExternalModule": [
+    "file"
+  ],
+  "hasRestParameter": [
+    "node"
+  ],
+  "isExternalModuleNameRelative": [
+    "moduleName"
+  ],
+  "getRootDeclaration": [
+    "node"
+  ],
+  "getModifierFlags": [
+    "node"
+  ],
+  "getCombinedModifierFlags": [
+    "node"
+  ],
+  "getCombinedNodeFlags": [
+    "node"
+  ],
+  "getCombinedFlags": [
+    "node",
+    "getFlags"
+  ],
+  "skipParentheses": [
+    "node"
+  ],
+  "getElementOrPropertyAccessName": [
+    "node"
+  ],
+  "getNameText": [
+    "node"
+  ],
+  "isEntityNameExpression": [
+    "node",
+    "param"
+  ],
+  "isBindableStaticAccessExpression": [
+    "node",
+    "excludeThisKeyword"
+  ],
+  "isBindableStaticNameExpression": [
+    "node",
+    "excludeThisKeyword"
+  ],
+  "isModuleExportsAccessExpression": [
+    "node"
+  ],
+  "isBindableObjectDefinePropertyCall": [
+    "node"
+  ],
+  "getAssignmentDeclarationKind": [
+    "node"
+  ],
+  "getDeclaredName": [
+    "declaration"
+  ],
+  "getNonAssignedNameOfDeclaration": [
+    "declaration"
+  ],
+  "getAssignedName": [
+    "node"
+  ],
+  "getNameOfDeclaration": [
+    "declaration"
+  ],
+  "cloneSourceFileData": [
+    "sourceFile"
+  ],
+  "visitNodesArray": [
+    "nodes",
+    "visitor"
+  ],
+  "visitEachChild": [
+    "node",
+    "visitor"
+  ],
+  "visitNodeForEachChild": [
+    "cbNode",
+    "node"
+  ],
+  "visitNodesForEachChild": [
+    "cbNode",
+    "cbNodes",
+    "nodes"
+  ],
+  "forEachChildOfJSDocParameterOrPropertyTag": [
+    "data",
+    "cbNode",
+    "cbNodes"
+  ],
+  "yieldEachChildOfJSDocParameterOrPropertyTag": [
+    "data"
+  ],
+  "visitEachChildOfJSDocParameterOrPropertyTag": [
+    "node",
+    "visitor"
+  ],
+  "hasProperty": [
+    "map",
+    "key"
+  ],
+  "assertNever": [
+    "member",
+    "param",
+    "stackCrawlMark"
+  ],
+  "hasPackageName": [
+    "value"
+  ],
+  "createTypeScriptModuleLoader": [
+    "packageJsonPath"
+  ],
+  "importModule": [
+    "exportPath"
+  ],
+  "WasmTransport": {
+    "lastBytesSent": [],
+    "lastBytesReceived": [],
+    "exports": [],
+    "callbacks": [],
+    "fileSystemCallbacks": [],
+    "fs": [],
+    "stack": [],
+    "started": [],
+    "closed": [],
+    "poisoned": [],
+    "constructor": [
+      "options"
+    ],
+    "setFileSystem": [
+      "fs"
+    ],
+    "requestSync": [
+      "method",
+      "payload"
+    ],
+    "requestBinarySync": [
+      "method",
+      "payload"
+    ],
+    "request": [
+      "method",
+      "payload"
+    ],
+    "requestBinary": [
+      "method",
+      "payload"
+    ],
+    "registerCallback": [
+      "name",
+      "callback"
+    ],
+    "unregisterCallback": [
+      "name"
+    ],
+    "setFile": [
+      "path",
+      "content"
+    ],
+    "readFile": [
+      "path"
+    ],
+    "removeFile": [
+      "path"
+    ],
+    "close": [],
+    "startRequest": [
+      "method",
+      "payload"
+    ],
+    "unwrap": [
+      "frame",
+      "settlement"
+    ],
+    "pump": [],
+    "settle": [
+      "frame",
+      "settlement"
+    ],
+    "invokeCallback": [
+      "method",
+      "payload"
+    ],
+    "abort": [
+      "error"
+    ],
+    "ensureStarted": [],
+    "send": [
+      "type",
+      "method",
+      "payload"
+    ],
+    "writeRequest": [
+      "first",
+      "second"
+    ],
+    "readResponseText": [],
+    "readResponseMethod": [],
+    "readResponsePayloadText": [],
+    "readResponsePayload": [],
+    "readResponseBytes": [],
+    "callExport": [
+      "fn"
+    ],
+    "isPoisoned": [],
+    "poison": [
+      "error"
+    ],
+    "poisonLocal": [
+      "error"
+    ],
+    "ensureOpen": []
+  },
+  "toError": [
+    "error"
+  ],
+  "createPoisonedError": [
+    "cause"
+  ],
+  "decode": [
+    "response"
+  ],
+  "toResponse": [
+    "settlement"
+  ],
+  "succeed": [
+    "result"
+  ],
+  "getReactorExports": [
+    "instance"
+  ],
+  "instantiateWasm": [
+    "module",
+    "param"
+  ],
+  "instantiateWasmSync": [
+    "module",
+    "param"
+  ],
+  "createWasiHost": [
+    "options"
+  ],
+  "getMemory": [],
+  "getView": [],
+  "argsSizesGet": [
+    "countPointer",
+    "sizePointer"
+  ],
+  "clockTimeGet": [
+    "clockId",
+    "_precision",
+    "timePointer"
+  ],
+  "fdFdstatGet": [
+    "fd",
+    "statPointer"
+  ],
+  "fdFdstatSetFlags": [
+    "fd",
+    "_flags"
+  ],
+  "fdRead": [
+    "fd",
+    "_iovsPointer",
+    "_iovsLength",
+    "readPointer"
+  ],
+  "fdWrite": [
+    "fd",
+    "iovsPointer",
+    "iovsLength",
+    "writtenPointer"
+  ],
+  "fdClose": [
+    "fd"
+  ],
+  "isOpenStdioDescriptor": [
+    "fd"
+  ],
+  "randomGet": [
+    "bufferPointer",
+    "bufferLength"
+  ],
+  "pollOneoff": [
+    "subscriptionsPointer",
+    "eventsPointer",
+    "subscriptionsLength",
+    "eventsLengthPointer"
+  ],
+  "unsupported": [],
+  "getExePath": [
+    "param"
+  ],
+  "normalizeWinPath": [
+    "p"
+  ],
+  "resolvePlatformPackageJson": [
+    "fromPackageJsonPath",
+    "name"
+  ],
+  "isTrustedUid": [
+    "uid"
+  ],
+  "checkOwnedBelowCommonAncestor": [
+    "targetPath",
+    "basePath"
+  ],
+  "BrowserMessageReader": {
+    "_onData": [],
+    "_messageListener": [],
+    "constructor": [
+      "port"
+    ],
+    "listen": [
+      "callback"
+    ]
+  },
+  "BrowserMessageWriter": {
+    "port": [],
+    "errorCount": [],
+    "constructor": [
+      "port"
+    ],
+    "write": [
+      "msg"
+    ],
+    "handleError": [
+      "error",
+      "msg"
+    ],
+    "end": []
+  },
+  "createMessageConnection": [
+    "input",
+    "output",
+    "logger",
+    "options"
+  ],
+  "QueueMicrotaskImpl": {
+    "isDisposed": [],
+    "constructor": [
+      "callback",
+      "param"
+    ],
+    "dispose": []
+  },
+  "PromiseImpl": {
+    "isDisposed": [],
+    "constructor": [
+      "callback",
+      "param"
+    ],
+    "dispose": []
+  },
+  "ReadableStreamWrapper": {
+    "stream": [],
+    "constructor": [
+      "stream"
+    ],
+    "onClose": [
+      "listener"
+    ],
+    "onError": [
+      "listener"
+    ],
+    "onEnd": [
+      "listener"
+    ],
+    "onData": [
+      "listener"
+    ]
+  },
+  "WritableStreamWrapper": {
+    "stream": [],
+    "constructor": [
+      "stream"
+    ],
+    "onClose": [
+      "listener"
+    ],
+    "onError": [
+      "listener"
+    ],
+    "onEnd": [
+      "listener"
+    ],
+    "write": [
+      "data",
+      "encoding"
+    ],
+    "end": []
+  },
+  "RIL": [],
+  "install": [],
+  "CancellationTokenSource": {
+    "_token": [],
+    "token": [],
+    "cancel": [],
+    "dispose": []
+  },
+  "ownKeys": [
+    "o"
+  ],
+  "is": [
+    "value"
+  ],
+  "MutableToken": {
+    "_isCancelled": [],
+    "_emitter": [],
+    "cancel": [],
+    "isCancellationRequested": [],
+    "onCancellationRequested": [],
+    "dispose": []
+  },
+  "ProgressType": {
+    "__": [],
+    "_pr": [],
+    "constructor": []
+  },
+  "ConnectionError": {
+    "code": [],
+    "constructor": [
+      "code",
+      "message"
+    ]
+  },
+  "fromString": [
+    "value"
+  ],
+  "toString": [
+    "value"
+  ],
+  "cancelUndispatched": [
+    "_message"
+  ],
+  "isListening": [],
+  "isClosed": [],
+  "isDisposed": [],
+  "closeHandler": [],
+  "readErrorHandler": [
+    "error"
+  ],
+  "writeErrorHandler": [
+    "data"
+  ],
+  "createRequestQueueKey": [
+    "id"
+  ],
+  "createResponseQueueKey": [
+    "id"
+  ],
+  "createNotificationQueueKey": [],
+  "addMessageToQueue": [
+    "queue",
+    "message"
+  ],
+  "triggerMessageQueue": [],
+  "handleMessage": [
+    "message"
+  ],
+  "handleRequest": [
+    "requestMessage"
+  ],
+  "reply": [
+    "resultOrError",
+    "method",
+    "startTime"
+  ],
+  "replyError": [
+    "error",
+    "method",
+    "startTime"
+  ],
+  "handleResponse": [
+    "responseMessage"
+  ],
+  "handleNotification": [
+    "message"
+  ],
+  "handleInvalidMessage": [
+    "message"
+  ],
+  "stringifyTrace": [
+    "params"
+  ],
+  "traceSendingRequest": [
+    "message"
+  ],
+  "traceSendingNotification": [
+    "message"
+  ],
+  "traceSendingResponse": [
+    "message",
+    "method",
+    "startTime"
+  ],
+  "traceReceivedRequest": [
+    "message"
+  ],
+  "traceReceivedNotification": [
+    "message"
+  ],
+  "traceReceivedResponse": [
+    "message",
+    "responsePromise"
+  ],
+  "logLSPMessage": [
+    "type",
+    "message"
+  ],
+  "throwIfClosedOrDisposed": [],
+  "throwIfListening": [],
+  "throwIfNotListening": [],
+  "undefinedToNull": [
+    "param"
+  ],
+  "nullToUndefined": [
+    "param"
+  ],
+  "isNamedParam": [
+    "param"
+  ],
+  "computeSingleParam": [
+    "parameterStructures",
+    "param"
+  ],
+  "computeMessageParams": [
+    "type",
+    "params"
+  ],
+  "sendCancellation": [
+    "connection",
+    "id"
+  ],
+  "resolveWithCleanup": [
+    "r"
+  ],
+  "rejectWithCleanup": [
+    "r"
+  ],
+  "create": [
+    "func"
+  ],
+  "getEncodingHeaderValue": [
+    "encodings"
+  ],
+  "parseEncodingHeaderValue": [
+    "value"
+  ],
+  "parseEncoding": [
+    "value"
+  ],
+  "Emitter": {
+    "_options": [],
+    "_noop": [],
+    "_event": [],
+    "_callbacks": [],
+    "constructor": [
+      "_options"
+    ],
+    "event": [],
+    "fire": [
+      "event"
+    ],
+    "dispose": []
+  },
+  "CallbackList": {
+    "_callbacks": [],
+    "_contexts": [],
+    "add": [
+      "callback",
+      "param",
+      "bucket"
+    ],
+    "remove": [
+      "callback",
+      "param"
+    ],
+    "invoke": [
+      "param"
+    ],
+    "isEmpty": [],
+    "dispose": []
+  },
+  "boolean": [
+    "value"
+  ],
+  "string": [
+    "value"
+  ],
+  "number": [
+    "value"
+  ],
+  "error": [
+    "value"
+  ],
+  "func": [
+    "value"
+  ],
+  "array": [
+    "value"
+  ],
+  "stringArray": [
+    "value"
+  ],
+  "LinkedMap": {
+    "_map": [],
+    "_head": [],
+    "_tail": [],
+    "_size": [],
+    "_state": [],
+    "constructor": [],
+    "clear": [],
+    "isEmpty": [],
+    "size": [],
+    "first": [],
+    "last": [],
+    "before": [
+      "key"
+    ],
+    "after": [
+      "key"
+    ],
+    "has": [
+      "key"
+    ],
+    "get": [
+      "key",
+      "param"
+    ],
+    "set": [
+      "key",
+      "value",
+      "param"
+    ],
+    "delete": [
+      "key"
+    ],
+    "remove": [
+      "key"
+    ],
+    "shift": [],
+    "forEach": [
+      "callbackfn",
+      "thisArg"
+    ],
+    "keys": [],
+    "values": [],
+    "entries": [],
+    "trimOld": [
+      "newSize"
+    ],
+    "addItemFirst": [
+      "item"
+    ],
+    "addItemLast": [
+      "item"
+    ],
+    "removeItem": [
+      "item"
+    ],
+    "touch": [
+      "item",
+      "touch"
+    ],
+    "toJSON": [],
+    "fromJSON": [
+      "data"
+    ]
+  },
+  "LRUCache": {
+    "_limit": [],
+    "_ratio": [],
+    "constructor": [
+      "limit",
+      "param"
+    ],
+    "limit": [
+      "limit"
+    ],
+    "ratio": [
+      "ratio"
+    ],
+    "get": [
+      "key",
+      "param"
+    ],
+    "peek": [
+      "key"
+    ],
+    "set": [
+      "key",
+      "value"
+    ],
+    "checkTrim": []
+  },
+  "AbstractMessageBuffer": {
+    "_encoding": [],
+    "_chunks": [],
+    "_totalLength": [],
+    "constructor": [
+      "param"
+    ],
+    "encoding": [],
+    "append": [
+      "chunk"
+    ],
+    "tryReadHeaders": [
+      "param"
+    ],
+    "tryReadBody": [
+      "length"
+    ],
+    "numberOfBytes": [],
+    "_read": [
+      "byteCount"
+    ]
+  },
+  "AbstractMessageReader": {
+    "errorEmitter": [],
+    "closeEmitter": [],
+    "partialMessageEmitter": [],
+    "constructor": [],
+    "dispose": [],
+    "onError": [],
+    "fireError": [
+      "error"
+    ],
+    "onClose": [],
+    "fireClose": [],
+    "onPartialMessage": [],
+    "firePartialMessage": [
+      "info"
+    ],
+    "asError": [
+      "error"
+    ]
+  },
+  "ReadableStreamMessageReader": {
+    "readable": [],
+    "options": [],
+    "callback": [],
+    "nextMessageLength": [],
+    "messageToken": [],
+    "buffer": [],
+    "partialMessageTimer": [],
+    "_partialMessageTimeout": [],
+    "readSemaphore": [],
+    "constructor": [
+      "readable",
+      "options"
+    ],
+    "partialMessageTimeout": [],
+    "listen": [
+      "callback"
+    ],
+    "onData": [
+      "data"
+    ],
+    "clearPartialMessageTimer": [],
+    "setPartialMessageTimer": []
+  },
+  "fromOptions": [
+    "options"
+  ],
+  "AbstractMessageWriter": {
+    "errorEmitter": [],
+    "closeEmitter": [],
+    "constructor": [],
+    "dispose": [],
+    "onError": [],
+    "fireError": [
+      "error",
+      "message",
+      "count"
+    ],
+    "onClose": [],
+    "fireClose": [],
+    "asError": [
+      "error"
+    ]
+  },
+  "WriteableStreamMessageWriter": {
+    "writable": [],
+    "options": [],
+    "errorCount": [],
+    "writeSemaphore": [],
+    "constructor": [
+      "writable",
+      "options"
+    ],
+    "write": [
+      "msg"
+    ],
+    "doWrite": [
+      "msg",
+      "headers",
+      "data"
+    ],
+    "handleError": [
+      "error",
+      "msg"
+    ],
+    "end": []
+  },
+  "ResponseError": {
+    "code": [],
+    "data": [],
+    "constructor": [
+      "code",
+      "message",
+      "data"
+    ],
+    "toJson": []
+  },
+  "ParameterStructures": {
+    "kind": [],
+    "auto": [],
+    "byPosition": [],
+    "byName": [],
+    "constructor": [
+      "kind"
+    ],
+    "is": [
+      "value"
+    ],
+    "toString": []
+  },
+  "AbstractMessageSignature": {
+    "method": [],
+    "numberOfParams": [],
+    "constructor": [
+      "method",
+      "numberOfParams"
+    ],
+    "parameterStructures": []
+  },
+  "RequestType0": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType": {
+    "_parameterStructures": [],
+    "_": [],
+    "constructor": [
+      "method",
+      "param"
+    ],
+    "parameterStructures": []
+  },
+  "RequestType1": {
+    "_parameterStructures": [],
+    "_": [],
+    "constructor": [
+      "method",
+      "param"
+    ],
+    "parameterStructures": []
+  },
+  "RequestType2": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType3": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType4": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType5": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType6": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType7": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType8": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "RequestType9": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType": {
+    "_parameterStructures": [],
+    "_": [],
+    "constructor": [
+      "method",
+      "param"
+    ],
+    "parameterStructures": []
+  },
+  "NotificationType0": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType1": {
+    "_parameterStructures": [],
+    "_": [],
+    "constructor": [
+      "method",
+      "param"
+    ],
+    "parameterStructures": []
+  },
+  "NotificationType2": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType3": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType4": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType5": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType6": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType7": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType8": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "NotificationType9": {
+    "_": [],
+    "constructor": [
+      "method"
+    ]
+  },
+  "isRequest": [
+    "message"
+  ],
+  "isNotification": [
+    "message"
+  ],
+  "isResponse": [
+    "message"
+  ],
+  "RAL": [],
+  "Semaphore": {
+    "_capacity": [],
+    "_active": [],
+    "_waiting": [],
+    "constructor": [
+      "param"
+    ],
+    "lock": [
+      "thunk"
+    ],
+    "active": [],
+    "runNext": [],
+    "doRunNext": []
+  },
+  "SharedArraySenderStrategy": {
+    "buffers": [],
+    "constructor": [],
+    "enableCancellation": [
+      "request"
+    ],
+    "sendCancellation": [
+      "_conn",
+      "id"
+    ],
+    "cleanup": [
+      "id"
+    ],
+    "dispose": []
+  },
+  "SharedArrayReceiverStrategy": {
+    "kind": [],
+    "createCancellationTokenSource": [
+      "request"
+    ]
+  },
+  "SharedArrayBufferCancellationToken": {
+    "data": [],
+    "constructor": [
+      "buffer"
+    ],
+    "isCancellationRequested": [],
+    "onCancellationRequested": []
+  },
+  "SharedArrayBufferCancellationTokenSource": {
+    "token": [],
+    "constructor": [
+      "buffer"
+    ],
+    "cancel": [],
+    "dispose": []
+  },
+  "IPCMessageReader": {
+    "process": [],
+    "constructor": [
+      "process"
+    ],
+    "listen": [
+      "callback"
+    ]
+  },
+  "IPCMessageWriter": {
+    "process": [],
+    "errorCount": [],
+    "constructor": [
+      "process"
+    ],
+    "write": [
+      "msg"
+    ],
+    "handleError": [
+      "error",
+      "msg"
+    ],
+    "end": []
+  },
+  "PortMessageReader": {
+    "onData": [],
+    "constructor": [
+      "port"
+    ],
+    "listen": [
+      "callback"
+    ]
+  },
+  "PortMessageWriter": {
+    "port": [],
+    "errorCount": [],
+    "constructor": [
+      "port"
+    ],
+    "write": [
+      "msg"
+    ],
+    "handleError": [
+      "error",
+      "msg"
+    ],
+    "end": []
+  },
+  "SocketMessageReader": {
+    "constructor": [
+      "socket",
+      "param"
+    ]
+  },
+  "SocketMessageWriter": {
+    "socket": [],
+    "constructor": [
+      "socket",
+      "options"
+    ],
+    "dispose": []
+  },
+  "StreamMessageReader": {
+    "constructor": [
+      "readable",
+      "encoding"
+    ]
+  },
+  "StreamMessageWriter": {
+    "constructor": [
+      "writable",
+      "options"
+    ]
+  },
+  "generateRandomPipeName": [],
+  "createClientPipeTransport": [
+    "pipeName",
+    "param"
+  ],
+  "createServerPipeTransport": [
+    "pipeName",
+    "param"
+  ],
+  "createClientSocketTransport": [
+    "port",
+    "param"
+  ],
+  "createServerSocketTransport": [
+    "port",
+    "param"
+  ],
+  "isReadableStream": [
+    "value"
+  ],
+  "isWritableStream": [
+    "value"
+  ]
+}
