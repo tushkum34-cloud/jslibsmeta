@@ -1,0 +1,8702 @@
+{
+  "getLogFilter": [
+    "filters"
+  ],
+  "testFilter": [
+    "log",
+    "key",
+    "parts"
+  ],
+  "_mergeNamespaces": [
+    "n",
+    "m"
+  ],
+  "toBase64": [
+    "value"
+  ],
+  "assignExportsToMangledNames": [
+    "exports",
+    "exportsByName",
+    "exportNamesByVariable"
+  ],
+  "assignExportsToNames": [
+    "exports",
+    "exportsByName",
+    "exportNamesByVariable"
+  ],
+  "escapeExportName": [
+    "name"
+  ],
+  "unescapeExportName": [
+    "name"
+  ],
+  "isNamespaceExportName": [
+    "name"
+  ],
+  "getExternalNamespaceExportName": [
+    "id"
+  ],
+  "getExternalNamespaceId": [
+    "exportName"
+  ],
+  "treeshakeNode": [
+    "node",
+    "code",
+    "start",
+    "end"
+  ],
+  "findFirstOccurrenceOutsideComment": [
+    "code",
+    "searchString",
+    "param"
+  ],
+  "findNonWhiteSpace": [
+    "code",
+    "index"
+  ],
+  "findLastWhiteSpaceReverse": [
+    "code",
+    "start",
+    "end"
+  ],
+  "getLineBreakStart": [
+    "code",
+    "lineBreakPos"
+  ],
+  "findFirstLineBreakOutsideComment": [
+    "code"
+  ],
+  "renderStatementList": [
+    "statements",
+    "code",
+    "start",
+    "end",
+    "options"
+  ],
+  "getCommaSeparatedNodesWithBoundaries": [
+    "nodes",
+    "code",
+    "start",
+    "end"
+  ],
+  "removeLineBreaks": [
+    "code",
+    "start",
+    "end"
+  ],
+  "getSystemExportStatement": [
+    "exportedVariables",
+    "param",
+    "param"
+  ],
+  "renderSystemExportExpression": [
+    "exportedVariable",
+    "expressionStart",
+    "expressionEnd",
+    "code",
+    "param"
+  ],
+  "renderSystemExportFunction": [
+    "exportedVariables",
+    "expressionStart",
+    "expressionEnd",
+    "needsParens",
+    "code",
+    "options"
+  ],
+  "renderSystemExportSequenceAfterExpression": [
+    "exportedVariable",
+    "expressionStart",
+    "expressionEnd",
+    "needsParens",
+    "code",
+    "options"
+  ],
+  "renderSystemExportForLoop": [
+    "left",
+    "body",
+    "code",
+    "options"
+  ],
+  "scopeShadowsExportedBindings": [
+    "scope",
+    "exportedVariables",
+    "getPropertyAccess"
+  ],
+  "renderSystemExportSequenceBeforeExpression": [
+    "exportedVariable",
+    "expressionStart",
+    "expressionEnd",
+    "needsParens",
+    "code",
+    "options",
+    "modifier"
+  ],
+  "getOrCreate": [
+    "map",
+    "key",
+    "init"
+  ],
+  "getNewSet": [],
+  "getNewArray": [],
+  "isAnyWellKnown": [
+    "v"
+  ],
+  "isConcreteKey": [
+    "v"
+  ],
+  "EntityPathTracker": {
+    "constructor": [],
+    "trackEntityAtPathAndGetIfTracked": [
+      "path",
+      "entity"
+    ],
+    "withTrackedEntityAtPath": [
+      "path",
+      "entity",
+      "onUntracked",
+      "returnIfTracked"
+    ],
+    "getEntities": [
+      "path"
+    ]
+  },
+  "DiscriminatedPathTracker": {
+    "constructor": [],
+    "trackEntityAtPathAndGetIfTracked": [
+      "path",
+      "discriminator",
+      "entity"
+    ]
+  },
+  "IncludedFullPathTracker": {
+    "constructor": [],
+    "includePathAndGetIfIncluded": [
+      "path"
+    ],
+    "includeAllPaths": [
+      "entity",
+      "context",
+      "basePath"
+    ]
+  },
+  "includeAllSubPaths": [
+    "entity",
+    "context",
+    "path",
+    "includedPaths"
+  ],
+  "IncludedTopLevelPathTracker": {
+    "constructor": [],
+    "includePathAndGetIfIncluded": [
+      "path"
+    ],
+    "includeAllPaths": [
+      "entity",
+      "context",
+      "basePath"
+    ]
+  },
+  "isFlagSet": [
+    "flags",
+    "flag"
+  ],
+  "setFlag": [
+    "flags",
+    "flag",
+    "value"
+  ],
+  "ExpressionEntity": {
+    "constructor": [],
+    "included": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "_path",
+      "_recursionTracker"
+    ],
+    "deoptimizePath": [
+      "_path"
+    ],
+    "getKnownFunctionAtPath": [
+      "_path",
+      "_recursionTracker",
+      "_origin"
+    ],
+    "getLiteralValueAtPath": [
+      "_path",
+      "_recursionTracker",
+      "_origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "_path",
+      "_interaction",
+      "_recursionTracker",
+      "_origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "_path",
+      "_interaction",
+      "_context"
+    ],
+    "include": [
+      "context",
+      "_includeChildrenRecursively",
+      "_options"
+    ],
+    "includeNode": [
+      "_context"
+    ],
+    "includePath": [
+      "_path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "_path",
+      "interaction",
+      "context"
+    ],
+    "shouldBeIncluded": [
+      "_context"
+    ]
+  },
+  "deoptimizeInteraction": [
+    "interaction"
+  ],
+  "includeInteraction": [
+    "interaction",
+    "context"
+  ],
+  "includeInteractionWithoutThis": [
+    "param",
+    "context"
+  ],
+  "getSafeName": [
+    "baseName",
+    "usedNames",
+    "forbiddenNames"
+  ],
+  "createInclusionContext": [],
+  "createHasEffectsContext": [],
+  "NodeBase": {
+    "deoptimized": [
+      "value"
+    ],
+    "constructor": [
+      "parent",
+      "parentScope"
+    ],
+    "addExportedVariables": [
+      "_variables",
+      "_exportNamesByVariable"
+    ],
+    "bind": [],
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsAsAssignmentTarget": [
+      "context",
+      "_checkAccess"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively",
+      "_options"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includeAsAssignmentTarget": [
+      "context",
+      "includeChildrenRecursively",
+      "_deoptimizeAccess"
+    ],
+    "initialise": [],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "setAssignedValue": [
+      "value"
+    ],
+    "shouldBeIncluded": [
+      "context"
+    ],
+    "applyDeoptimizations": []
+  },
+  "onlyIncludeSelf": [],
+  "onlyIncludeSelfNoDeoptimize": [],
+  "doNotDeoptimize": [],
+  "isArrowFunctionExpressionNode": [
+    "node"
+  ],
+  "isFunctionExpressionNode": [
+    "node"
+  ],
+  "isIdentifierNode": [
+    "node"
+  ],
+  "limitConcatenatedPathDepth": [
+    "path1",
+    "path2"
+  ],
+  "Variable": {
+    "markReassigned": [],
+    "markTargetOfAssignment": [],
+    "constructor": [
+      "name"
+    ],
+    "addReference": [
+      "_identifier"
+    ],
+    "getOnlyFunctionCallUsed": [],
+    "addUsedPlace": [
+      "usedPlace"
+    ],
+    "forbidName": [
+      "name"
+    ],
+    "getBaseVariableName": [],
+    "getName": [
+      "getPropertyAccess",
+      "useOriginalName"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param",
+      "_context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "renderLikeHoisted": [
+      "variable"
+    ],
+    "getHoistedVariable": [],
+    "getNamingVariable": [],
+    "markCalledFromTryStatement": [],
+    "addReassignedValue": [
+      "_value"
+    ],
+    "setRenderNames": [
+      "baseName",
+      "name"
+    ]
+  },
+  "LocalVariable": {
+    "constructor": [
+      "name",
+      "declarator",
+      "init",
+      "initPath",
+      "context",
+      "kind"
+    ],
+    "addDeclaration": [
+      "identifier",
+      "init"
+    ],
+    "consolidateInitializers": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeCallArgumentsOfAssignedTryCatchHelpers": [
+      "interaction",
+      "context"
+    ],
+    "includeCallArgumentsOfTryCatchHelper": [
+      "value",
+      "interaction",
+      "context"
+    ],
+    "addReassignedValue": [
+      "value"
+    ],
+    "markCalledFromTryStatement": [],
+    "markInitializersForDeoptimization": []
+  },
+  "Scope": {
+    "constructor": [],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ],
+    "addHoistedVariable": [
+      "name",
+      "variable"
+    ],
+    "contains": [
+      "name"
+    ],
+    "findVariable": [
+      "_name"
+    ]
+  },
+  "ChildScope": {
+    "constructor": [
+      "parent",
+      "context"
+    ],
+    "addAccessedDynamicImport": [
+      "importExpression"
+    ],
+    "addAccessedGlobals": [
+      "globals",
+      "accessedGlobalsByScope"
+    ],
+    "addNamespaceMemberAccess": [
+      "name",
+      "variable"
+    ],
+    "addReturnExpression": [
+      "expression"
+    ],
+    "addUsedOutsideNames": [
+      "usedNames",
+      "format",
+      "exportNamesByVariable",
+      "accessedGlobalsByScope"
+    ],
+    "contains": [
+      "name"
+    ],
+    "deconflict": [
+      "format",
+      "exportNamesByVariable",
+      "accessedGlobalsByScope"
+    ],
+    "addUsedOutsideVariableName": [
+      "variable",
+      "usedNames",
+      "format",
+      "exportNamesByVariable"
+    ],
+    "findLexicalBoundary": [],
+    "findGlobal": [
+      "name"
+    ],
+    "findVariable": [
+      "name"
+    ]
+  },
+  "checkEffectForNodes": [
+    "nodes",
+    "context"
+  ],
+  "is_reference": [
+    "node",
+    "parent"
+  ],
+  "getPureFunctions": [
+    "param"
+  ],
+  "ExternalVariable": {
+    "constructor": [
+      "module",
+      "name"
+    ],
+    "addReference": [
+      "identifier"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ]
+  },
+  "cacheObjectGetters": [
+    "object",
+    "getterProperties"
+  ],
+  "startsWithDigit": [
+    "value"
+  ],
+  "needsEscape": [
+    "value"
+  ],
+  "isLegal": [
+    "value"
+  ],
+  "makeLegal": [
+    "value"
+  ],
+  "stringifyObjectKeyIfNeeded": [
+    "key"
+  ],
+  "stringifyIdentifierIfNeeded": [
+    "key"
+  ],
+  "ExternalModule": {
+    "constructor": [
+      "options",
+      "id",
+      "rawId",
+      "moduleSideEffects",
+      "meta",
+      "renormalizeRenderPath",
+      "attributes"
+    ],
+    "cacheInfoGetters": [],
+    "getVariableForExportName": [
+      "name",
+      "param"
+    ],
+    "suggestName": [
+      "name"
+    ],
+    "warnUnusedImports": []
+  },
+  "markModuleAndImpureDependenciesAsExecuted": [
+    "baseModule"
+  ],
+  "doNothing": [],
+  "assembleMemberDescriptions": [
+    "memberDescriptions",
+    "param"
+  ],
+  "getLiteralMembersForValue": [
+    "value"
+  ],
+  "hasMemberEffectWhenCalled": [
+    "members",
+    "memberName",
+    "interaction",
+    "context"
+  ],
+  "getMemberReturnExpressionWhenCalled": [
+    "members",
+    "memberName"
+  ],
+  "Method": {
+    "constructor": [
+      "description"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "param",
+      "path"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "param"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param",
+      "context"
+    ]
+  },
+  "ObjectEntity": {
+    "hasLostTrack": [
+      "value"
+    ],
+    "hasUnknownDeoptimizedInteger": [
+      "value"
+    ],
+    "hasUnknownDeoptimizedProperty": [
+      "value"
+    ],
+    "constructor": [
+      "properties",
+      "prototypeExpression",
+      "param"
+    ],
+    "deoptimizeAllProperties": [
+      "noAccessors"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeIntegerProperties": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "buildPropertyMaps": [
+      "properties"
+    ],
+    "deoptimizeCachedEntities": [],
+    "deoptimizeCachedIntegerEntities": [],
+    "getMemberExpression": [
+      "key"
+    ],
+    "getMemberExpressionAndTrackDeopt": [
+      "key",
+      "origin"
+    ]
+  },
+  "isKnownToBeMissing": [
+    "property"
+  ],
+  "SpreadElement": {
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "applyDeoptimizations": []
+  },
+  "ArrayExpression": {
+    "constructor": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "applyDeoptimizations": [],
+    "getObjectEntity": []
+  },
+  "getUnknownValue": [],
+  "returnFalse": [],
+  "returnTrue": [],
+  "getWellKnownSymbol": [
+    "symbol"
+  ],
+  "deoptimizeArguments": [
+    "param"
+  ],
+  "deoptimizeArgumentValues": [
+    "param"
+  ],
+  "returningArguments": [
+    "description"
+  ],
+  "returningArgumentValues": [
+    "description"
+  ],
+  "getGlobalAtPath": [
+    "path"
+  ],
+  "GlobalVariable": {
+    "constructor": [
+      "name"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "_recursionTracker",
+      "_origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "IdentifierBase": {
+    "constructor": [],
+    "isTDZAccess": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "isPossibleTDZ": [],
+    "applyDeoptimizations": [],
+    "disallowImportReassignment": [],
+    "getVariableRespectingTDZ": [],
+    "isPureFunction": [
+      "path"
+    ]
+  },
+  "closestParentFunctionOrProgram": [
+    "node"
+  ],
+  "ObjectMember": {
+    "constructor": [
+      "object",
+      "path"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "Identifier": {
+    "constructor": [],
+    "isDestructuringDeoptimized": [
+      "value"
+    ],
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "bind": [],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "markDeclarationReached": [],
+    "isDeclarationInDestructuringPattern": [],
+    "render": [
+      "code",
+      "param",
+      "param"
+    ]
+  },
+  "PropertyBase": {
+    "constructor": [],
+    "computed": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "getAccessedValue": []
+  },
+  "MethodDefinition": {
+    "hasEffects": [
+      "context"
+    ]
+  },
+  "PropertyDefinition": {
+    "computed": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ]
+  },
+  "ClassNode": {
+    "constructor": [],
+    "createScope": [
+      "parentScope"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "initialise": [],
+    "applyDeoptimizations": [],
+    "hasEffectsOnInstanceFieldInitialization": [
+      "context"
+    ],
+    "getInstanceFieldValues": [],
+    "getObjectEntity": []
+  },
+  "ClassDeclaration": {
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": []
+  },
+  "ArgumentsVariable": {
+    "constructor": [
+      "context"
+    ],
+    "addArgumentToBeDeoptimized": [
+      "_argument"
+    ],
+    "addReference": [],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ]
+  },
+  "addArgumentToBeDeoptimized": [
+    "argument"
+  ],
+  "ParameterVariable": {
+    "constructor": [
+      "name",
+      "declarator",
+      "argumentPath",
+      "context"
+    ],
+    "addArgumentForDeoptimization": [
+      "entity"
+    ],
+    "markReassigned": [],
+    "deoptimizeCache": [],
+    "updateKnownValue": [
+      "argument"
+    ],
+    "getKnownValue": [],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path"
+    ],
+    "includeArgumentPaths": [
+      "entity",
+      "context"
+    ]
+  },
+  "ThisVariable": {
+    "constructor": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "ReturnedIdentifier": {
+    "constructor": [
+      "returnedIdentifier"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "CatchBodyScope": {
+    "constructor": [
+      "parent"
+    ],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ],
+    "isShadowedByInnerCatchParameter": [
+      "identifier",
+      "name"
+    ]
+  },
+  "isSimpleCatchParameter": [
+    "variable"
+  ],
+  "FunctionBodyScope": {
+    "constructor": [
+      "parent"
+    ],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ]
+  },
+  "ParameterScope": {
+    "constructor": [
+      "parent",
+      "isCatchScope"
+    ],
+    "addParameterDeclaration": [
+      "identifier",
+      "argumentPath"
+    ],
+    "addParameterVariables": [
+      "parameters",
+      "hasRest"
+    ],
+    "hasParameterCalledFromTryStatement": [],
+    "includeCallArguments": [
+      "param",
+      "context"
+    ]
+  },
+  "ReturnValueScope": {
+    "constructor": [],
+    "addReturnExpression": [
+      "expression"
+    ],
+    "deoptimizeArgumentsOnCall": [
+      "param"
+    ],
+    "getReturnExpression": [],
+    "deoptimizeAllParameters": [],
+    "reassignAllParameters": [],
+    "addArgumentToBeDeoptimized": [
+      "_argument"
+    ],
+    "updateReturnExpression": [],
+    "returnExpressionsResolveToSameVariable": [
+      "firstExpression"
+    ]
+  },
+  "FunctionScope": {
+    "constructor": [
+      "parent",
+      "functionNode"
+    ],
+    "findLexicalBoundary": [],
+    "includeCallArguments": [
+      "interaction",
+      "context"
+    ],
+    "addArgumentToBeDeoptimized": [
+      "argument"
+    ]
+  },
+  "BlockScope": {
+    "constructor": [
+      "parent"
+    ],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ]
+  },
+  "ExpressionStatement": {
+    "initialise": [],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "shouldBeIncluded": [
+      "context"
+    ]
+  },
+  "BlockStatement": {
+    "deoptimizeBody": [
+      "value"
+    ],
+    "directlyIncluded": [
+      "value"
+    ],
+    "addImplicitReturnExpressionToScope": [],
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "FunctionBase": {
+    "constructor": [],
+    "async": [
+      "value"
+    ],
+    "deoptimizedReturn": [
+      "value"
+    ],
+    "generator": [
+      "value"
+    ],
+    "hasCachedEffects": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "onlyFunctionCallUsed": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "initialise": []
+  },
+  "FunctionNode": {
+    "constructor": [],
+    "createScope": [
+      "parentScope"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "initialise": [],
+    "getObjectEntity": [],
+    "getPrototypeOfPrototype": []
+  },
+  "FunctionDeclaration": {
+    "initialise": [],
+    "onlyFunctionCallUsed": []
+  },
+  "getDeclarationStart": [
+    "code",
+    "start"
+  ],
+  "getFunctionIdInsertPosition": [
+    "code",
+    "start"
+  ],
+  "ExportDefaultDeclaration": {
+    "bind": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "initialise": [],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "nodeRenderOptions"
+    ],
+    "renderNamedDeclaration": [
+      "code",
+      "declarationStart",
+      "idInsertPosition",
+      "options"
+    ],
+    "renderVariableDeclaration": [
+      "code",
+      "declarationStart",
+      "param"
+    ]
+  },
+  "escapeId": [
+    "id"
+  ],
+  "isDefaultAProperty": [
+    "interopType",
+    "externalLiveBindings"
+  ],
+  "canDefaultBeTakenFromNamespace": [
+    "interopType",
+    "externalLiveBindings"
+  ],
+  "getHelpersBlock": [
+    "additionalHelpers",
+    "accessedGlobals",
+    "indent",
+    "snippets",
+    "liveBindings",
+    "freeze",
+    "symbols"
+  ],
+  "getDefaultLiveBinding": [
+    "param"
+  ],
+  "getDefaultStatic": [
+    "param"
+  ],
+  "getIsCompatNamespace": [
+    "param"
+  ],
+  "createNamespaceObject": [
+    "t",
+    "index",
+    "snippets",
+    "liveBindings",
+    "freeze",
+    "symbols"
+  ],
+  "loopOverKeys": [
+    "body",
+    "allowVariableLoopVariable",
+    "param"
+  ],
+  "loopOverNamespaces": [
+    "body",
+    "useForEach",
+    "t",
+    "param"
+  ],
+  "copyNonDefaultOwnPropertyLiveBinding": [
+    "t",
+    "index",
+    "snippets"
+  ],
+  "copyOwnPropertyLiveBinding": [
+    "t",
+    "index",
+    "param"
+  ],
+  "copyPropertyLiveBinding": [
+    "t",
+    "index",
+    "param"
+  ],
+  "copyPropertyStatic": [
+    "_t",
+    "index",
+    "param"
+  ],
+  "getFrozen": [
+    "freeze",
+    "fragment"
+  ],
+  "getWithToStringTag": [
+    "symbols",
+    "fragment",
+    "param"
+  ],
+  "getToStringTagValue": [
+    "getObject"
+  ],
+  "UndefinedVariable": {
+    "constructor": [],
+    "getLiteralValueAtPath": []
+  },
+  "ExportDefaultVariable": {
+    "constructor": [
+      "exportDefaultDeclaration",
+      "context"
+    ],
+    "addReference": [
+      "identifier"
+    ],
+    "addUsedPlace": [
+      "usedPlace"
+    ],
+    "forbidName": [
+      "name"
+    ],
+    "getAssignedVariableName": [],
+    "getBaseVariableName": [],
+    "getDirectOriginalVariable": [],
+    "getOriginalNamespaceVariable": [],
+    "getName": [
+      "getPropertyAccess"
+    ],
+    "getOriginalVariable": []
+  },
+  "Literal": {
+    "deoptimizeArgumentsOnInteractionAtPath": [],
+    "getLiteralValueAtPath": [
+      "path"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "initialise": [],
+    "render": []
+  },
+  "getChainElementLiteralValueAtPath": [
+    "element",
+    "object",
+    "path",
+    "recursionTracker",
+    "origin"
+  ],
+  "getResolvablePropertyKey": [
+    "memberExpression"
+  ],
+  "getResolvableComputedPropertyKey": [
+    "propertyKey"
+  ],
+  "getPathIfNotComputed": [
+    "memberExpression"
+  ],
+  "getStringFromPath": [
+    "path"
+  ],
+  "MemberExpression": {
+    "constructor": [],
+    "computed": [
+      "value"
+    ],
+    "optional": [
+      "value"
+    ],
+    "assignmentDeoptimized": [
+      "value"
+    ],
+    "bound": [
+      "value"
+    ],
+    "deleteOfMissingNamespaceMember": [
+      "value"
+    ],
+    "isUndefined": [
+      "value"
+    ],
+    "bind": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPathAsChainElement": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsAsChainElement": [
+      "context"
+    ],
+    "hasEffectsAsAssignmentTarget": [
+      "context",
+      "checkAccess"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includeNodeAsAssignmentTarget": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeAsAssignmentTarget": [
+      "context",
+      "includeChildrenRecursively",
+      "deoptimizeAccess"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeDestructuredIfNecessary": [],
+    "initialise": [],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "setAssignedValue": [
+      "value"
+    ],
+    "applyDeoptimizations": [],
+    "applyAssignmentDeoptimization": [],
+    "disallowNamespaceReassignment": [],
+    "getDynamicPropertyKey": [],
+    "getNamespaceName": [],
+    "getNamespaceVariableOfObject": [],
+    "hasAccessEffect": [
+      "context"
+    ],
+    "isDeleteTarget": []
+  },
+  "resolveNamespaceVariables": [
+    "baseVariable",
+    "path",
+    "astContext"
+  ],
+  "MetaProperty": {
+    "constructor": [],
+    "getReferencedFileName": [
+      "outputPluginDriver"
+    ],
+    "hasEffects": [],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "include": [],
+    "includeNode": [],
+    "render": [
+      "code",
+      "renderOptions"
+    ],
+    "setResolution": [
+      "format",
+      "accessedGlobalsByScope",
+      "preliminaryChunkId"
+    ]
+  },
+  "getResolveUrl": [
+    "path",
+    "asObject",
+    "param"
+  ],
+  "getRelativeUrlFromDocument": [
+    "relativePath",
+    "asObject",
+    "param"
+  ],
+  "getGenericImportMetaMechanism": [
+    "getUrl"
+  ],
+  "getFileUrlFromFullPath": [
+    "path",
+    "asObject"
+  ],
+  "getFileUrlFromRelativePath": [
+    "path",
+    "asObject"
+  ],
+  "getUrlFromDocument": [
+    "chunkId",
+    "param"
+  ],
+  "isReassignedExportsMember": [
+    "variable",
+    "exportNamesByVariable"
+  ],
+  "isDeclaredWithoutBinding": [
+    "variable",
+    "exportNamesByVariable"
+  ],
+  "markTopLevelAwait": [
+    "node"
+  ],
+  "ArrayPattern": {
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizePath": [],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "_path",
+      "interaction",
+      "context"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "setAssignedValue": [
+      "value"
+    ],
+    "markDeclarationReached": []
+  },
+  "getIncludedPatternPath$1": [
+    "destructuredInitPath"
+  ],
+  "ObjectPattern": {
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "_path",
+      "interaction",
+      "context"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "markDeclarationReached": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "setAssignedValue": [
+      "value"
+    ]
+  },
+  "VariableDeclaration": {
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "deoptimizePath": [],
+    "hasEffectsOnInteractionAtPath": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively",
+      "param"
+    ],
+    "initialise": [],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "isForInOfHead": [],
+    "isInSingleStatementPosition": [],
+    "renderForInOfHead": [
+      "code",
+      "options"
+    ],
+    "renderDeclarationEnd": [
+      "code",
+      "separatorString",
+      "lastSeparatorPos",
+      "actualContentEnd",
+      "renderedContentEnd",
+      "systemPatternExports",
+      "options",
+      "omitTrailingSemicolon"
+    ],
+    "renderReplacedDeclarations": [
+      "code",
+      "options",
+      "omitTrailingSemicolon"
+    ],
+    "renderSingleStatementDeclaration": [
+      "code",
+      "options",
+      "omitTrailingSemicolon"
+    ],
+    "renderSingleStatementSystemExports": [
+      "node",
+      "separator",
+      "contentEnd",
+      "code",
+      "options",
+      "trailingSystemExports"
+    ],
+    "areAllDeclarationsIncludedAndNotExported": [
+      "exportNamesByVariable"
+    ]
+  },
+  "gatherSystemExportsAndGetSingleExport": [
+    "separatedNodes",
+    "options",
+    "aggregatedSystemExports"
+  ],
+  "hasNameInferringSingleExport": [
+    "node",
+    "param"
+  ],
+  "renderDeclaratorSystemExport": [
+    "node",
+    "separator",
+    "contentEnd",
+    "code",
+    "options"
+  ],
+  "isAnonymousFunctionDefinition": [
+    "expression"
+  ],
+  "ClassExpression": {
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "VariableDeclarator": {
+    "declareDeclarator": [
+      "kind"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "deoptimizeCache": [],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includeDisposalMethodAndCheckIfKnownFunction": [
+      "init",
+      "path",
+      "param",
+      "context"
+    ]
+  },
+  "NamespaceVariable": {
+    "constructor": [
+      "context"
+    ],
+    "addReference": [
+      "identifier"
+    ],
+    "addUsedPlace": [
+      "usedPlace"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeMemberPath": [
+      "path",
+      "context"
+    ],
+    "prepare": [
+      "accessedGlobalsByScope"
+    ],
+    "renderBlock": [
+      "options",
+      "isHoisted"
+    ],
+    "getIncludedMemberNamespaces": [],
+    "getMergedNamespaces": [],
+    "isReferencedEarly": [],
+    "setMergedNamespaces": [
+      "mergedNamespaces"
+    ],
+    "getMemberVariable": [
+      "name"
+    ],
+    "markReferencedFrom": [
+      "node"
+    ],
+    "includeNonExplicitNamespaces": []
+  },
+  "getDynamicNamespaceVariable": [
+    "namespace"
+  ],
+  "SyntheticNamedExportVariable": {
+    "constructor": [
+      "context",
+      "name",
+      "syntheticNamespace"
+    ],
+    "getBaseVariable": [],
+    "getBaseVariableName": [],
+    "getName": [
+      "getPropertyAccess"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "setRenderNames": [
+      "baseName",
+      "name"
+    ]
+  },
+  "ExternalChunk": {
+    "constructor": [
+      "module",
+      "options",
+      "inputBase"
+    ],
+    "moduleSideEffects": [],
+    "getFileName": [],
+    "getImportAttributes": [
+      "snippets"
+    ],
+    "getImportPath": [
+      "importer"
+    ]
+  },
+  "formatAttributes": [
+    "attributes",
+    "param"
+  ],
+  "removeJsExtension": [
+    "name"
+  ],
+  "getCompleteAmdId": [
+    "options",
+    "chunkId"
+  ],
+  "getExportBlock$1": [
+    "exports",
+    "dependencies",
+    "namedExportsMode",
+    "interop",
+    "snippets",
+    "t",
+    "externalLiveBindings",
+    "reexportProtoFromExternal",
+    "param"
+  ],
+  "getSingleDefaultExport": [
+    "exports",
+    "dependencies",
+    "interop",
+    "externalLiveBindings",
+    "getPropertyAccess"
+  ],
+  "getReexportedImportName": [
+    "moduleVariableName",
+    "imported",
+    "dependencyNamedExportsMode",
+    "isChunk",
+    "defaultVariableName",
+    "namespaceVariableName",
+    "interop",
+    "moduleId",
+    "externalLiveBindings",
+    "getPropertyAccess"
+  ],
+  "getEsModuleValue": [
+    "getObject"
+  ],
+  "getNamespaceMarkers": [
+    "hasNamedExports",
+    "addEsModule",
+    "addNamespaceToStringTag",
+    "param"
+  ],
+  "getDefineProperty": [
+    "name",
+    "needsLiveBinding",
+    "t",
+    "snippets"
+  ],
+  "getGetter": [
+    "expression",
+    "configurable",
+    "t",
+    "param",
+    "param"
+  ],
+  "getInteropBlock": [
+    "dependencies",
+    "interop",
+    "externalLiveBindings",
+    "freeze",
+    "symbols",
+    "accessedGlobals",
+    "indent",
+    "snippets"
+  ],
+  "addInteropStatement": [
+    "helperVariableName",
+    "helper",
+    "dependencyVariableName"
+  ],
+  "throwOnPhase": [
+    "outputFormat",
+    "chunkId",
+    "dependencies"
+  ],
+  "addJsExtension": [
+    "name"
+  ],
+  "updateExtensionForRelativeAmdId": [
+    "id",
+    "forceJsExtensionForImports"
+  ],
+  "warnOnBuiltins": [
+    "log",
+    "dependencies"
+  ],
+  "amd": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "cjs": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "getImportBlock$1": [
+    "dependencies",
+    "param",
+    "compact"
+  ],
+  "es": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "getImportBlock": [
+    "dependencies",
+    "importAttributesKey",
+    "param"
+  ],
+  "getExportBlock": [
+    "exports",
+    "param"
+  ],
+  "stringifyExportName": [
+    "name"
+  ],
+  "keypath": [
+    "keypath",
+    "getPropertyAccess"
+  ],
+  "setupNamespace": [
+    "name",
+    "root",
+    "globals",
+    "param",
+    "compact",
+    "log"
+  ],
+  "assignToDeepVariable": [
+    "deepName",
+    "root",
+    "globals",
+    "assignment",
+    "param",
+    "log"
+  ],
+  "trimEmptyImports": [
+    "dependencies"
+  ],
+  "iife": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "system": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "analyzeDependencies": [
+    "dependencies",
+    "exports",
+    "t",
+    "param"
+  ],
+  "getStarExcludes": [
+    "param"
+  ],
+  "getStarExcludesBlock": [
+    "starExcludes",
+    "t",
+    "param"
+  ],
+  "getImportBindingsBlock": [
+    "importBindings",
+    "t",
+    "param"
+  ],
+  "getHoistedExportsBlock": [
+    "exports",
+    "t",
+    "snippets"
+  ],
+  "getExportsBlock": [
+    "exports",
+    "t",
+    "param"
+  ],
+  "getSyntheticExportsBlock": [
+    "exports",
+    "t",
+    "snippets"
+  ],
+  "getMissingExportsBlock": [
+    "exports",
+    "t",
+    "snippets"
+  ],
+  "globalProperty": [
+    "name",
+    "globalVariable",
+    "getPropertyAccess"
+  ],
+  "safeAccess": [
+    "name",
+    "globalVariable",
+    "param"
+  ],
+  "umd": [
+    "magicString",
+    "param",
+    "param"
+  ],
+  "getDefaultExportFromCjs": [
+    "x"
+  ],
+  "requireConstants": [],
+  "requireUtils": [],
+  "requireScan": [],
+  "isPathSeparator": [
+    "code"
+  ],
+  "depth": [
+    "token"
+  ],
+  "scan": [
+    "input",
+    "options"
+  ],
+  "eos": [],
+  "peek": [],
+  "advance": [],
+  "requireParse": [],
+  "expandRange": [
+    "args",
+    "options"
+  ],
+  "syntaxError": [
+    "type",
+    "char"
+  ],
+  "splitTopLevel": [
+    "input"
+  ],
+  "isPlainBranch": [
+    "branch"
+  ],
+  "normalizeSimpleBranch": [
+    "branch"
+  ],
+  "hasRepeatedCharPrefixOverlap": [
+    "branches"
+  ],
+  "parseRepeatedExtglob": [
+    "pattern",
+    "param"
+  ],
+  "buildCharClassStar": [
+    "chars"
+  ],
+  "getStarExtglobSequenceChars": [
+    "pattern"
+  ],
+  "repeatedExtglobRecursion": [
+    "pattern"
+  ],
+  "analyzeRepeatedExtglob": [
+    "body",
+    "options"
+  ],
+  "parse": [
+    "input",
+    "options"
+  ],
+  "globstar": [
+    "opts"
+  ],
+  "remaining": [],
+  "consume": [
+    "param",
+    "param"
+  ],
+  "append": [
+    "token"
+  ],
+  "negate": [],
+  "increment": [
+    "type"
+  ],
+  "decrement": [
+    "type"
+  ],
+  "push": [
+    "tok"
+  ],
+  "extglobOpen": [
+    "type",
+    "value"
+  ],
+  "extglobClose": [
+    "token"
+  ],
+  "create": [
+    "str"
+  ],
+  "requirePicomatch$1": [],
+  "isObject": [
+    "val"
+  ],
+  "picomatch": [
+    "glob",
+    "options",
+    "param"
+  ],
+  "arrayMatcher": [
+    "str"
+  ],
+  "isIgnored": [],
+  "matcher": [
+    "input",
+    "param"
+  ],
+  "requirePicomatch": [],
+  "extractAssignedNames": [
+    "param"
+  ],
+  "isArray": [
+    "arg"
+  ],
+  "ensureArray$1": [
+    "items"
+  ],
+  "normalizePath": [
+    "filename"
+  ],
+  "generateAttributedId": [
+    "rawId",
+    "attributes"
+  ],
+  "stripAttributes": [
+    "id"
+  ],
+  "getMatcherString$1": [
+    "glob"
+  ],
+  "createFilter$1": [
+    "exclude",
+    "include"
+  ],
+  "getMatcher": [
+    "id"
+  ],
+  "compile": [],
+  "ArrowFunctionExpression": {
+    "constructor": [],
+    "expression": [
+      "value"
+    ],
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "onlyFunctionCallUsed": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "getObjectEntity": []
+  },
+  "AssignmentExpression": {
+    "constructor": [],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "applyDeoptimizations": [],
+    "getLeftIfItsValueCanBeTheResult": []
+  },
+  "systemExportIifeStartsStatement": [
+    "parent",
+    "renderedSurroundingElement",
+    "expressionStart"
+  ],
+  "AssignmentPattern": {
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "markDeclarationReached": [],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "setAssignedValue": [
+      "value"
+    ],
+    "applyDeoptimizations": []
+  },
+  "AwaitExpression": {
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffects": [],
+    "initialise": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ]
+  },
+  "getRenderedLiteralValue": [
+    "value"
+  ],
+  "getSimplifiedNumber": [
+    "value"
+  ],
+  "BinaryExpression": {
+    "constructor": [],
+    "deoptimizeCache": [],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getRenderedLiteralValue": [],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively",
+      "options"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "BreakStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ]
+  },
+  "renderCallArguments": [
+    "code",
+    "options",
+    "node"
+  ],
+  "CallExpressionBase": {
+    "constructor": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "CallExpression": {
+    "hasCheckedForWarnings": [
+      "value"
+    ],
+    "optional": [
+      "value"
+    ],
+    "bind": [],
+    "getLiteralValueAtPathAsChainElement": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsAsChainElement": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "_context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "applyDeoptimizations": [],
+    "getReturnExpression": [
+      "param"
+    ]
+  },
+  "CatchClause": {
+    "createScope": [
+      "parentScope"
+    ]
+  },
+  "ChainExpression": {
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "removeAnnotations": [
+      "code"
+    ]
+  },
+  "ClassBodyScope": {
+    "constructor": [
+      "parent",
+      "classNode"
+    ],
+    "findLexicalBoundary": []
+  },
+  "ClassBody": {
+    "createScope": [
+      "parentScope"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ]
+  },
+  "tryCastLiteralValueToBoolean": [
+    "literalValue"
+  ],
+  "MultiExpression": {
+    "constructor": [
+      "expressions"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ]
+  },
+  "ConditionalExpression": {
+    "constructor": [],
+    "isBranchResolutionAnalysed": [
+      "value"
+    ],
+    "hasDeoptimizedCache": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "getUsedBranch": []
+  },
+  "ContinueStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ]
+  },
+  "DebuggerStatement": {
+    "hasEffects": []
+  },
+  "Decorator": {
+    "hasEffects": [
+      "context"
+    ]
+  },
+  "hasLoopBodyEffects": [
+    "context",
+    "body"
+  ],
+  "includeLoopBody": [
+    "context",
+    "body",
+    "includeChildrenRecursively"
+  ],
+  "DoWhileStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "EmptyStatement": {
+    "hasEffects": []
+  },
+  "ExportAllDeclaration": {
+    "hasEffects": [],
+    "initialise": [],
+    "render": [
+      "code",
+      "_options",
+      "nodeRenderOptions"
+    ]
+  },
+  "ExportNamedDeclaration": {
+    "bind": [],
+    "hasEffects": [
+      "context"
+    ],
+    "initialise": [],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "nodeRenderOptions"
+    ]
+  },
+  "ExportSpecifier": {},
+  "ForInStatement": {
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": []
+  },
+  "ForOfStatement": {
+    "await": [
+      "value"
+    ],
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": []
+  },
+  "ForStatement": {
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "FunctionExpression": {
+    "createScope": [
+      "parentScope"
+    ],
+    "onlyFunctionCallUsed": [],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "IfStatement": {
+    "constructor": [],
+    "deoptimizeCache": [],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "getTestValue": [],
+    "includeKnownTest": [
+      "context",
+      "testValue"
+    ],
+    "includeRecursively": [
+      "includeChildrenRecursively",
+      "context"
+    ],
+    "includeUnknownTest": [
+      "context"
+    ],
+    "renderHoistedDeclarations": [
+      "hoistedDeclarations",
+      "code",
+      "getPropertyAccess"
+    ],
+    "shouldHoistVariable": [
+      "variable"
+    ],
+    "shouldKeepAlternateBranch": []
+  },
+  "ImportAttribute": {},
+  "ImportDeclaration": {
+    "bind": [],
+    "hasEffects": [],
+    "initialise": [],
+    "render": [
+      "code",
+      "_options",
+      "nodeRenderOptions"
+    ]
+  },
+  "ImportDefaultSpecifier": {},
+  "ObjectPromiseHandler": {
+    "constructor": [
+      "resolvedVariable"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "includeCallArguments": [
+      "interaction",
+      "context"
+    ]
+  },
+  "EmptyPromiseHandler": {
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction"
+    ],
+    "includeCallArguments": [
+      "interaction",
+      "context"
+    ]
+  },
+  "getChunkInfoWithPath": [
+    "chunk"
+  ],
+  "ImportExpression": {
+    "constructor": [],
+    "shouldIncludeDynamicAttributes": [
+      "value"
+    ],
+    "bind": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffects": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "setExternalResolution": [
+      "exportMode",
+      "options",
+      "snippets",
+      "pluginDriver",
+      "accessedGlobalsByScope",
+      "resolutionString",
+      "namespaceExportName",
+      "attributes",
+      "ownChunk",
+      "targetChunk"
+    ],
+    "setInternalResolution": [
+      "inlineNamespace"
+    ],
+    "getDynamicImportMechanismAndHelper": [
+      "exportMode",
+      "param",
+      "param",
+      "pluginDriver",
+      "ownChunk",
+      "targetChunk"
+    ]
+  },
+  "getInteropHelper": [
+    "resolution",
+    "exportMode",
+    "interop"
+  ],
+  "ImportNamespaceSpecifier": {},
+  "ImportSpecifier": {},
+  "ModuleScope": {
+    "constructor": [
+      "parent",
+      "context",
+      "importDescriptions"
+    ],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ],
+    "addExportDefaultDeclaration": [
+      "exportDefaultDeclaration",
+      "context"
+    ],
+    "addNamespaceMemberAccess": [],
+    "deconflict": [
+      "format",
+      "exportNamesByVariable",
+      "accessedGlobalsByScope"
+    ],
+    "findLexicalBoundary": [],
+    "findVariable": [
+      "name"
+    ]
+  },
+  "ObjectExpression": {
+    "constructor": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getKnownFunctionAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "includeCallArgumentsWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "getObjectEntity": []
+  },
+  "Property": {
+    "method": [
+      "value"
+    ],
+    "shorthand": [
+      "value"
+    ],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "markDeclarationReached": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "setAssignedValue": [
+      "value"
+    ],
+    "getPathInProperty": [
+      "destructuredInitPath"
+    ]
+  },
+  "ThisExpression": {
+    "bind": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code"
+    ]
+  },
+  "getTopLevelThisAlias": [
+    "scope",
+    "position"
+  ],
+  "includeThisPathInObjectLiteral": [
+    "scope",
+    "thisVariable",
+    "path",
+    "context"
+  ],
+  "findFunctionScope": [
+    "scope",
+    "thisVariable"
+  ],
+  "JSXIdentifier": {
+    "constructor": [],
+    "bind": [],
+    "include": [
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "render": [
+      "code",
+      "param"
+    ],
+    "getType": []
+  },
+  "JSXAttribute": {
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "JSXClosingBase": {
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "JSXClosingElement": {},
+  "JSXClosingFragment": {},
+  "JSXSpreadAttribute": {
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "JSXEmptyExpression": {},
+  "JSXExpressionContainer": {
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "JSXText": {
+    "shouldRender": [],
+    "render": [
+      "code"
+    ],
+    "getRenderedText": []
+  },
+  "getRenderedJsxChildren": [
+    "children"
+  ],
+  "getAndIncludeFactoryVariable": [
+    "factory",
+    "preserve",
+    "importSource",
+    "node",
+    "context"
+  ],
+  "JSXElementBase": {
+    "constructor": [],
+    "initialise": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "getRenderingMode": [],
+    "renderChildren": [
+      "code",
+      "options",
+      "openingEnd"
+    ]
+  },
+  "JSXElement": {
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "getRenderingMode": [],
+    "renderClassicMode": [
+      "code",
+      "options"
+    ],
+    "renderAutomaticMode": [
+      "code",
+      "options"
+    ],
+    "renderAttributes": [
+      "code",
+      "options",
+      "factoryName",
+      "extractKeyAttribute"
+    ],
+    "wrapAttributes": [
+      "code",
+      "inObject",
+      "hasAttributes",
+      "hasSpread",
+      "firstAttribute",
+      "missingAttributesFallback",
+      "attributesEnd"
+    ]
+  },
+  "JSXFragment": {
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ],
+    "renderClassicMode": [
+      "code",
+      "options"
+    ],
+    "renderAutomaticMode": [
+      "code",
+      "options"
+    ]
+  },
+  "JSXMemberExpression": {
+    "includeNode": [
+      "context"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ]
+  },
+  "JSXNamespacedName": {},
+  "JSXOpeningElement": {
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "JSXOpeningFragment": {
+    "constructor": [],
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "JSXSpreadChild": {
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "LabeledStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "LogicalExpression": {
+    "constructor": [],
+    "isBranchResolutionAnalysed": [
+      "value"
+    ],
+    "hasDeoptimizedCache": [
+      "value"
+    ],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizeCache": [],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path",
+      "interaction",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ],
+    "getUsedBranch": []
+  },
+  "NewExpression": {
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": []
+  },
+  "PanicError": {
+    "initialise": []
+  },
+  "ParseError": {
+    "initialise": []
+  },
+  "PrivateIdentifier": {},
+  "Program": {
+    "constructor": [],
+    "hasCachedEffects": [],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "RestElement": {
+    "constructor": [],
+    "addExportedVariables": [
+      "variables",
+      "exportNamesByVariable"
+    ],
+    "declare": [
+      "kind",
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizeAssignment": [
+      "destructuredInitPath",
+      "init"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "hasEffectsWhenDestructuring": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "includeDestructuredIfNecessary": [
+      "context",
+      "destructuredInitPath",
+      "init"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "markDeclarationReached": [],
+    "setAssignedValue": [
+      "value"
+    ],
+    "applyDeoptimizations": []
+  },
+  "getIncludedPatternPath": [
+    "destructuredInitPath"
+  ],
+  "ReturnStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "SequenceExpression": {
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ],
+    "removeAnnotations": [
+      "code"
+    ],
+    "render": [
+      "code",
+      "options",
+      "param"
+    ]
+  },
+  "StaticBlock": {
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "Super": {
+    "bind": [],
+    "deoptimizeArgumentsOnInteractionAtPath": [
+      "interaction",
+      "path",
+      "recursionTracker"
+    ],
+    "deoptimizePath": [
+      "path"
+    ],
+    "include": [
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ]
+  },
+  "SwitchCase": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "render": [
+      "code",
+      "options",
+      "nodeRenderOptions"
+    ]
+  },
+  "SwitchStatement": {
+    "createScope": [
+      "parentScope"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "TaggedTemplateExpression": {
+    "hasCheckedForWarnings": [
+      "value"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "bind": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": [],
+    "getReturnExpression": [
+      "param"
+    ]
+  },
+  "TemplateElement": {
+    "tail": [
+      "value"
+    ],
+    "bind": [],
+    "hasEffects": [],
+    "render": []
+  },
+  "TemplateLiteral": {
+    "deoptimizeArgumentsOnInteractionAtPath": [],
+    "getLiteralValueAtPath": [
+      "path"
+    ],
+    "getReturnExpressionWhenCalledAtPath": [
+      "path"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "interaction",
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "ThrowStatement": {
+    "hasEffects": [],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "TryStatement": {
+    "constructor": [],
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ]
+  },
+  "UnaryExpression": {
+    "constructor": [],
+    "prefix": [
+      "value"
+    ],
+    "deoptimizeCache": [],
+    "getLiteralValueAtPath": [
+      "path",
+      "recursionTracker",
+      "origin"
+    ],
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "applyDeoptimizations": [],
+    "getRenderedLiteralValue": [
+      "includeChildrenRecursively"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively",
+      "_options"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "UpdateExpression": {
+    "hasEffects": [
+      "context"
+    ],
+    "hasEffectsOnInteractionAtPath": [
+      "path",
+      "param"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ],
+    "initialise": [],
+    "render": [
+      "code",
+      "options"
+    ],
+    "applyDeoptimizations": []
+  },
+  "WhileStatement": {
+    "hasEffects": [
+      "context"
+    ],
+    "include": [
+      "context",
+      "includeChildrenRecursively"
+    ]
+  },
+  "YieldExpression": {
+    "applyDeoptimizations": [],
+    "hasEffects": [
+      "context"
+    ],
+    "includeNode": [
+      "context"
+    ],
+    "render": [
+      "code",
+      "options"
+    ]
+  },
+  "TrackingScope": {
+    "constructor": [],
+    "addDeclaration": [
+      "identifier",
+      "context",
+      "init",
+      "destructuredInitPath",
+      "kind"
+    ]
+  },
+  "convertProgram": [
+    "buffer",
+    "parent",
+    "parentScope"
+  ],
+  "convertNode": [
+    "parent",
+    "parentScope",
+    "position",
+    "buffer"
+  ],
+  "convertNodeList": [
+    "parent",
+    "parentScope",
+    "position",
+    "buffer"
+  ],
+  "ExportShimVariable": {
+    "constructor": [
+      "module"
+    ],
+    "includePath": [
+      "path",
+      "context"
+    ]
+  },
+  "resetCacheToEncoded": [
+    "cache"
+  ],
+  "resetSourcemapCache": [
+    "map",
+    "sourcemapChain"
+  ],
+  "decodedSourcemap": [
+    "map"
+  ],
+  "getLoadSourcemapForCache": [
+    "map"
+  ],
+  "getEncodedMappings": [
+    "map"
+  ],
+  "areArraysEqual": [
+    "a",
+    "b"
+  ],
+  "areSourcemapsEqual": [
+    "cachedMap",
+    "loadMap"
+  ],
+  "flattenIndexSourceMap": [
+    "param"
+  ],
+  "getId": [
+    "m"
+  ],
+  "getOriginalLocation": [
+    "sourcemapChain",
+    "location"
+  ],
+  "generateIdByRawIdAndAttributes": [
+    "rawId",
+    "attributes"
+  ],
+  "normalizeModuleId": [
+    "moduleId"
+  ],
+  "normalizeModuleIdToObject": [
+    "moduleId"
+  ],
+  "normalizeModuleIdAndAttributes": [
+    "moduleId",
+    "attributes"
+  ],
+  "normalizeResolveIdObject": [
+    "resolveIdResult"
+  ],
+  "normalizeResolveIdResult": [
+    "resolveIdResult"
+  ],
+  "getRawIdAndAttributes": [
+    "id"
+  ],
+  "isAttributesRecord": [
+    "attributes"
+  ],
+  "getOwnedScopes": [
+    "node"
+  ],
+  "getScopeName": [
+    "node"
+  ],
+  "getDeclarationPosition": [
+    "variable"
+  ],
+  "collectVariables": [
+    "scopes",
+    "param"
+  ],
+  "getChildren": [
+    "node",
+    "childKeys"
+  ],
+  "getScopeStart": [
+    "node",
+    "enclosingScopeChildren"
+  ],
+  "describeScope": [
+    "node",
+    "kind",
+    "enclosing",
+    "descriptionsByScope",
+    "lineStarts",
+    "enclosingScopeChildren"
+  ],
+  "describeChildren": [
+    "node",
+    "description",
+    "descriptionsByScope",
+    "lineStarts",
+    "childKeys"
+  ],
+  "describeNode": [
+    "node",
+    "enclosing",
+    "descriptionsByScope",
+    "lineStarts"
+  ],
+  "getModuleScopes": [
+    "program",
+    "code",
+    "importedVariables"
+  ],
+  "getAttributesFromImportExpression": [
+    "node"
+  ],
+  "getPropertyKey": [
+    "property"
+  ],
+  "getAttributesFromImportExportDeclaration": [
+    "attributes"
+  ],
+  "doAttributesDiffer": [
+    "assertionA",
+    "assertionB"
+  ],
+  "getPersistedLabel": [
+    "label",
+    "level"
+  ],
+  "timeStartImpl": [
+    "label",
+    "param"
+  ],
+  "timeEndImpl": [
+    "label",
+    "param"
+  ],
+  "getTimings": [],
+  "getPluginWithTimers": [
+    "plugin",
+    "index"
+  ],
+  "handler": [
+    "param"
+  ],
+  "initialiseTimers": [
+    "inputOptions"
+  ],
+  "getVariableForExportNameRecursive": [
+    "target",
+    "name",
+    "importerForSideEffects",
+    "isExportAllSearch",
+    "param",
+    "importChain",
+    "sideEffectModules",
+    "exportOrReexportModules",
+    "probe"
+  ],
+  "getAndExtendSideEffectModules": [
+    "variable",
+    "module"
+  ],
+  "Module": {
+    "constructor": [
+      "graph",
+      "id",
+      "rawId",
+      "options",
+      "isEntry",
+      "moduleSideEffects",
+      "syntheticNamedExports",
+      "meta",
+      "attributes"
+    ],
+    "basename": [],
+    "bindReferences": [],
+    "cacheInfoGetters": [],
+    "error": [
+      "properties",
+      "pos"
+    ],
+    "estimateSize": [],
+    "getDependenciesToBeIncluded": [],
+    "warnOnAmbiguousExternalNamespace": [
+      "name"
+    ],
+    "getExternalNamespaceVariablesInExportOrder": [
+      "param"
+    ],
+    "getExportedVariablesByName": [],
+    "getExportNamesByVariable": [],
+    "getFirstStatementStart": [],
+    "getRenderedExports": [],
+    "getSyntheticNamespace": [],
+    "getVariableForExportName": [
+      "name",
+      "param"
+    ],
+    "hasEffects": [],
+    "hasTopLevelAwait": [],
+    "include": [],
+    "includeAllExports": [],
+    "includeAllInBundle": [],
+    "includeModuleInExecution": [],
+    "isIncluded": [],
+    "isEmitted": [],
+    "linkImports": [],
+    "log": [
+      "level",
+      "properties",
+      "pos"
+    ],
+    "getScopeDescription": [],
+    "getImportedScopeVariables": [],
+    "render": [
+      "options"
+    ],
+    "setSource": [
+      "param"
+    ],
+    "toJSON": [],
+    "traceVariable": [
+      "name",
+      "param"
+    ],
+    "updateOptions": [
+      "param",
+      "param"
+    ],
+    "addDynamicImport": [
+      "node"
+    ],
+    "assertUniqueExportName": [
+      "name",
+      "nodeStart"
+    ],
+    "addExport": [
+      "node"
+    ],
+    "addImport": [
+      "node"
+    ],
+    "addImportSource": [
+      "importSource"
+    ],
+    "addImportMeta": [
+      "node"
+    ],
+    "addLocationToLogProps": [
+      "properties",
+      "pos"
+    ],
+    "addModulesToImportDescriptions": [
+      "importDescription"
+    ],
+    "addRelevantSideEffectDependencies": [
+      "relevantDependencies",
+      "necessaryDependencies",
+      "alwaysCheckedDependencies"
+    ],
+    "addSource": [
+      "source",
+      "declaration"
+    ],
+    "addSourceWithAttributes": [
+      "source",
+      "attributes"
+    ],
+    "getImportedJsxFactoryVariable": [
+      "baseName",
+      "nodeStart",
+      "importSource"
+    ],
+    "getVariableFromNamespaceReexports": [
+      "name",
+      "importerForSideEffects",
+      "searchedNamesAndModules",
+      "importChain",
+      "probe",
+      "isExportAllSearch",
+      "probeRoot"
+    ],
+    "includeAndGetAdditionalMergedNamespaces": [],
+    "includeDynamicImport": [
+      "node"
+    ],
+    "includeVariable": [
+      "variable",
+      "path",
+      "context"
+    ],
+    "includeVariableInModule": [
+      "variable",
+      "path",
+      "context"
+    ],
+    "shimMissingExport": [
+      "name"
+    ],
+    "tryParseLazy": [
+      "astBuffer"
+    ]
+  },
+  "addSideEffectDependencies": [
+    "possibleDependencies"
+  ],
+  "setAlternativeExporterIfCyclic": [
+    "variable",
+    "importer",
+    "reexporter"
+  ],
+  "copyNameToModulesMap": [
+    "searchedNamesAndModules"
+  ],
+  "sortExportedVariables": [
+    "param",
+    "param"
+  ],
+  "concatSeparator": [
+    "out",
+    "next"
+  ],
+  "concatDblSeparator": [
+    "out",
+    "next"
+  ],
+  "createAddons": [
+    "options",
+    "outputPluginDriver",
+    "chunk"
+  ],
+  "Source": {
+    "constructor": [
+      "filename",
+      "content"
+    ],
+    "traceSegment": [
+      "line",
+      "column",
+      "name"
+    ]
+  },
+  "Link": {
+    "constructor": [
+      "map",
+      "sources"
+    ],
+    "traceMappings": [],
+    "traceSegment": [
+      "line",
+      "column",
+      "name"
+    ]
+  },
+  "getLinkMap": [
+    "log"
+  ],
+  "isOriginalCode": [
+    "originalSourcemap",
+    "sourcemapChain"
+  ],
+  "canBeOriginalSource": [
+    "module"
+  ],
+  "getCollapsedSourcemap": [
+    "id",
+    "originalCode",
+    "originalSourcemap",
+    "sourcemapChain",
+    "linkMap"
+  ],
+  "collapseSourcemaps": [
+    "file",
+    "map",
+    "modules",
+    "bundleSourcemapChain",
+    "excludeContent",
+    "collectOrigins",
+    "log"
+  ],
+  "collectBottomSourceTrees": [
+    "param",
+    "originalSources",
+    "sourceObjects"
+  ],
+  "collapseSourcemap": [
+    "id",
+    "originalCode",
+    "originalSourcemap",
+    "sourcemapChain",
+    "log"
+  ],
+  "hasOnlyNamedSources": [
+    "map"
+  ],
+  "deconflictChunk": [
+    "modules",
+    "dependenciesToBeDeconflicted",
+    "imports",
+    "usedNames",
+    "format",
+    "interop",
+    "preserveModules",
+    "externalLiveBindings",
+    "chunkByModule",
+    "externalChunkByModule",
+    "syntheticExports",
+    "exportNamesByVariable",
+    "accessedGlobalsByScope",
+    "includedNamespaces"
+  ],
+  "deconflictImportsEsmOrSystem": [
+    "usedNames",
+    "imports",
+    "dependenciesToBeDeconflicted",
+    "_interop",
+    "preserveModules",
+    "_externalLiveBindings",
+    "chunkByModule",
+    "externalChunkByModule",
+    "syntheticExports"
+  ],
+  "deconflictImportsOther": [
+    "usedNames",
+    "imports",
+    "param",
+    "interop",
+    "preserveModules",
+    "externalLiveBindings",
+    "chunkByModule",
+    "externalChunkByModule"
+  ],
+  "deconflictTopLevelVariables": [
+    "usedNames",
+    "modules",
+    "includedNamespaces"
+  ],
+  "getExportMode": [
+    "chunk",
+    "param",
+    "facadeModuleId",
+    "log"
+  ],
+  "guessIndentString": [
+    "code"
+  ],
+  "getIndentString": [
+    "modules",
+    "options"
+  ],
+  "getStaticDependencies": [
+    "chunk",
+    "orderedModules",
+    "chunkByModule",
+    "externalChunkByModule"
+  ],
+  "addStaticDependencies": [
+    "module",
+    "staticDependencies",
+    "handledModules",
+    "chunk",
+    "chunkByModule",
+    "externalChunkByModule"
+  ],
+  "getHashPlaceholderGenerator": [],
+  "replacePlaceholders": [
+    "code",
+    "hashesByPlaceholder"
+  ],
+  "replaceSinglePlaceholder": [
+    "code",
+    "placeholder",
+    "value"
+  ],
+  "replacePlaceholdersWithDefaultAndGetContainedPlaceholders": [
+    "code",
+    "placeholders"
+  ],
+  "getOutputBundle": [
+    "outputBundleBase"
+  ],
+  "removeUnreferencedAssets": [
+    "outputBundle"
+  ],
+  "renderNamePattern": [
+    "pattern",
+    "patternName",
+    "replacements"
+  ],
+  "makeUnique": [
+    "name",
+    "param"
+  ],
+  "getGlobalName": [
+    "chunk",
+    "globals",
+    "hasExports",
+    "boundVariantsByRawId",
+    "log"
+  ],
+  "warnIfAmbiguousGlobalName": [
+    "rawId",
+    "globalName",
+    "boundVariantsByRawId",
+    "log"
+  ],
+  "Chunk": {
+    "constructor": [
+      "orderedModules",
+      "inputOptions",
+      "outputOptions",
+      "unsetOptions",
+      "pluginDriver",
+      "modulesById",
+      "chunkByModule",
+      "externalChunkByModule",
+      "facadeChunkByModule",
+      "includedNamespaces",
+      "manualChunkAlias",
+      "getPlaceholder",
+      "bundle",
+      "inputBase",
+      "snippets"
+    ],
+    "generateFacade": [
+      "inputOptions",
+      "outputOptions",
+      "unsetOptions",
+      "pluginDriver",
+      "modulesById",
+      "chunkByModule",
+      "externalChunkByModule",
+      "facadeChunkByModule",
+      "includedNamespaces",
+      "facadedModule",
+      "facadeName",
+      "getPlaceholder",
+      "bundle",
+      "inputBase",
+      "snippets"
+    ],
+    "canModuleBeFacade": [
+      "module",
+      "exposedVariables"
+    ],
+    "finalizeChunk": [
+      "code",
+      "map",
+      "sourcemapFileName",
+      "hashesByPlaceholder"
+    ],
+    "generateExports": [],
+    "generateFacades": [],
+    "canPreserveModuleExports": [
+      "module"
+    ],
+    "getChunkName": [],
+    "getExportNames": [],
+    "getFileName": [],
+    "getImportPath": [
+      "importer"
+    ],
+    "getPreliminaryFileName": [],
+    "getPreliminarySourcemapFileName": [],
+    "getRenderedChunkInfo": [],
+    "getVariableExportName": [
+      "variable"
+    ],
+    "isNativeNamespace": [
+      "variable"
+    ],
+    "link": [],
+    "inlineTransitiveImports": [],
+    "render": [],
+    "addImplicitlyLoadedBeforeFromModule": [
+      "baseModule"
+    ],
+    "addNecessaryImportsForFacades": [],
+    "assignFacadeName": [
+      "param",
+      "facadedModule",
+      "preservePath"
+    ],
+    "checkCircularDependencyImport": [
+      "variable",
+      "importingModule"
+    ],
+    "ensureReexportsAreAvailableForModule": [
+      "module"
+    ],
+    "generateVariableName": [],
+    "getChunkExportDeclarations": [
+      "format"
+    ],
+    "getDependenciesToBeDeconflicted": [
+      "addNonNamespacesAndInteropHelpers",
+      "addDependenciesWithoutBindings",
+      "interop"
+    ],
+    "getDynamicDependencies": [],
+    "getDynamicImportStringAndAttributes": [
+      "resolution",
+      "fileName",
+      "dynamicImportAttributes"
+    ],
+    "getFallbackChunkName": [],
+    "getImportSpecifiers": [],
+    "getIncludedDynamicImports": [],
+    "getPreRenderedChunkInfo": [],
+    "getPreserveModulesChunkNameFromModule": [
+      "module"
+    ],
+    "getReexportSpecifiers": [],
+    "getReferencedFiles": [],
+    "getRenderedDependencies": [],
+    "getRenderedDependency": [
+      "dependency",
+      "imports",
+      "reexports",
+      "fileName",
+      "boundVariantsByRawId"
+    ],
+    "inlineChunkDependencies": [
+      "chunk"
+    ],
+    "getHoistedNamespaces": [],
+    "canHoistNamespace": [
+      "namespace"
+    ],
+    "containsVariableName": [
+      "variable"
+    ],
+    "renderModules": [
+      "fileName"
+    ],
+    "setDynamicImportResolutions": [
+      "fileName"
+    ],
+    "setIdentifierRenderResolutions": [],
+    "setImportMetaResolutions": [
+      "fileName"
+    ],
+    "setUpChunkImportsAndExportsForModule": [
+      "module"
+    ]
+  },
+  "finalize": [
+    "code"
+  ],
+  "mapWholeChunkToFirstStatement": [
+    "renderedChunk",
+    "module"
+  ],
+  "getRenderedVariable": [
+    "variable"
+  ],
+  "getChunkNameFromModule": [
+    "module"
+  ],
+  "cannotBeRenderedAsExportsMember": [
+    "variable"
+  ],
+  "isDeclaredInDestructuringPattern": [
+    "variable"
+  ],
+  "isDeclaredInMultiDeclaratorSingleStatement": [
+    "variable"
+  ],
+  "getPredefinedChunkNameFromModule": [
+    "module"
+  ],
+  "getImportedBindingsPerDependency": [
+    "renderedDependencies",
+    "resolveFileName"
+  ],
+  "resolveFileName": [
+    "dependency"
+  ],
+  "concatLazy": [
+    "iterables"
+  ],
+  "getChunkAssignments": [
+    "entries",
+    "manualChunkAliasByEntry",
+    "minChunkSize",
+    "log",
+    "onlyExplicitManualChunks"
+  ],
+  "getManualChunkMemberships": [
+    "manualChunkAliasByEntry",
+    "log"
+  ],
+  "getChunkKeys": [
+    "aliasesWithDependentEntries",
+    "onlyExplicitManualChunks"
+  ],
+  "analyzeModuleGraph": [
+    "entries",
+    "manualChunks",
+    "manualChunkByModule",
+    "manualChunkIndexByChunk"
+  ],
+  "getDynamicEntries": [
+    "allEntriesAndManualChunks",
+    "dynamicEntryModules",
+    "dynamicImportModulesByEntry",
+    "awaitedDynamicEntryModules",
+    "awaitedDynamicImportModulesByEntry",
+    "dynamicallyLoadedManualChunksByEntry",
+    "awaitedLoadedManualChunksByEntry",
+    "manualChunkIndexByChunk"
+  ],
+  "getDynamicImportsByEntry": [
+    "dynamicImportModulesByEntry",
+    "entryIndexByModule"
+  ],
+  "addAwaitingEntries": [
+    "dynamicallyDependentEntriesByAwaitedDynamicEntry",
+    "awaitedDynamicImportsByEntry"
+  ],
+  "getDynamicallyDependentEntriesByDynamicEntry": [
+    "dependentEntriesByModule",
+    "dynamicEntries",
+    "allEntriesAndManualChunks",
+    "getDynamicImporters"
+  ],
+  "getChunkAtoms": [
+    "modulesWithDependentEntries",
+    "onlyExplicitManualChunks"
+  ],
+  "getModulesWithDependentEntries": [
+    "dependentEntriesByModule",
+    "manualChunkByModule"
+  ],
+  "getStaticDependencyAtomsByEntry": [
+    "entriesAndManualChunksCount",
+    "chunkAtoms"
+  ],
+  "getAlreadyLoadedAtomsByEntry": [
+    "staticDependencyAtomsByEntry",
+    "dynamicallyDependentEntriesByDynamicEntry",
+    "dynamicImportsByEntry",
+    "allEntriesCount"
+  ],
+  "getAwaitedAlreadyLoadedAtomsByEntry": [
+    "staticDependencyAtomsByEntry",
+    "dynamicallyDependentEntriesByAwaitedDynamicEntry",
+    "awaitedDynamicImportsByEntry",
+    "allEntriesCount"
+  ],
+  "keepAlreadyLoadedManualChunksStatic": [
+    "manualChunkIndexByChunk",
+    "chunkAtoms",
+    "alreadyLoadedAtomsByEntry"
+  ],
+  "removeUnnecessaryDependentEntries": [
+    "chunkAtoms",
+    "alreadyLoadedAtomsByEntry",
+    "awaitedAlreadyLoadedAtomsByEntry"
+  ],
+  "getChunksFromAtoms": [
+    "chunkAtoms",
+    "staticDependencyAtomsByEntry",
+    "alreadyLoadedAtomsByEntry",
+    "topLevelAwaitingCycleSingletons",
+    "minChunkSize",
+    "onlyExplicitManualChunks"
+  ],
+  "addAwaitedChunkDependencies": [
+    "graphChunks",
+    "chunkByModule"
+  ],
+  "addChunkDependenciesAndGetExternalSideEffectAtoms": [
+    "chunks",
+    "chunkByModule",
+    "nextAvailableAtomMask"
+  ],
+  "getOptimizedChunks": [
+    "chunks",
+    "graphChunks",
+    "chunkByModule",
+    "minChunkSize",
+    "sideEffectAtoms",
+    "sizeByAtom",
+    "log"
+  ],
+  "getPartitionedChunks": [
+    "chunks",
+    "minChunkSize"
+  ],
+  "compareChunkSize": [
+    "param",
+    "param"
+  ],
+  "mergeChunks": [
+    "chunkPartition",
+    "minChunkSize",
+    "sideEffectAtoms",
+    "sizeByAtom",
+    "hasAwaitedDependencies"
+  ],
+  "findBestMergeTarget": [
+    "mergedChunk",
+    "param",
+    "sideEffectAtoms",
+    "sizeByAtom",
+    "smallestAdditionalSize",
+    "hasAwaitedDependencies"
+  ],
+  "getAdditionalSizeAfterMerge": [
+    "mergedChunk",
+    "targetChunk",
+    "currentAdditionalSize",
+    "sideEffectAtoms",
+    "sizeByAtom",
+    "hasAwaitedDependencies"
+  ],
+  "getAdditionalSizeIfNoTransitiveDependencyOrNonCorrelatedSideEffect": [
+    "dependentChunk",
+    "dependencyChunk",
+    "currentAdditionalSize",
+    "sideEffectAtoms",
+    "sizeByAtom",
+    "hasAwaitedDependencies"
+  ],
+  "getAtomsSizeIfBelowLimit": [
+    "atoms",
+    "currentAdditionalSize",
+    "sizeByAtom"
+  ],
+  "getChunksInPartition": [
+    "chunk",
+    "minChunkSize",
+    "chunkPartition"
+  ],
+  "commondir": [
+    "files"
+  ],
+  "compareExecIndex": [
+    "unitA",
+    "unitB"
+  ],
+  "sortByExecutionOrder": [
+    "units"
+  ],
+  "analyseModuleExecution": [
+    "entryModules"
+  ],
+  "handleSyncLoadedModule": [
+    "module",
+    "parent"
+  ],
+  "analyseModule": [
+    "module"
+  ],
+  "getCyclePath": [
+    "module",
+    "parent",
+    "parents"
+  ],
+  "getGenerateCodeSnippets": [
+    "param"
+  ],
+  "getNonArrowFunctionIntro": [
+    "parameters",
+    "param"
+  ],
+  "getDirectReturnFunction": [
+    "parameters",
+    "param"
+  ],
+  "wrapIfNeeded": [
+    "code",
+    "needsParens"
+  ],
+  "getHash64": [
+    "input"
+  ],
+  "getHash36": [
+    "input"
+  ],
+  "getHash16": [
+    "input"
+  ],
+  "ensureBuffer": [
+    "input"
+  ],
+  "renderChunks": [
+    "chunks",
+    "bundle",
+    "pluginDriver",
+    "outputOptions",
+    "log"
+  ],
+  "reserveEntryChunksInBundle": [
+    "chunks"
+  ],
+  "getChunkGraph": [
+    "chunks"
+  ],
+  "getModuleSourceScopes": [
+    "moduleScopes",
+    "module",
+    "bindingsAreUpToDate"
+  ],
+  "getSourceScopes": [
+    "origin",
+    "moduleScopes",
+    "bindingsAreUpToDate"
+  ],
+  "transformChunk": [
+    "magicString",
+    "fileName",
+    "usedModules",
+    "chunkGraph",
+    "options",
+    "moduleScopes",
+    "outputPluginDriver",
+    "log"
+  ],
+  "transformChunksAndGenerateContentHashes": [
+    "renderedChunks",
+    "chunkGraph",
+    "outputOptions",
+    "pluginDriver",
+    "getHash",
+    "log",
+    "bundle"
+  ],
+  "getChunkHash": [
+    "param",
+    "outputOptions",
+    "getHash",
+    "placeholders",
+    "initialHashesByPlaceholder",
+    "hashAugmentation"
+  ],
+  "getUniqueHash": [
+    "contentToHash",
+    "fileName",
+    "placeholder",
+    "usedFileNames",
+    "getHash"
+  ],
+  "generateFinalHashes": [
+    "renderedChunksByPlaceholder",
+    "hashDependenciesByPlaceholder",
+    "initialHashesByPlaceholder",
+    "placeholders",
+    "bundle",
+    "usedFileNames",
+    "getHash"
+  ],
+  "addChunksToBundle": [
+    "renderedChunksByPlaceholder",
+    "hashesByPlaceholder",
+    "bundle",
+    "nonHashedChunksWithPlaceholders",
+    "pluginDriver",
+    "options"
+  ],
+  "emitSourceMapAndGetComment": [
+    "fileName",
+    "map",
+    "pluginDriver",
+    "param"
+  ],
+  "getSourceMapComment": [
+    "fileName",
+    "map",
+    "sourcemap",
+    "sourcemapBaseUrl"
+  ],
+  "calculateDebugIdAndGetComment": [
+    "code",
+    "map"
+  ],
+  "Bundle": {
+    "constructor": [
+      "outputOptions",
+      "unsetOptions",
+      "inputOptions",
+      "pluginDriver",
+      "graph"
+    ],
+    "generate": [
+      "isWrite"
+    ],
+    "addManualChunks": [
+      "manualChunks"
+    ],
+    "assignManualChunks": [
+      "getManualChunk"
+    ],
+    "finaliseAssets": [
+      "bundle"
+    ],
+    "generateChunks": [
+      "bundle",
+      "getHashPlaceholder"
+    ],
+    "checkCircularChunks": [
+      "chunks",
+      "onlyExplicitManualChunks"
+    ]
+  },
+  "handleDependency": [
+    "chunk",
+    "parent"
+  ],
+  "analyseChunk": [
+    "chunk"
+  ],
+  "validateOptionsForMultiChunkOutput": [
+    "outputOptions",
+    "log"
+  ],
+  "getIncludedModules": [
+    "modulesById"
+  ],
+  "getAbsoluteEntryModulePaths": [
+    "includedModules",
+    "preserveModules"
+  ],
+  "getExternalChunkByModule": [
+    "modulesById",
+    "outputOptions",
+    "inputBase"
+  ],
+  "addModuleToManualChunk": [
+    "alias",
+    "module",
+    "manualChunkAliasByEntry"
+  ],
+  "isFileNameOutsideOutputDirectory": [
+    "fileName"
+  ],
+  "validateOutputBundleFileNames": [
+    "bundle"
+  ],
+  "GlobalScope": {
+    "constructor": [],
+    "findVariable": [
+      "name"
+    ]
+  },
+  "asyncFlatten": [
+    "array"
+  ],
+  "getOnLog": [
+    "config",
+    "logLevel",
+    "param"
+  ],
+  "getDefaultOnLog": [
+    "printLog",
+    "onwarn"
+  ],
+  "addLogToString": [
+    "log"
+  ],
+  "normalizeLog": [
+    "log"
+  ],
+  "defaultPrintLog": [
+    "level",
+    "param"
+  ],
+  "warnUnknownOptions": [
+    "passedOptions",
+    "validOptions",
+    "optionType",
+    "log",
+    "param"
+  ],
+  "objectifyOption": [
+    "value"
+  ],
+  "objectifyOptionWithPresets": [
+    "presets",
+    "optionName",
+    "urlSnippet",
+    "additionalValues"
+  ],
+  "getOptionWithPreset": [
+    "value",
+    "presets",
+    "optionName",
+    "urlSnippet",
+    "additionalValues"
+  ],
+  "normalizePluginOption": [
+    "plugins"
+  ],
+  "getLogHandler": [
+    "handler"
+  ],
+  "createPluginCache": [
+    "cache"
+  ],
+  "getTrackedPluginCache": [
+    "pluginCache",
+    "onUse"
+  ],
+  "uncacheablePluginError": [
+    "pluginName"
+  ],
+  "getCacheForUncacheablePlugin": [
+    "pluginName"
+  ],
+  "replaceLoadContext": [
+    "context"
+  ],
+  "getNormalizedImporter": [
+    "importer",
+    "deprecatedImporterAttributes",
+    "pluginName",
+    "options"
+  ],
+  "getPluginContext": [
+    "plugin",
+    "pluginCache",
+    "graph",
+    "options",
+    "fileEmitter",
+    "existingPluginNames"
+  ],
+  "resolveIdViaPlugins": [
+    "source",
+    "importer",
+    "pluginDriver",
+    "moduleLoaderResolveId",
+    "skip",
+    "customOptions",
+    "isEntry",
+    "attributes",
+    "importerAttributes",
+    "importerRawId",
+    "inputOptions"
+  ],
+  "resolveId": [
+    "source",
+    "importer",
+    "pluginDriver",
+    "moduleLoaderResolveId",
+    "skip",
+    "customOptions",
+    "isEntry",
+    "attributes",
+    "importerAttributes",
+    "importerRawId",
+    "inputOptions"
+  ],
+  "addJsExtensionIfNecessary": [
+    "file",
+    "preserveSymlinks",
+    "fs"
+  ],
+  "findFile": [
+    "file",
+    "preserveSymlinks",
+    "fs"
+  ],
+  "withDefaultResolvedBy": [
+    "resolution",
+    "pluginName"
+  ],
+  "stripBom": [
+    "content"
+  ],
+  "transform": [
+    "source",
+    "loadSourcemap",
+    "module",
+    "pluginDriver",
+    "options"
+  ],
+  "useCustomTransformCache": [],
+  "getScopesDefault": [],
+  "transformReducer": [
+    "previousCode",
+    "result",
+    "plugin"
+  ],
+  "ModuleLoader": {
+    "constructor": [
+      "graph",
+      "modulesById",
+      "options",
+      "pluginDriver"
+    ],
+    "addAdditionalModules": [
+      "unresolvedModules",
+      "isAddForManualChunks"
+    ],
+    "addEntryModules": [
+      "unresolvedEntryModules",
+      "isUserDefined"
+    ],
+    "emitChunk": [
+      "param"
+    ],
+    "preloadModule": [
+      "param"
+    ],
+    "addEntryWithImplicitDependants": [
+      "unresolvedModule",
+      "implicitlyLoadedAfter"
+    ],
+    "addModuleSource": [
+      "id",
+      "importer",
+      "module"
+    ],
+    "awaitLoadModulesPromise": [],
+    "extendLoadModulesPromise": [
+      "loadNewModulesPromise"
+    ],
+    "fetchDynamicDependencies": [
+      "module",
+      "resolveDynamicImportPromises"
+    ],
+    "fetchModule": [
+      "param",
+      "importer",
+      "isEntry",
+      "isPreload"
+    ],
+    "fetchModuleDependencies": [
+      "module",
+      "resolveStaticDependencyPromises",
+      "resolveDynamicDependencyPromises",
+      "loadAndResolveDependenciesPromise"
+    ],
+    "fetchResolvedDependency": [
+      "source",
+      "importer",
+      "resolvedId"
+    ],
+    "fetchStaticDependencies": [
+      "module",
+      "resolveStaticDependencyPromises"
+    ],
+    "getNormalizedResolvedIdWithoutDefaults": [
+      "resolveIdResult",
+      "importer",
+      "source",
+      "attributes",
+      "importerAttributes",
+      "importerRawId"
+    ],
+    "getResolveDynamicImportPromises": [
+      "module"
+    ],
+    "getResolveStaticDependencyPromises": [
+      "module"
+    ],
+    "getResolvedIdWithDefaults": [
+      "resolvedId",
+      "attributes"
+    ],
+    "handleExistingModule": [
+      "module",
+      "isEntry",
+      "isPreload"
+    ],
+    "handleInvalidResolvedId": [
+      "resolvedId",
+      "source",
+      "importer",
+      "attributes"
+    ],
+    "hasCompatibleAstBuffer": [
+      "cachedModule"
+    ],
+    "loadEntryModule": [
+      "unresolvedId",
+      "isEntry",
+      "importer",
+      "implicitlyLoadedBefore",
+      "param",
+      "param"
+    ],
+    "loadSourceDescription": [
+      "id",
+      "importer",
+      "module"
+    ],
+    "toResolvedImport": [
+      "resolveIdResult"
+    ],
+    "resolveDynamicImport": [
+      "module",
+      "specifier",
+      "importer",
+      "attributes"
+    ]
+  },
+  "normalizeRelativeExternalId": [
+    "source",
+    "importer"
+  ],
+  "addChunkNamesToModule": [
+    "module",
+    "param",
+    "isUserDefined"
+  ],
+  "isNotAbsoluteExternal": [
+    "id",
+    "source",
+    "makeAbsoluteExternalsRelative"
+  ],
+  "waitForDependencyResolution": [
+    "loadPromise"
+  ],
+  "generateAssetFileName": [
+    "name",
+    "names",
+    "source",
+    "originalFileName",
+    "originalFileNames",
+    "sourceHash",
+    "outputOptions",
+    "bundle",
+    "inputOptions"
+  ],
+  "reserveFileNameInBundle": [
+    "fileName",
+    "param",
+    "log"
+  ],
+  "hasValidType": [
+    "emittedFile"
+  ],
+  "hasValidName": [
+    "emittedFile"
+  ],
+  "getValidSource": [
+    "source",
+    "emittedFile",
+    "fileReferenceId"
+  ],
+  "getAssetFileName": [
+    "file",
+    "referenceId"
+  ],
+  "getChunkFileName": [
+    "file",
+    "facadeChunkByModule"
+  ],
+  "FileEmitter": {
+    "constructor": [
+      "graph",
+      "options",
+      "baseFileEmitter"
+    ],
+    "addOutputFileEmitter": [
+      "outputFileEmitter"
+    ],
+    "assignReferenceId": [
+      "file",
+      "idBase"
+    ],
+    "createPrebuiltChunk": [
+      "prebuiltChunk"
+    ],
+    "emitAsset": [
+      "emittedAsset"
+    ],
+    "emitAssetWithReferenceId": [
+      "consumedAsset",
+      "output"
+    ],
+    "emitChunk": [
+      "emittedChunk"
+    ],
+    "emitPrebuiltChunk": [
+      "emitPrebuiltChunk"
+    ],
+    "finalizeAdditionalAsset": [
+      "consumedFile",
+      "source",
+      "param"
+    ],
+    "finalizeAssetsWithSameSource": [
+      "consumedFiles",
+      "sourceHash",
+      "param"
+    ]
+  },
+  "isUniqueModuleId": [
+    "moduleId"
+  ],
+  "formatEmittedFileValue": [
+    "value"
+  ],
+  "makeDeprecatedAssetPropertiesNonEnumerable": [
+    "asset"
+  ],
+  "compareNames": [
+    "a",
+    "b"
+  ],
+  "compareOptionalNames": [
+    "a",
+    "b"
+  ],
+  "compareSourceTypes": [
+    "a",
+    "b"
+  ],
+  "compareConsumedAssets": [
+    "a",
+    "b"
+  ],
+  "getNamesFromAssets": [
+    "consumedFiles"
+  ],
+  "ensureArray": [
+    "thing"
+  ],
+  "countWrittenSegments": [
+    "normalizedGlob"
+  ],
+  "escapeGlobCharacters": [
+    "pathSegment"
+  ],
+  "getMatcherString": [
+    "id",
+    "resolutionBase"
+  ],
+  "patternToIdFilter": [
+    "pattern"
+  ],
+  "patternToCodeFilter": [
+    "pattern"
+  ],
+  "createFilter": [
+    "include",
+    "exclude",
+    "options"
+  ],
+  "normalizeFilter": [
+    "filter"
+  ],
+  "isVirtualModuleId": [
+    "id"
+  ],
+  "createIdFilter": [
+    "filter"
+  ],
+  "createCodeFilter": [
+    "filter"
+  ],
+  "createFilterForId": [
+    "filter"
+  ],
+  "createFilterForTransform": [
+    "idFilter",
+    "codeFilter"
+  ],
+  "PluginDriver": {
+    "constructor": [
+      "graph",
+      "options",
+      "userPlugins",
+      "pluginCache",
+      "basePluginDriver"
+    ],
+    "createOutputPluginDriver": [
+      "plugins"
+    ],
+    "getUnfulfilledHookActions": [],
+    "hookFirst": [
+      "hookName",
+      "parameters",
+      "replaceContext",
+      "skipped"
+    ],
+    "hookFirstAndGetPlugin": [
+      "hookName",
+      "parameters",
+      "replaceContext",
+      "skipped"
+    ],
+    "hookFirstSync": [
+      "hookName",
+      "parameters",
+      "replaceContext"
+    ],
+    "hookParallel": [
+      "hookName",
+      "parameters",
+      "replaceContext"
+    ],
+    "hookReduceArg0": [
+      "hookName",
+      "param",
+      "reduce",
+      "replaceContext"
+    ],
+    "hookReduceArg0Sync": [
+      "hookName",
+      "param",
+      "reduce",
+      "replaceContext"
+    ],
+    "hookReduceValue": [
+      "hookName",
+      "initialValue",
+      "parameters",
+      "reducer"
+    ],
+    "hookReduceValueSync": [
+      "hookName",
+      "initialValue",
+      "parameters",
+      "reduce",
+      "replaceContext"
+    ],
+    "hookSeq": [
+      "hookName",
+      "parameters",
+      "replaceContext"
+    ],
+    "getSortedPlugins": [
+      "hookName",
+      "validateHandler"
+    ],
+    "runHook": [
+      "hookName",
+      "parameters",
+      "plugin",
+      "replaceContext"
+    ],
+    "runHookSync": [
+      "hookName",
+      "parameters",
+      "plugin",
+      "replaceContext"
+    ]
+  },
+  "getSortedValidatedPlugins": [
+    "hookName",
+    "plugins",
+    "param"
+  ],
+  "validateFunctionPluginHandler": [
+    "handler",
+    "hookName",
+    "plugin"
+  ],
+  "validateAddonPluginHandler": [
+    "handler",
+    "hookName",
+    "plugin"
+  ],
+  "noReturn": [],
+  "normalizeEntryModules": [
+    "entryModules"
+  ],
+  "Graph": {
+    "constructor": [
+      "options",
+      "registerWatchHooks"
+    ],
+    "build": [],
+    "getCache": [],
+    "generateModuleGraph": [],
+    "includeStatements": [],
+    "sortAndBindModules": [],
+    "warnForMissingExports": []
+  },
+  "formatAction": [
+    "param"
+  ],
+  "catchUnfinishedHookActions": [
+    "pluginDriver",
+    "callback"
+  ],
+  "initWasm": [],
+  "getLogger": [
+    "plugins",
+    "onLog",
+    "watchMode",
+    "logLevel"
+  ],
+  "logger": [
+    "level",
+    "log",
+    "param"
+  ],
+  "FileOperationQueue": {
+    "constructor": [
+      "maxParallel"
+    ],
+    "run": [
+      "task"
+    ],
+    "work": []
+  },
+  "createLimitedFs": [
+    "fs",
+    "maxParallelFileOps"
+  ],
+  "limit": [
+    "method"
+  ],
+  "normalizeInputOptions": [
+    "config",
+    "watchMode"
+  ],
+  "getCache": [
+    "config"
+  ],
+  "getIdMatcher": [
+    "option"
+  ],
+  "getInput": [
+    "config"
+  ],
+  "getJsx": [
+    "config"
+  ],
+  "getMaxParallelFileOps": [
+    "config"
+  ],
+  "getModuleContext": [
+    "config",
+    "context"
+  ],
+  "getTreeshake": [
+    "config"
+  ],
+  "getHasModuleSideEffects": [
+    "moduleSideEffectsOption"
+  ],
+  "sanitizeFileName": [
+    "name"
+  ],
+  "normalizeOutputOptions": [
+    "config",
+    "inputOptions",
+    "unsetInputOptions"
+  ],
+  "getFile": [
+    "config",
+    "preserveModules",
+    "inputOptions"
+  ],
+  "getFormat": [
+    "config"
+  ],
+  "getInlineDynamicImports": [
+    "config",
+    "inputOptions"
+  ],
+  "getPreserveModules": [
+    "config",
+    "inlineDynamicImports",
+    "inputOptions"
+  ],
+  "getPreserveModulesRoot": [
+    "config"
+  ],
+  "getAmd": [
+    "config"
+  ],
+  "getAddon": [
+    "config",
+    "name"
+  ],
+  "getDir": [
+    "config",
+    "file"
+  ],
+  "getEntryFileNames": [
+    "config",
+    "unsetOptions"
+  ],
+  "getExports": [
+    "config",
+    "unsetOptions"
+  ],
+  "getGeneratedCode": [
+    "config"
+  ],
+  "getImportAttributesKey": [
+    "config",
+    "inputOptions"
+  ],
+  "getIndent": [
+    "config",
+    "compact"
+  ],
+  "getInterop": [
+    "config"
+  ],
+  "validateInterop": [
+    "interop"
+  ],
+  "getManualChunks": [
+    "config",
+    "inlineDynamicImports",
+    "preserveModules"
+  ],
+  "getMinifyInternalExports": [
+    "config",
+    "format",
+    "compact"
+  ],
+  "getSourcemapFileNames": [
+    "config",
+    "unsetOptions"
+  ],
+  "getSourcemapBaseUrl": [
+    "config"
+  ],
+  "rollup": [
+    "rawInputOptions"
+  ],
+  "rollupInternal": [
+    "rawInputOptions",
+    "registerWatchHooks"
+  ],
+  "generateOutput": [
+    "isWrite",
+    "rawOutputOptions"
+  ],
+  "getInputOptions": [
+    "initialInputOptions",
+    "watchMode"
+  ],
+  "getProcessedInputOptions": [
+    "inputOptions",
+    "watchMode"
+  ],
+  "normalizePlugins": [
+    "plugins",
+    "anonymousPrefix"
+  ],
+  "handleGenerateWrite": [
+    "isWrite",
+    "inputOptions",
+    "unsetInputOptions",
+    "rawOutputOptions",
+    "graph"
+  ],
+  "getOutputOptionsAndPluginDriver": [
+    "rawOutputOptions",
+    "inputPluginDriver",
+    "inputOptions",
+    "unsetInputOptions"
+  ],
+  "getOutputOptions": [
+    "inputOptions",
+    "unsetInputOptions",
+    "rawOutputOptions",
+    "outputPluginDriver"
+  ],
+  "emitError": [],
+  "createOutput": [
+    "outputBundle"
+  ],
+  "getSortingFileType": [
+    "file"
+  ],
+  "writeOutputFile": [
+    "outputFile",
+    "outputOptions",
+    "param"
+  ],
+  "defineConfig": [
+    "options"
+  ],
+  "requirePicocolors": [],
+  "formatter": [
+    "open",
+    "close",
+    "param"
+  ],
+  "replaceClose": [
+    "string",
+    "close",
+    "replace",
+    "index"
+  ],
+  "createColors": [
+    "param"
+  ],
+  "stderr": [
+    "param"
+  ],
+  "handleError": [
+    "error",
+    "param"
+  ],
+  "mergeOptions": [
+    "config",
+    "watchMode",
+    "param",
+    "printLog"
+  ],
+  "getCommandOptions": [
+    "rawCommandOptions"
+  ],
+  "splitCommaSeparatedValues": [
+    "optionValue"
+  ],
+  "splitAtLastColon": [
+    "globalDefinition"
+  ],
+  "mergeInputOptions": [
+    "config",
+    "overrides",
+    "plugins",
+    "log",
+    "onLog"
+  ],
+  "getOption": [
+    "name"
+  ],
+  "getExternal": [
+    "config",
+    "overrides"
+  ],
+  "getObjectOption": [
+    "config",
+    "overrides",
+    "name",
+    "param"
+  ],
+  "getWatch": [
+    "config",
+    "overrides"
+  ],
+  "normalizeObjectOptionValue": [
+    "optionValue",
+    "objectifyValue"
+  ],
+  "mergeOutputOptions": [
+    "config",
+    "overrides",
+    "log"
+  ],
+  "waitForAllAndRethrowFirstFailure": [
+    "promises"
+  ],
+  "WatchEmitter": {
+    "constructor": [],
+    "close": [],
+    "emit": [
+      "event",
+      "param"
+    ],
+    "off": [
+      "event",
+      "listener"
+    ],
+    "on": [
+      "event",
+      "listener"
+    ],
+    "onCurrentRun": [
+      "event",
+      "listener"
+    ],
+    "once": [
+      "event",
+      "listener"
+    ],
+    "removeAllListeners": [],
+    "removeListenersForCurrentRun": [],
+    "getCurrentHandlers": [
+      "event"
+    ],
+    "getPersistentHandlers": [
+      "event"
+    ]
+  },
+  "selfRemovingListener": [
+    "param"
+  ],
+  "watch": [
+    "command"
+  ],
+  "ensureTrailingSlash": [
+    "path"
+  ],
+  "checkWatchConfig": [
+    "config"
+  ],
+  "watchInternal": [
+    "configs",
+    "emitter",
+    "wasClosed"
+  ],
+  "decodeInteger": [
+    "reader"
+  ],
+  "decodeSign": [
+    "num"
+  ],
+  "encodeInteger": [
+    "builder",
+    "num"
+  ],
+  "encodeSign": [
+    "num"
+  ],
+  "hasMoreVlq": [
+    "reader",
+    "max"
+  ],
+  "encodeRangeMappings": [
+    "decoded"
+  ],
+  "decode": [
+    "mappings"
+  ],
+  "sort": [
+    "line"
+  ],
+  "sortComparator": [
+    "a",
+    "b"
+  ],
+  "encode": [
+    "decoded"
+  ],
+  "getBtoa": [],
+  "searchLeaf": [
+    "keys",
+    "len",
+    "index"
+  ],
+  "insertAt": [
+    "arr",
+    "pos",
+    "value"
+  ],
+  "getLineOffsets": [
+    "source"
+  ],
+  "getLocator$1": [
+    "source",
+    "param"
+  ],
+  "getRelativePath": [
+    "from",
+    "to"
+  ],
+  "guessIndent": [
+    "code"
+  ],
+  "locateInto": [
+    "lineOffsets",
+    "index",
+    "out"
+  ],
+  "lineContentEnd": [
+    "original",
+    "nextLineStart",
+    "end"
+  ],
+  "writeVlq": [
+    "buf",
+    "pos",
+    "num"
+  ],
+  "expandReplacement": [
+    "replacement",
+    "matched",
+    "position",
+    "str",
+    "captures",
+    "namedCaptures"
+  ],
+  "advanceRegexIndex": [
+    "str",
+    "index",
+    "unicode"
+  ],
+  "indentPiece": [
+    "str"
+  ],
+  "indentAt": [
+    "index"
+  ],
+  "getReplacement": [
+    "match",
+    "index",
+    "str"
+  ],
+  "replaceMatch": [
+    "match"
+  ],
+  "isAbsolute$1": [
+    "path"
+  ],
+  "normalizePathSegments": [
+    "parts",
+    "absolute"
+  ],
+  "relative": [
+    "from",
+    "to"
+  ],
+  "rangeContains": [
+    "range",
+    "index"
+  ],
+  "getLocator": [
+    "lineOffsets"
+  ],
+  "locator": [
+    "search",
+    "index"
+  ],
+  "locate": [
+    "source",
+    "search",
+    "options"
+  ],
+  "corruptedBufferError": [
+    "description"
+  ],
+  "getSection": [
+    "buffer",
+    "referenceWordIndex"
+  ],
+  "getNullableSection": [
+    "buffer",
+    "referenceWordIndex"
+  ],
+  "getAstPosition": [
+    "buffer"
+  ],
+  "getSourcemapLocations": [
+    "buffer"
+  ],
+  "getWalkingInfo": [
+    "buffer"
+  ],
+  "getScopePositions": [
+    "buffer"
+  ],
+  "spaces": [
+    "index"
+  ],
+  "tabsToSpaces": [
+    "value"
+  ],
+  "getCodeFrame": [
+    "source",
+    "line",
+    "column"
+  ],
+  "isAbsolute": [
+    "path"
+  ],
+  "isRelative": [
+    "path"
+  ],
+  "normalize": [
+    "path"
+  ],
+  "printQuotedStringList": [
+    "list",
+    "verbs"
+  ],
+  "getAliasName": [
+    "id"
+  ],
+  "getDynamicAliasName": [
+    "id"
+  ],
+  "relativeId": [
+    "id"
+  ],
+  "isPathFragment": [
+    "name"
+  ],
+  "getImportPath": [
+    "importerId",
+    "targetPath",
+    "stripJsExtension",
+    "ensureFileName"
+  ],
+  "isValidUrl": [
+    "url"
+  ],
+  "getRollupUrl": [
+    "snippet"
+  ],
+  "addTrailingSlashIfMissed": [
+    "url"
+  ],
+  "getImportAttributesSuffix": [
+    "attributes"
+  ],
+  "error": [
+    "base"
+  ],
+  "getRollupError": [
+    "base"
+  ],
+  "logErrorInHook": [
+    "originalError",
+    "hookError",
+    "hookName"
+  ],
+  "augmentCodeLocation": [
+    "properties",
+    "pos",
+    "source",
+    "id"
+  ],
+  "augmentLogMessage": [
+    "log"
+  ],
+  "logAddonNotGenerated": [
+    "message",
+    "hook",
+    "plugin"
+  ],
+  "logAlreadyClosed": [],
+  "logAmbiguousExternalNamespaces": [
+    "binding",
+    "reexportingModule",
+    "usedModule",
+    "sources"
+  ],
+  "logAmbiguousGlobalName": [
+    "rawId",
+    "globalName"
+  ],
+  "logAnonymousPluginCache": [],
+  "logAssetNotFinalisedForFileName": [
+    "name"
+  ],
+  "logAssetReferenceIdNotFoundForSetSource": [
+    "assetReferenceId"
+  ],
+  "logAssetSourceAlreadySet": [
+    "name"
+  ],
+  "logNoAssetSourceSet": [
+    "assetName"
+  ],
+  "logBadLoader": [
+    "id"
+  ],
+  "logCannotCallNamespace": [
+    "name"
+  ],
+  "logCannotEmitFromOptionsHook": [],
+  "logUnknownNodeType": [
+    "type",
+    "parentType",
+    "field"
+  ],
+  "logExpectedNodeList": [
+    "parentType",
+    "field",
+    "value"
+  ],
+  "logChunkNotGeneratedForFileName": [
+    "name"
+  ],
+  "logChunkInvalid": [
+    "param",
+    "param"
+  ],
+  "logCircularDependency": [
+    "cyclePath"
+  ],
+  "logCircularChunk": [
+    "cyclePath",
+    "manualChunkNames",
+    "nonManualChunkName",
+    "onlyExplicitManualChunks"
+  ],
+  "logCircularReexport": [
+    "exportName",
+    "exporter"
+  ],
+  "logConflictingModuleAttributes": [
+    "rawId",
+    "idAttributes",
+    "attributes"
+  ],
+  "logCyclicCrossChunkReexport": [
+    "exportName",
+    "exporter",
+    "reexporter",
+    "importer",
+    "preserveModules"
+  ],
+  "logDeprecation": [
+    "deprecation",
+    "urlSnippet",
+    "plugin"
+  ],
+  "logConstVariableReassignError": [],
+  "logDuplicateArgumentNameError": [
+    "name"
+  ],
+  "logDuplicateExportError": [
+    "name"
+  ],
+  "logDuplicatePluginName": [
+    "plugin"
+  ],
+  "logEmptyChunk": [
+    "chunkName"
+  ],
+  "logEmptyManualChunk": [
+    "alias"
+  ],
+  "logEval": [
+    "id"
+  ],
+  "logExternalSyntheticExports": [
+    "id",
+    "importer",
+    "attributes"
+  ],
+  "logFileNameConflict": [
+    "fileName"
+  ],
+  "logFileNameOutsideOutputDirectory": [
+    "fileName"
+  ],
+  "logFileReferenceIdNotFoundForFilename": [
+    "assetReferenceId"
+  ],
+  "logFirstSideEffect": [
+    "source",
+    "id",
+    "param"
+  ],
+  "logIllegalIdentifierAsName": [
+    "name"
+  ],
+  "logIllegalImportReassignment": [
+    "name",
+    "importingId"
+  ],
+  "logInvalidAnnotation": [
+    "comment",
+    "id",
+    "type"
+  ],
+  "logInvalidAstBufferVersion": [
+    "formatVersion"
+  ],
+  "logIgnoredCachedAstBufferVersion": [
+    "formatVersion"
+  ],
+  "logInputHookInOutputPlugin": [
+    "pluginName",
+    "hookName"
+  ],
+  "logCannotAssignModuleToChunk": [
+    "moduleId",
+    "assignToAlias",
+    "currentAlias"
+  ],
+  "tweakStackMessage": [
+    "error",
+    "oldMessage"
+  ],
+  "logInvalidExportOptionValue": [
+    "optionValue"
+  ],
+  "logIncompatibleExportOptionValue": [
+    "optionValue",
+    "keys",
+    "entryModule"
+  ],
+  "logInternalIdCannotBeExternal": [
+    "source",
+    "importer"
+  ],
+  "logImportOptionsAreInvalid": [
+    "importer"
+  ],
+  "logImportAttributeIsInvalid": [
+    "importer"
+  ],
+  "logInvalidLogPosition": [
+    "plugin"
+  ],
+  "logInvalidOption": [
+    "option",
+    "urlSnippet",
+    "explanation",
+    "value"
+  ],
+  "logInvalidAddonPluginHook": [
+    "hook",
+    "plugin"
+  ],
+  "logInvalidFunctionPluginHook": [
+    "hook",
+    "plugin"
+  ],
+  "logInvalidRollupPhaseForChunkEmission": [],
+  "logInvalidSetAssetSourceCall": [],
+  "logInvalidFormatForTopLevelAwait": [
+    "id",
+    "format"
+  ],
+  "logMissingEntryExport": [
+    "binding",
+    "exporter"
+  ],
+  "logMissingExport": [
+    "binding",
+    "importingModule",
+    "exporter",
+    "missingButExportExists"
+  ],
+  "logMissingGlobalName": [
+    "externalId",
+    "guess"
+  ],
+  "logImplicitDependantCannotBeExternal": [
+    "unresolvedId",
+    "implicitlyLoadedBefore",
+    "attributes"
+  ],
+  "logUnresolvedImplicitDependant": [
+    "unresolvedId",
+    "implicitlyLoadedBefore",
+    "attributes"
+  ],
+  "logImplicitDependantIsNotIncluded": [
+    "module"
+  ],
+  "logMissingJsxExport": [
+    "name",
+    "exporter",
+    "importer"
+  ],
+  "logMissingNameOptionForIifeExport": [],
+  "logMissingNameOptionForUmdExport": [],
+  "logMissingNodeBuiltins": [
+    "externalBuiltins"
+  ],
+  "logMissingFileOrDirOption": [],
+  "logMixedExport": [
+    "facadeModuleId",
+    "name"
+  ],
+  "logModuleLevelDirective": [
+    "directive",
+    "id"
+  ],
+  "logNamespaceConflict": [
+    "binding",
+    "reexportingModuleId",
+    "sources"
+  ],
+  "logNonExternalSourcePhaseImport": [
+    "source",
+    "importer"
+  ],
+  "logNoTransformMapOrAstWithoutCode": [
+    "pluginName"
+  ],
+  "logOptimizeChunkStatus": [
+    "chunks",
+    "smallChunks",
+    "pointInTime"
+  ],
+  "logParseError": [
+    "message",
+    "pos"
+  ],
+  "logRedeclarationError": [
+    "name"
+  ],
+  "logReservedNamespace": [
+    "namespace"
+  ],
+  "logModuleParseError": [
+    "error",
+    "moduleId"
+  ],
+  "logPluginError": [
+    "error",
+    "plugin",
+    "param"
+  ],
+  "logShimmedExport": [
+    "id",
+    "binding"
+  ],
+  "logSourcePhaseFormatUnsupported": [
+    "outputFormat",
+    "chunkId",
+    "dependencyId"
+  ],
+  "logSourcemapBroken": [
+    "plugin"
+  ],
+  "logConflictingSourcemapSources": [
+    "filename"
+  ],
+  "logInvalidSourcemapForError": [
+    "error",
+    "id",
+    "column",
+    "line",
+    "pos"
+  ],
+  "logSourcemapScopesBroken": [
+    "chunkName",
+    "error"
+  ],
+  "logSyntheticNamedExportsNeedNamespaceExport": [
+    "id",
+    "syntheticNamedExportsOption"
+  ],
+  "logThisIsUndefined": [],
+  "logUnexpectedNamedImport": [
+    "id",
+    "imported",
+    "isReexport"
+  ],
+  "logUnexpectedNamespaceReexport": [
+    "id"
+  ],
+  "logUnknownOption": [
+    "optionType",
+    "unknownOptions",
+    "validOptions"
+  ],
+  "logEntryCannotBeExternal": [
+    "unresolvedId",
+    "attributes"
+  ],
+  "logExternalModulesCannotBeIncludedInManualChunks": [
+    "source",
+    "attributes"
+  ],
+  "logExternalModulesCannotBeTransformedToModules": [
+    "source"
+  ],
+  "logUnresolvedEntry": [
+    "unresolvedId",
+    "attributes"
+  ],
+  "logUnresolvedImport": [
+    "source",
+    "importer",
+    "attributes"
+  ],
+  "logUnresolvedImportTreatedAsExternal": [
+    "source",
+    "importer",
+    "attributes"
+  ],
+  "logUnusedExternalImports": [
+    "externalId",
+    "names",
+    "importers"
+  ],
+  "logFailedValidation": [
+    "message"
+  ],
+  "warnDeprecation": [
+    "deprecation",
+    "urlSnippet",
+    "activeDeprecation",
+    "options",
+    "plugin"
+  ],
+  "warnDeprecationWithOptions": [
+    "deprecation",
+    "urlSnippet",
+    "activeDeprecation",
+    "log",
+    "strictDeprecations",
+    "plugin"
+  ],
+  "convertAnnotations": [
+    "position",
+    "buffer"
+  ],
+  "convertAnnotation": [
+    "position",
+    "buffer"
+  ],
+  "makeLazyFieldsEnumerable": [
+    "prototype",
+    "keys"
+  ],
+  "getNodeValue": [
+    "node",
+    "key",
+    "createValue"
+  ],
+  "getString": [
+    "position",
+    "buffer"
+  ],
+  "convertNode$1": [
+    "position",
+    "buffer"
+  ],
+  "createNode": [
+    "position",
+    "buffer"
+  ],
+  "convertNodeList$1": [
+    "position",
+    "buffer"
+  ],
+  "deserializeLazyAstBuffer": [
+    "buffer",
+    "position"
+  ],
+  "LazyPanicError": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "message": [],
+    "parent": []
+  },
+  "LazyParseError": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "message": [],
+    "parent": []
+  },
+  "LazyArrayExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "elements": [],
+    "parent": []
+  },
+  "LazyArrayPattern": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "elements": [],
+    "parent": []
+  },
+  "LazyArrowFunctionExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "annotations": [],
+    "params": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyAssignmentExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "parent": []
+  },
+  "LazyAssignmentPattern": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "parent": []
+  },
+  "LazyAwaitExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyBinaryExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "parent": []
+  },
+  "LazyBlockStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "body": [],
+    "parent": []
+  },
+  "LazyBreakStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "label": [],
+    "parent": []
+  },
+  "LazyCallExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "annotations": [],
+    "callee": [],
+    "arguments": [],
+    "parent": []
+  },
+  "LazyCatchClause": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "param": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyChainExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expression": [],
+    "parent": []
+  },
+  "LazyClassBody": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "body": [],
+    "parent": []
+  },
+  "LazyClassDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "decorators": [],
+    "id": [],
+    "superClass": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyClassExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "decorators": [],
+    "id": [],
+    "superClass": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyConditionalExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "test": [],
+    "consequent": [],
+    "alternate": [],
+    "parent": []
+  },
+  "LazyContinueStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "label": [],
+    "parent": []
+  },
+  "LazyDebuggerStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyDecorator": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expression": [],
+    "parent": []
+  },
+  "LazyDirective": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "directive": [],
+    "expression": [],
+    "parent": []
+  },
+  "LazyDoWhileStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "body": [],
+    "test": [],
+    "parent": []
+  },
+  "LazyEmptyStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyExportAllDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "exported": [],
+    "source": [],
+    "attributes": [],
+    "parent": []
+  },
+  "LazyExportDefaultDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "declaration": [],
+    "parent": []
+  },
+  "LazyExportNamedDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "specifiers": [],
+    "source": [],
+    "attributes": [],
+    "declaration": [],
+    "parent": []
+  },
+  "LazyExportSpecifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "local": [],
+    "exported": [],
+    "parent": []
+  },
+  "LazyExpressionStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expression": [],
+    "parent": []
+  },
+  "LazyForInStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyForOfStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyForStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "init": [],
+    "test": [],
+    "update": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyFunctionDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "annotations": [],
+    "id": [],
+    "params": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyFunctionExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "annotations": [],
+    "id": [],
+    "params": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyIdentifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyIfStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "test": [],
+    "consequent": [],
+    "alternate": [],
+    "parent": []
+  },
+  "LazyImportAttribute": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "key": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyImportDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "specifiers": [],
+    "source": [],
+    "attributes": [],
+    "parent": []
+  },
+  "LazyImportDefaultSpecifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "local": [],
+    "parent": []
+  },
+  "LazyImportExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "source": [],
+    "options": [],
+    "parent": []
+  },
+  "LazyImportNamespaceSpecifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "local": [],
+    "parent": []
+  },
+  "LazyImportSpecifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "imported": [],
+    "local": [],
+    "parent": []
+  },
+  "LazyJSXAttribute": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "name": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyJSXClosingElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "name": [],
+    "parent": []
+  },
+  "LazyJSXClosingFragment": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyJSXElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "openingElement": [],
+    "children": [],
+    "closingElement": [],
+    "parent": []
+  },
+  "LazyJSXEmptyExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyJSXExpressionContainer": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expression": [],
+    "parent": []
+  },
+  "LazyJSXFragment": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "openingFragment": [],
+    "children": [],
+    "closingFragment": [],
+    "parent": []
+  },
+  "LazyJSXIdentifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyJSXMemberExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "object": [],
+    "property": [],
+    "parent": []
+  },
+  "LazyJSXNamespacedName": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "namespace": [],
+    "name": [],
+    "parent": []
+  },
+  "LazyJSXOpeningElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "name": [],
+    "attributes": [],
+    "parent": []
+  },
+  "LazyJSXOpeningFragment": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "attributes": [],
+    "selfClosing": [],
+    "parent": []
+  },
+  "LazyJSXSpreadAttribute": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyJSXSpreadChild": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expression": [],
+    "parent": []
+  },
+  "LazyJSXText": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "value": [],
+    "raw": [],
+    "parent": []
+  },
+  "LazyLabeledStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "label": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyLiteralBigInt": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "bigint": [],
+    "raw": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyLiteralBoolean": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "raw": [],
+    "parent": []
+  },
+  "LazyLiteralNull": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "value": [],
+    "parent": []
+  },
+  "LazyLiteralNumber": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "raw": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyLiteralRegExp": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "raw": [],
+    "regex": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyLiteralString": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "value": [],
+    "raw": [],
+    "parent": []
+  },
+  "LazyLogicalExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "left": [],
+    "right": [],
+    "parent": []
+  },
+  "LazyMemberExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "object": [],
+    "property": [],
+    "parent": []
+  },
+  "LazyMetaProperty": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "meta": [],
+    "property": [],
+    "parent": []
+  },
+  "LazyMethodDefinition": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "decorators": [],
+    "key": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyNewExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "annotations": [],
+    "callee": [],
+    "arguments": [],
+    "parent": []
+  },
+  "LazyObjectExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "properties": [],
+    "parent": []
+  },
+  "LazyObjectPattern": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "properties": [],
+    "parent": []
+  },
+  "LazyPrivateIdentifier": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyProgram": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "body": [],
+    "invalidAnnotations": [],
+    "parent": []
+  },
+  "LazyProperty": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "key": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyPropertyDefinition": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "decorators": [],
+    "key": [],
+    "value": [],
+    "parent": []
+  },
+  "LazyRestElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyReturnStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazySequenceExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "expressions": [],
+    "parent": []
+  },
+  "LazySpreadElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyStaticBlock": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "body": [],
+    "parent": []
+  },
+  "LazySuper": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazySwitchCase": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "test": [],
+    "consequent": [],
+    "parent": []
+  },
+  "LazySwitchStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "discriminant": [],
+    "cases": [],
+    "parent": []
+  },
+  "LazyTaggedTemplateExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "tag": [],
+    "quasi": [],
+    "parent": []
+  },
+  "LazyTemplateElement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "value": [],
+    "parent": []
+  },
+  "LazyTemplateLiteral": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "quasis": [],
+    "expressions": [],
+    "parent": []
+  },
+  "LazyThisExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "parent": []
+  },
+  "LazyThrowStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyTryStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "block": [],
+    "handler": [],
+    "finalizer": [],
+    "parent": []
+  },
+  "LazyUnaryExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyUpdateExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "LazyVariableDeclaration": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "declarations": [],
+    "parent": []
+  },
+  "LazyVariableDeclarator": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "id": [],
+    "init": [],
+    "parent": []
+  },
+  "LazyWhileStatement": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "test": [],
+    "body": [],
+    "parent": []
+  },
+  "LazyYieldExpression": {
+    "constructor": [
+      "position",
+      "buffer"
+    ],
+    "argument": [],
+    "parent": []
+  },
+  "getLineStarts": [
+    "code"
+  ],
+  "getPosition": [
+    "lineStarts",
+    "offset"
+  ],
+  "sortChildrenByStart": [
+    "description"
+  ],
+  "encodeUnsigned": [
+    "value"
+  ],
+  "encodeSigned": [
+    "value"
+  ],
+  "decodeUnsignedValues": [
+    "encoded"
+  ],
+  "decodeSigned": [
+    "value"
+  ],
+  "formatPosition": [
+    "param"
+  ],
+  "PositionState": {
+    "constructor": [],
+    "advanceBy": [
+      "param"
+    ],
+    "advanceTo": [
+      "position"
+    ]
+  },
+  "encodeOriginalScopePosition": [
+    "param"
+  ],
+  "encodeGeneratedRangePosition": [
+    "param"
+  ],
+  "encodeScopes": [
+    "param"
+  ],
+  "ScopesEncoder": {
+    "constructor": [
+      "names"
+    ],
+    "names": [],
+    "encodeSourceScopes": [
+      "rootScopes",
+      "sourceIndex"
+    ],
+    "encodeRanges": [
+      "ranges"
+    ]
+  },
+  "decodeOriginalScopes": [
+    "encoded",
+    "names"
+  ],
+  "resolveName": [
+    "index"
+  ],
+  "takeValue": [
+    "errorMessage"
+  ],
+  "decodeIndexDelta": [],
+  "decodePosition": [],
+  "tryDecodeOriginalScopes": [
+    "encoded",
+    "names"
+  ],
+  "collectBindings": [
+    "scope",
+    "bindings",
+    "getPropertyAccess",
+    "isAvailable"
+  ],
+  "collectModuleScopes": [
+    "modules",
+    "getPropertyAccess",
+    "isAvailable"
+  ],
+  "coversNoCode": [
+    "param"
+  ],
+  "omitScopesWithoutCode": [
+    "scopes"
+  ],
+  "getPluginSourceScopes": [
+    "map",
+    "sourceIndex"
+  ],
+  "isBeforeOrEqual": [
+    "position",
+    "line",
+    "column"
+  ],
+  "isAfter": [
+    "position",
+    "line",
+    "column"
+  ],
+  "isInside": [
+    "param",
+    "line",
+    "column"
+  ],
+  "findChildAt": [
+    "children",
+    "line",
+    "column"
+  ],
+  "SourceScopeTree": {
+    "constructor": [
+      "roots",
+      "variableBindings"
+    ],
+    "findScopeChain": [
+      "line",
+      "column"
+    ],
+    "getBindings": [
+      "scope"
+    ],
+    "addReferences": [
+      "referencedScopes"
+    ],
+    "getEncodedScope": [
+      "scope"
+    ],
+    "encodeScope": [
+      "scope"
+    ]
+  },
+  "addScope": [
+    "scope",
+    "enclosing"
+  ],
+  "isBlankLine": [
+    "code",
+    "lineStarts",
+    "line"
+  ],
+  "getLineLength": [
+    "code",
+    "lineStarts",
+    "line"
+  ],
+  "getSegmentsInGeneratedOrder": [
+    "segments"
+  ],
+  "generateRanges": [
+    "code",
+    "mappings",
+    "trees"
+  ],
+  "closeRangesFrom": [
+    "depth",
+    "line",
+    "column"
+  ],
+  "addReferencedScopes": [
+    "ranges",
+    "references"
+  ],
+  "convertRanges": [
+    "ranges"
+  ],
+  "generateSourcemapScopes": [
+    "code",
+    "mappings",
+    "names",
+    "sourceScopes"
+  ],
+  "encodeScopesWithoutRanges": [
+    "names",
+    "roots"
+  ],
+  "attachSourcemapScopes": [
+    "map",
+    "encoded"
+  ],
+  "getKind": [
+    "kind"
+  ],
+  "getName": [
+    "astBuffer",
+    "namePosition"
+  ],
+  "getDeclaredVariableNames": [
+    "astBuffer",
+    "scopePosition"
+  ],
+  "readScope": [
+    "astBuffer",
+    "scopePosition"
+  ],
+  "getScopes": [
+    "astBuffer",
+    "code"
+  ],
+  "primeSourcemapLocations": [
+    "magicString",
+    "sourcemapLocations"
+  ],
+  "shouldIncludeEditorScopes": [
+    "codeEditor",
+    "getScopesDefault"
+  ],
+  "createParsedCodeEditor": [
+    "code",
+    "astBuffer",
+    "includeScopes",
+    "includeRanges"
+  ],
+  "CodeEditorWithScopes": {
+    "constructor": [
+      "code",
+      "astBuffer",
+      "includeScopes",
+      "includeRanges"
+    ],
+    "generateMap": [
+      "options"
+    ]
+  },
+  "createCodeEditor": [
+    "code"
+  ],
+  "WordBoundaryCodeEditor": {
+    "generateDecodedMap": [
+      "options"
+    ],
+    "generateMap": [
+      "options"
+    ]
+  },
+  "writeFloat64": [
+    "value",
+    "wordPosition"
+  ],
+  "writeSourcemapLocation": [
+    "sourcemapLocations",
+    "start",
+    "end",
+    "isBlockStatement"
+  ],
+  "writeStringWordsBigEndian": [
+    "buffer",
+    "byteBuffer",
+    "bytePosition",
+    "byteLength"
+  ],
+  "expandPackedString": [
+    "array",
+    "position",
+    "length"
+  ],
+  "decodePackedString": [
+    "array",
+    "position",
+    "length"
+  ],
+  "getAstBufferWords": [
+    "byteBuffer"
+  ],
+  "isByteView": [
+    "value"
+  ],
+  "getAstBufferFormatVersion": [
+    "byteBuffer"
+  ],
+  "getAstBuffer": [
+    "byteBuffer"
+  ],
+  "createAstBufferUint8": [
+    "uInt32Size",
+    "sourcemapLocations"
+  ],
+  "createAstBufferNode": [
+    "uInt32Size",
+    "sourcemapLocations"
+  ],
+  "deserializeAstBuffer": [
+    "buffer",
+    "position"
+  ],
+  "serializeAst": [
+    "node"
+  ],
+  "serializeExpressionStatementNode": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralNode": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeDirective": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeExpressionStatement": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralBigInt": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralBoolean": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralNull": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralNumber": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralRegExp": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeLiteralString": [
+    "node",
+    "buffer",
+    "encodedParent"
+  ],
+  "serializeNode": [
+    "field",
+    "parent",
+    "buffer",
+    "referencePosition",
+    "encodedParent"
+  ],
+  "serializeNodeList": [
+    "field",
+    "parent",
+    "buffer",
+    "referencePosition",
+    "encodedParent"
+  ],
+  "serializeAnnotations": [
+    "annotations",
+    "buffer",
+    "referencePosition"
+  ],
+  "createParseAndWalk": [
+    "getScopesDefault",
+    "includeRanges"
+  ],
+  "getSelectedNodesBitsetBuffer": [
+    "visitors"
+  ],
+  "walkAstBuffer": [
+    "astBuffer",
+    "walkingInfo",
+    "visitors",
+    "collectScopes",
+    "codeEditor"
+  ],
+  "walkUntilPosition": [
+    "endPosition"
+  ],
+  "getScope": [
+    "scopePosition"
+  ],
+  "getParsedScope": [],
+  "deserializeAst": [
+    "buffer"
+  ],
+  "deserializeLazyAst": [
+    "buffer"
+  ],
+  "parseBuffer": [
+    "input",
+    "options",
+    "getScopesDefault"
+  ],
+  "parseBufferAsync": [
+    "input",
+    "options",
+    "getScopesDefault"
+  ],
+  "createParseResult": [
+    "input",
+    "astBuffer",
+    "node",
+    "withCodeEditor",
+    "includeScopes",
+    "includeRanges"
+  ],
+  "deserializeAstWithPosition": [
+    "astBuffer"
+  ],
+  "deserializeLazyAstWithPosition": [
+    "astBuffer"
+  ],
+  "createParseAst": [
+    "getScopesDefault",
+    "includeRanges"
+  ],
+  "createParseAstAsync": [
+    "getScopesDefault",
+    "includeRanges"
+  ],
+  "createParse": [
+    "getScopesDefault"
+  ],
+  "createParseLazyAst": [
+    "getScopesDefault",
+    "includeRanges"
+  ],
+  "createParseLazyAstAsync": [
+    "getScopesDefault",
+    "includeRanges"
+  ],
+  "isNormalFlowError": [
+    "error"
+  ],
+  "emptyFn": [
+    "_entryInfo"
+  ],
+  "ReaddirpStream": {
+    "parents": [],
+    "reading": [],
+    "parent": [],
+    "_stat": [],
+    "_maxDepth": [],
+    "_wantsDir": [],
+    "_wantsFile": [],
+    "_wantsEverything": [],
+    "_root": [],
+    "_isDirent": [],
+    "_statsProp": [],
+    "_rdOptions": [],
+    "_fileFilter": [],
+    "_directoryFilter": [],
+    "_relStart": [],
+    "constructor": [
+      "param"
+    ],
+    "_read": [
+      "batch"
+    ],
+    "_exploreDir": [
+      "path",
+      "depth"
+    ],
+    "_formatEntry": [
+      "dirent",
+      "path"
+    ],
+    "_onError": [
+      "err"
+    ],
+    "_getEntryType": [
+      "entry"
+    ],
+    "_getSymlinkEntryType": [
+      "entry"
+    ],
+    "_includeAsFile": [
+      "entry"
+    ]
+  },
+  "readdirp": [
+    "root",
+    "param"
+  ],
+  "errorCode": [
+    "error"
+  ],
+  "classifyError": [
+    "error"
+  ],
+  "isMissingError": [
+    "error"
+  ],
+  "isPermissionError": [
+    "error"
+  ],
+  "isRecursiveWatchUnsupported": [
+    "error"
+  ],
+  "statIdentity": [
+    "stats"
+  ],
+  "logicalPathKey": [
+    "path"
+  ],
+  "isInsideRelativePath": [
+    "relative"
+  ],
+  "isSameOrInside": [
+    "root",
+    "candidate"
+  ],
+  "isStrictlyInside": [
+    "root",
+    "candidate"
+  ],
+  "isMatcherObject": [
+    "matcher"
+  ],
+  "cloneOwnedMatcher": [
+    "matcher"
+  ],
+  "compileMatcher": [
+    "matcher"
+  ],
+  "compileMatchers": [
+    "matchers"
+  ],
+  "normalizeMatcher": [
+    "matcher",
+    "param"
+  ],
+  "WatchHelper": {
+    "watchPath": [],
+    "followSymlinks": [],
+    "recursiveRoot": [],
+    "recursiveDisabled": [],
+    "observationTrigger": [],
+    "realpathAncestry": [],
+    "pathGeneration": [],
+    "context": [],
+    "constructor": [
+      "path",
+      "follow",
+      "context"
+    ],
+    "fork": [
+      "path"
+    ],
+    "withObservation": [
+      "trigger"
+    ],
+    "filterPath": [
+      "entry"
+    ],
+    "filterDir": [
+      "entry"
+    ]
+  },
+  "allocateSharedResourceGeneration": [],
+  "attachSharedSubscriber": [
+    "resource",
+    "subscriber"
+  ],
+  "detachSharedSubscriber": [
+    "resource",
+    "subscriber"
+  ],
+  "invalidateSharedResource": [
+    "resource"
+  ],
+  "reconfigureWatcherPersistence": [
+    "resource"
+  ],
+  "invalidateWatcherResource": [
+    "resource",
+    "registry"
+  ],
+  "attachWatcherSubscriber": [
+    "resource",
+    "subscriber"
+  ],
+  "createWatcherSubscription": [
+    "resource",
+    "subscriber",
+    "registry"
+  ],
+  "selectBackend": [
+    "options"
+  ],
+  "backendNow": [],
+  "toNativeWatchPath": [
+    "path"
+  ],
+  "projectNativeRelativePath": [
+    "nativeRoot",
+    "relativePath"
+  ],
+  "systemNativeWatchFactory": [
+    "path",
+    "options",
+    "listener"
+  ],
+  "systemRecursiveWatchFactory": [
+    "path",
+    "options",
+    "listener"
+  ],
+  "failRecursiveResource": [
+    "resource",
+    "error"
+  ],
+  "subscribeRecursiveNative": [
+    "path",
+    "persistent",
+    "handlers",
+    "signal"
+  ],
+  "createFsWatchInstance": [
+    "path",
+    "options",
+    "listener",
+    "errHandler"
+  ],
+  "publishNativeTrigger": [
+    "cont",
+    "rawEvent",
+    "relativePath",
+    "emitRaw",
+    "param"
+  ],
+  "broadcastNativeError": [
+    "cont",
+    "error"
+  ],
+  "closeFailedNativeResource": [
+    "cont",
+    "error"
+  ],
+  "handleNativeError": [
+    "path",
+    "cont",
+    "error"
+  ],
+  "retireIfSelfRemoved": [
+    "cont",
+    "nativePath"
+  ],
+  "createNativeContainer": [
+    "path",
+    "nativePath",
+    "resourceKey",
+    "options",
+    "subscriber"
+  ],
+  "setFsWatchListener": [
+    "path",
+    "fullPath",
+    "options",
+    "handlers",
+    "signal"
+  ],
+  "isMissingObservation": [
+    "observation"
+  ],
+  "observationsDiffer": [
+    "previous",
+    "current"
+  ],
+  "setTimerPersistence": [
+    "resource"
+  ],
+  "schedulePoll": [
+    "resource",
+    "param"
+  ],
+  "pollResource": [
+    "resource"
+  ],
+  "reconfigurePollResource": [
+    "resource"
+  ],
+  "setPollingListener": [
+    "path",
+    "fullPath",
+    "options",
+    "scheduler",
+    "handlers",
+    "initialStats",
+    "signal"
+  ],
+  "LifecycleScope": {
+    "state": [],
+    "generation": [],
+    "abortController": [],
+    "tasks": [],
+    "closers": [],
+    "onTaskSettled": [],
+    "onTaskError": [],
+    "constructor": [
+      "onTaskSettled",
+      "onTaskError"
+    ],
+    "isActive": [
+      "generation"
+    ],
+    "track": [
+      "task"
+    ],
+    "addCloser": [
+      "key",
+      "closer"
+    ],
+    "takeClosers": [
+      "key"
+    ],
+    "beginClose": [],
+    "drain": [],
+    "finishClose": []
+  },
+  "IGNORE_RECONCILIATION_ERROR": [],
+  "resolveRecursiveCandidate": [
+    "root",
+    "relativePath"
+  ],
+  "ReconciliationQueue": {
+    "queues": [],
+    "pending": [],
+    "lifecycle": [],
+    "constructor": [
+      "lifecycle"
+    ],
+    "enqueue": [
+      "scope",
+      "work",
+      "param"
+    ],
+    "forgetPending": [
+      "predicate"
+    ],
+    "clear": []
+  },
+  "statKind": [
+    "stats"
+  ],
+  "sameStatFact": [
+    "fact",
+    "stats"
+  ],
+  "withinWindow": [
+    "fact",
+    "trigger",
+    "window"
+  ],
+  "DirEntry": {
+    "path": [],
+    "items": [],
+    "constructor": [
+      "dir"
+    ],
+    "add": [
+      "item"
+    ],
+    "remove": [
+      "item"
+    ],
+    "has": [
+      "item"
+    ],
+    "getChildren": [],
+    "dispose": []
+  },
+  "TreeState": {
+    "watched": [],
+    "observed": [],
+    "symlinkPaths": [],
+    "recursiveRoots": [],
+    "observesNative": [],
+    "constructor": [
+      "observesNative"
+    ],
+    "getDirectory": [
+      "directory"
+    ],
+    "peekDirectory": [
+      "directory"
+    ],
+    "recordObserved": [
+      "path",
+      "stats",
+      "transition",
+      "trigger",
+      "param",
+      "param"
+    ],
+    "consumeInitialCreate": [
+      "path",
+      "stats",
+      "trigger",
+      "ignoreInitial"
+    ],
+    "markInitialCreate": [
+      "path"
+    ],
+    "clearInitialCreate": [
+      "path"
+    ],
+    "clearInitialCreates": [
+      "root"
+    ],
+    "replacedSinceObserved": [
+      "path",
+      "stats"
+    ],
+    "changedSinceObserved": [
+      "path",
+      "stats"
+    ],
+    "isDuplicateObservation": [
+      "path",
+      "stats",
+      "trigger"
+    ],
+    "dispose": []
+  },
+  "isEmptyFile": [
+    "stats"
+  ],
+  "sameChangeStats": [
+    "left",
+    "right"
+  ],
+  "EventPolicy": {
+    "pendingWrites": [],
+    "pendingUnlinks": [],
+    "pendingChanges": [],
+    "heldAdds": [],
+    "throttled": [],
+    "context": [],
+    "constructor": [
+      "context"
+    ],
+    "presentPath": [
+      "path"
+    ],
+    "dropHeldAdd": [
+      "logicalKey"
+    ],
+    "dropPendingChange": [
+      "logicalKey"
+    ],
+    "setTimeout": [
+      "callback",
+      "delay"
+    ],
+    "emit": [
+      "event",
+      "path",
+      "stats"
+    ],
+    "throttle": [
+      "actionType",
+      "path",
+      "timeout",
+      "onRelease"
+    ],
+    "awaitWriteFinish": [
+      "path",
+      "threshold",
+      "event",
+      "awfEmit",
+      "logicalKey"
+    ],
+    "cancelPath": [
+      "path"
+    ],
+    "cancelWhere": [
+      "contains"
+    ],
+    "close": []
+  },
+  "awfEmit": [
+    "error",
+    "currentStats"
+  ],
+  "release": [],
+  "clear": [
+    "param"
+  ],
+  "isCurrent": [],
+  "inspect": [
+    "previous"
+  ],
+  "recoveryTrigger": [
+    "resource"
+  ],
+  "sameMappedFileSnapshot": [
+    "left",
+    "right"
+  ],
+  "ReplayBuffer": {
+    "entries": [],
+    "overflow": [],
+    "limit": [],
+    "constructor": [
+      "limit"
+    ],
+    "overflowed": [],
+    "push": [
+      "value"
+    ],
+    "clear": []
+  },
+  "consumeDirectoryStream": [
+    "stream",
+    "onEntry"
+  ],
+  "isBinaryPath": [
+    "filePath"
+  ],
+  "ObservationEngine": {
+    "fsw": [],
+    "reportError": [],
+    "constructor": [
+      "fsW"
+    ],
+    "subscribePath": [
+      "path",
+      "listener",
+      "initialStats",
+      "param",
+      "param"
+    ],
+    "subscribeMappedFile": [
+      "logicalPath",
+      "targetPath",
+      "helper",
+      "depth",
+      "param"
+    ],
+    "mappedFileSnapshot": [
+      "path"
+    ],
+    "watchSymlinkDeletion": [
+      "path",
+      "param"
+    ],
+    "reconcileBackendTrigger": [
+      "scope",
+      "mapRelative",
+      "trigger",
+      "reconcile",
+      "param",
+      "param",
+      "param"
+    ],
+    "handleFile": [
+      "file",
+      "stats",
+      "initialAdd",
+      "param",
+      "trigger",
+      "param",
+      "param"
+    ],
+    "handleSymlink": [
+      "entry",
+      "directory",
+      "path",
+      "item",
+      "initialAdd",
+      "wh"
+    ],
+    "readDirectory": [
+      "directory",
+      "initialAdd",
+      "wh",
+      "target",
+      "dir",
+      "depth"
+    ],
+    "removeIfMissing": [
+      "wh",
+      "directory",
+      "item",
+      "entry"
+    ],
+    "scanRecursiveTree": [
+      "dir",
+      "initialAdd",
+      "wh",
+      "baseDepth",
+      "rescan"
+    ],
+    "rescanRecursiveTree": [
+      "dir",
+      "wh",
+      "baseDepth"
+    ],
+    "isHelperActive": [
+      "wh",
+      "param"
+    ],
+    "candidateDepth": [
+      "root",
+      "candidate"
+    ],
+    "candidateIgnored": [
+      "root",
+      "candidate",
+      "stats"
+    ],
+    "highestMissingPath": [
+      "root",
+      "candidate"
+    ],
+    "reconcileNativeTrigger": [
+      "root",
+      "rootHelper",
+      "trigger",
+      "candidateOverride",
+      "param",
+      "exact"
+    ],
+    "watchRootParent": [
+      "dir",
+      "wh"
+    ],
+    "watchRecursiveDirectory": [
+      "dir",
+      "initialAdd",
+      "depth",
+      "wh"
+    ],
+    "subscribeTrackedDirectories": [
+      "root",
+      "wh",
+      "baseDepth"
+    ],
+    "handleDirectory": [
+      "dir",
+      "stats",
+      "initialAdd",
+      "depth",
+      "target",
+      "wh"
+    ],
+    "addRoot": [
+      "path",
+      "initialAdd",
+      "pathGeneration",
+      "target"
+    ],
+    "addPathOnce": [
+      "path",
+      "initialAdd",
+      "priorWh",
+      "depth",
+      "target",
+      "pathGeneration"
+    ]
+  },
+  "trackedListener": [
+    "watchedPath",
+    "stats",
+    "trigger"
+  ],
+  "publish": [
+    "trigger"
+  ],
+  "subscribeNative": [],
+  "isActive": [],
+  "matchesTarget": [
+    "relativePath"
+  ],
+  "retireExact": [],
+  "handlers": [
+    "source"
+  ],
+  "subscribe": [
+    "source"
+  ],
+  "schedule": [],
+  "listener": [
+    "_path",
+    "newStats"
+  ],
+  "helper": [],
+  "matchesRoot": [
+    "relativePath"
+  ],
+  "scopeActive": [
+    "param"
+  ],
+  "acceptsTrigger": [
+    "param"
+  ],
+  "establishFallback": [
+    "error"
+  ],
+  "handleFailure": [
+    "error"
+  ],
+  "processTrigger": [
+    "trigger"
+  ],
+  "close": [
+    "code"
+  ],
+  "needsSubscription": [
+    "path"
+  ],
+  "subscribeNext": [],
+  "rewatchTarget": [],
+  "removeObserved": [
+    "dirPath"
+  ],
+  "observeDirectory": [
+    "dirPath",
+    "currentStats",
+    "trigger"
+  ],
+  "reconcile": [
+    "candidate",
+    "currentStats",
+    "trigger"
+  ],
+  "ancestorKeys": [
+    "path"
+  ],
+  "arrify": [
+    "item"
+  ],
+  "unifyPaths": [
+    "paths_"
+  ],
+  "getAbsolutePath": [
+    "path",
+    "cwd"
+  ],
+  "validatePositiveFinite": [
+    "name",
+    "value"
+  ],
+  "validateNonNegativeFinite": [
+    "name",
+    "value"
+  ],
+  "validateOptions": [
+    "opts"
+  ],
+  "FSWatcher": {
+    "options": [],
+    "lifecycle": [],
+    "tree": [],
+    "reconciliation": [],
+    "events": [],
+    "scheduler": [],
+    "handler": [],
+    "readyEmitted": [],
+    "streams": [],
+    "closed": [],
+    "constructor": [
+      "param",
+      "param"
+    ],
+    "addIgnoredPath": [
+      "matcher"
+    ],
+    "removeIgnoredPath": [
+      "matcher"
+    ],
+    "ignoredMatcher": [
+      "matcher"
+    ],
+    "capturePathGeneration": [],
+    "invalidatePath": [
+      "path"
+    ],
+    "isPathGenerationActive": [
+      "path",
+      "generation"
+    ],
+    "queueReady": [],
+    "add": [
+      "paths_"
+    ],
+    "unwatch": [
+      "paths_"
+    ],
+    "close": [],
+    "getWatched": [],
+    "emitRaw": [
+      "param"
+    ],
+    "emitWithAll": [
+      "event",
+      "args"
+    ],
+    "emitEvent": [
+      "event",
+      "path",
+      "stats"
+    ],
+    "handleError": [
+      "error"
+    ],
+    "isIgnored": [
+      "path",
+      "stats"
+    ],
+    "isRootAncestor": [
+      "path",
+      "stats"
+    ],
+    "addRootAncestors": [
+      "path"
+    ],
+    "removeRootAncestors": [
+      "path"
+    ],
+    "realDirectory": [
+      "directory"
+    ],
+    "isUnwatched": [
+      "path"
+    ],
+    "createHelper": [
+      "path"
+    ],
+    "removeTreeItem": [
+      "directory",
+      "item"
+    ],
+    "removePath": [
+      "directory",
+      "item",
+      "isDirectory"
+    ],
+    "rewatchMissingPath": [
+      "path"
+    ],
+    "closePath": [
+      "path",
+      "param"
+    ],
+    "closeFile": [
+      "path"
+    ],
+    "addPathCloser": [
+      "path",
+      "closer"
+    ],
+    "createScanStream": [
+      "root",
+      "opts"
+    ]
+  },
+  "contains": [
+    "candidate"
+  ],
+  "FileWatcher": {
+    "constructor": [
+      "task",
+      "chokidarOptions"
+    ],
+    "close": [],
+    "unwatch": [
+      "id"
+    ],
+    "watch": [
+      "id",
+      "isTransformDependency"
+    ],
+    "createWatcher": [
+      "transformWatcherId"
+    ]
+  },
+  "handleChange": [
+    "id",
+    "event"
+  ],
+  "Watcher": {
+    "constructor": [
+      "optionsList",
+      "emitter"
+    ],
+    "close": [],
+    "invalidate": [
+      "file"
+    ],
+    "runExclusively": [
+      "cycle"
+    ],
+    "announceChangesAndRebuild": [],
+    "announcePendingChanges": [],
+    "announceChangeBatch": [],
+    "hasInvalidatedTask": [],
+    "reportError": [
+      "error"
+    ],
+    "run": []
+  },
+  "Task": {
+    "constructor": [
+      "watcher",
+      "options"
+    ],
+    "announceChange": [
+      "id",
+      "event"
+    ],
+    "close": [],
+    "invalidate": [
+      "id",
+      "details"
+    ],
+    "isInvalidated": [],
+    "run": [],
+    "updateWatchedFiles": [
+      "result"
+    ],
+    "watchFile": [
+      "id",
+      "param"
+    ]
+  },
+  "loadConfigFile": [
+    "fileName",
+    "param",
+    "param"
+  ],
+  "getReportHeader": [],
+  "isMingw32": [],
+  "isMusl": [],
+  "requireWithFriendlyError": [
+    "id"
+  ],
+  "getPackageBase": [],
+  "throwUnsupportedError": [
+    "isMusl"
+  ],
+  "_interopNamespaceDefault": [
+    "e"
+  ],
+  "logDuplicateImportOptions": [],
+  "logFailAfterWarnings": [],
+  "logCannotBundleConfigAsEsm": [
+    "originalError"
+  ],
+  "logCannotLoadConfigAsCjs": [
+    "originalError"
+  ],
+  "logCannotLoadConfigAsEsm": [
+    "originalError"
+  ],
+  "logMissingConfig": [],
+  "logMissingExternalConfig": [
+    "file"
+  ],
+  "logOnlyInlineSourcemapsForStdout": [],
+  "isWatchEnabled": [
+    "optionValue"
+  ],
+  "flushOutput": [
+    "stream"
+  ],
+  "batchWarnings": [
+    "command"
+  ],
+  "add": [
+    "warning"
+  ],
+  "defaultBody": [
+    "log"
+  ],
+  "title": [
+    "string_"
+  ],
+  "info": [
+    "url"
+  ],
+  "nest": [
+    "array",
+    "property"
+  ],
+  "showTruncatedWarnings": [
+    "warnings"
+  ],
+  "generateLogFilter": [
+    "command"
+  ],
+  "formatLocation": [
+    "log"
+  ],
+  "stdinPlugin": [
+    "argument"
+  ],
+  "readStdin": [],
+  "waitForInputPlugin": [],
+  "addCommandPluginsToInputOptions": [
+    "inputOptions",
+    "command"
+  ],
+  "addPluginsFromCommandOption": [
+    "commandPlugin",
+    "inputOptions"
+  ],
+  "loadAndRegisterPlugin": [
+    "inputOptions",
+    "pluginText"
+  ],
+  "getCamelizedPluginBaseName": [
+    "pluginText"
+  ],
+  "requireOrImport": [
+    "pluginPath"
+  ],
+  "getConfigFileExport": [
+    "fileName",
+    "commandOptions"
+  ],
+  "handleWarning": [
+    "warning"
+  ],
+  "getDefaultFromCjs": [
+    "namespace"
+  ],
+  "getConfigImportAttributesKey": [
+    "input"
+  ],
+  "loadTranspiledConfigFile": [
+    "fileName",
+    "commandOptions"
+  ],
+  "loadConfigFromWrittenFile": [
+    "bundledFileName",
+    "bundledCode"
+  ],
+  "getConfigList": [
+    "configFileExport",
+    "commandOptions"
+  ],
+  "setEnvironment": [
+    "environment"
+  ],
+  "timeZone": [
+    "param"
+  ],
+  "dateTime": [
+    "param"
+  ],
+  "processOk": [
+    "process"
+  ],
+  "Emitter": {
+    "emitted": [],
+    "listeners": [],
+    "count": [],
+    "id": [],
+    "constructor": [],
+    "on": [
+      "ev",
+      "fn"
+    ],
+    "removeListener": [
+      "ev",
+      "fn"
+    ],
+    "emit": [
+      "ev",
+      "code",
+      "signal"
+    ]
+  },
+  "SignalExitBase": {},
+  "signalExitWrap": [
+    "handler"
+  ],
+  "SignalExitFallback": {
+    "onExit": [],
+    "load": [],
+    "unload": []
+  },
+  "SignalExit": {
+    "constructor": [
+      "process"
+    ],
+    "onExit": [
+      "cb",
+      "opts"
+    ],
+    "load": [],
+    "unload": []
+  },
+  "getResetScreen": [
+    "configs",
+    "allowClearScreen"
+  ],
+  "extractWatchHooks": [
+    "command"
+  ],
+  "createWatchHooks": [
+    "command"
+  ],
+  "loadConfigFromFileAndTrack": [
+    "configFile"
+  ],
+  "reloadConfigFile": [],
+  "start": [
+    "configs",
+    "warnings"
+  ],
+  "closeWithError": [
+    "error"
+  ]
+}
