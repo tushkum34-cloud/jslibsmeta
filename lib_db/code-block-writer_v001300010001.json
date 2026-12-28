@@ -1,0 +1,262 @@
+{
+  "CodeBlockWriter": {
+    "constructor": [
+      "opts"
+    ],
+    "getOptions": [],
+    "queueIndentationLevel": [
+      "countOrText"
+    ],
+    "hangingIndent": [
+      "action"
+    ],
+    "hangingIndentUnlessBlock": [
+      "action"
+    ],
+    "setIndentationLevel": [
+      "countOrText"
+    ],
+    "withIndentationLevel": [
+      "countOrText",
+      "action"
+    ],
+    "_withResetIndentation": [
+      "setStateAction",
+      "writeAction"
+    ],
+    "getIndentationLevel": [],
+    "block": [
+      "block"
+    ],
+    "inlineBlock": [
+      "block"
+    ],
+    "indent": [
+      "param"
+    ],
+    "_indentBlockInternal": [
+      "block"
+    ],
+    "conditionalWriteLine": [
+      "condition",
+      "strOrFunc"
+    ],
+    "writeLine": [
+      "text"
+    ],
+    "newLineIfLastNot": [],
+    "blankLineIfLastNot": [],
+    "conditionalBlankLine": [
+      "condition"
+    ],
+    "blankLine": [],
+    "conditionalNewLine": [
+      "condition"
+    ],
+    "newLine": [],
+    "quote": [
+      "text"
+    ],
+    "spaceIfLastNot": [],
+    "space": [
+      "param"
+    ],
+    "tabIfLastNot": [],
+    "tab": [
+      "param"
+    ],
+    "conditionalWrite": [
+      "condition",
+      "textOrFunc"
+    ],
+    "write": [
+      "text"
+    ],
+    "closeComment": [],
+    "unsafeInsert": [
+      "pos",
+      "text"
+    ],
+    "getLength": [],
+    "isInComment": [],
+    "isAtStartOfFirstLineOfBlock": [],
+    "isOnFirstLineOfBlock": [],
+    "isInString": [],
+    "isLastNewLine": [],
+    "isLastBlankLine": [],
+    "isLastSpace": [],
+    "isLastTab": [],
+    "getLastChar": [],
+    "endsWith": [
+      "text"
+    ],
+    "iterateLastChars": [
+      "action"
+    ],
+    "iterateLastCharCodes": [
+      "action"
+    ],
+    "toString": [],
+    "_runIndentedBlockBody": [
+      "block"
+    ],
+    "_writeOpenBlock": [
+      "addLeadingSpace"
+    ],
+    "_writeCloseBlock": [],
+    "_appendQuotedInline": [
+      "indent",
+      "quoteChar",
+      "escaped"
+    ],
+    "_writeSpacesOrTabs": [
+      "text",
+      "charCode"
+    ],
+    "_writeSpacesOrTabsNoDeferredNewLine": [
+      "text",
+      "charCode"
+    ],
+    "_appendSpacesOrTabsRaw": [
+      "text",
+      "charCode"
+    ],
+    "_writeIndentingNewLines": [
+      "text"
+    ],
+    "_writeIndentingNewLinesFrom": [
+      "text",
+      "newlineIndex",
+      "param"
+    ],
+    "_writePlainMultiline": [
+      "text",
+      "firstNewLineIndex"
+    ],
+    "_writeIndividual": [
+      "s"
+    ],
+    "_writeIndividualFrom": [
+      "s",
+      "startIndex"
+    ],
+    "_baseWriteNewline": [
+      "param"
+    ],
+    "_dequeueQueuedIndentation": [
+      "isDeferredNewLine",
+      "prevCharCode"
+    ],
+    "_getCodeState": [],
+    "_updateInternalState": [
+      "str"
+    ],
+    "_updateInternalStateFrom": [
+      "str",
+      "startIndex",
+      "startAtSpecial"
+    ],
+    "_handleSlashInCode": [
+      "str",
+      "slashIndex"
+    ],
+    "_getPendingSlashKind": [
+      "str",
+      "slashIndex"
+    ],
+    "_matchKeywordBefore": [
+      "str",
+      "slashIndex",
+      "endOffset",
+      "keyword"
+    ],
+    "_isTrailingDecimalPoint": [
+      "str",
+      "slashIndex",
+      "periodOffset"
+    ],
+    "_isUnicodeEscapeEnd": [
+      "str",
+      "slashIndex",
+      "closeBraceOffset"
+    ],
+    "_isNewLineEscaped": [],
+    "_getCharCodeBefore": [
+      "str",
+      "index",
+      "offset"
+    ],
+    "_getLastCharCodeWithOffset": [
+      "offset"
+    ],
+    "_isCharEscaped": [
+      "str",
+      "index"
+    ],
+    "_writeIndentation": [],
+    "_getCurrentIndentText": [],
+    "_computeIndentationText": [
+      "currentIndentation"
+    ],
+    "_getRepeatedIndentationText": [
+      "times"
+    ],
+    "_newLineIfNewLineOnNextWrite": [],
+    "_flushCurrentText": [],
+    "_internalWriteNewLine": [],
+    "_internalWrite": [
+      "text"
+    ],
+    "_updateTrailingNewLinesForCr": [
+      "text"
+    ],
+    "_recomputeTrailingNewLines": [],
+    "_getIndentationLevelFromArg": [
+      "countOrText"
+    ],
+    "_applyQueuedIndentationForPendingDeferredNewLine": [],
+    "_setIndentationState": [
+      "state"
+    ],
+    "_getIndentationState": []
+  },
+  "findTopLevelOrNewLine": [
+    "str"
+  ],
+  "wasLastBlock": [
+    "writer",
+    "charCodeBeforeNewLine"
+  ],
+  "isIdentifierChar": [
+    "charCode"
+  ],
+  "isDigit": [
+    "charCode"
+  ],
+  "isHexDigit": [
+    "charCode"
+  ],
+  "createIndentCache": [
+    "unit"
+  ],
+  "getSharedIndentCache": [
+    "useTabs",
+    "numberSpaces"
+  ],
+  "getIndentationText": [
+    "useTabs",
+    "numberSpaces"
+  ],
+  "getLastEscapedFirstNewLineIndex": [],
+  "escapeForWithinString": [
+    "str",
+    "quoteKind"
+  ],
+  "getStringFromStrOrFunc": [
+    "strOrFunc"
+  ],
+  "findFirstEscapableShort": [
+    "str",
+    "quoteCode"
+  ]
+}
