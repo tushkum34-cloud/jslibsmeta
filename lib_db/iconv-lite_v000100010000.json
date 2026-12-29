@@ -1,0 +1,959 @@
+{
+  "encodeShortUtf16": [
+    "str",
+    "bigEndian"
+  ],
+  "bytesToBinaryString": [
+    "bytes"
+  ],
+  "hexValue": [
+    "code"
+  ],
+  "hexToBytes": [
+    "str"
+  ],
+  "base64ToBytes": [
+    "str"
+  ],
+  "DBCSCodec": {
+    "constructor": [
+      "codecOptions",
+      "iconv"
+    ],
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "_getDecodeTrieNode": [
+      "addr"
+    ],
+    "_addMappingTable": [
+      "table"
+    ],
+    "_addVlqRun": [
+      "dbcs",
+      "uCode",
+      "length"
+    ],
+    "_addDecodeChunk": [
+      "chunk"
+    ],
+    "_getEncodeBucket": [
+      "uCode"
+    ],
+    "_setEncodeChar": [
+      "uCode",
+      "dbcsCode"
+    ],
+    "_setEncodeSequence": [
+      "seq",
+      "dbcsCode"
+    ],
+    "_ownCode": [
+      "uCode"
+    ],
+    "_addLegacyChars": [
+      "skipEncodeChars"
+    ],
+    "_setSequenceFallbacks": [],
+    "_fillEncodeTable": [
+      "nodeIdx",
+      "prefix",
+      "skipEncodeChars"
+    ]
+  },
+  "unassignedNode": [],
+  "writeCode": [
+    "buf",
+    "j",
+    "code",
+    "defaultCharByte"
+  ],
+  "visit": [
+    "node",
+    "prefix"
+  ],
+  "DBCSEncoder": {
+    "constructor": [
+      "codec",
+      "backend",
+      "defaultCharByte"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": [],
+    "findIdx": [
+      "table",
+      "val"
+    ]
+  },
+  "DBCSHandlerEncoder": {
+    "constructor": [
+      "codec",
+      "backend",
+      "callback",
+      "defaultCharByte"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "DBCSDecoder": {
+    "constructor": [
+      "codec",
+      "backend",
+      "options"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "findIdx": [
+    "table",
+    "val"
+  ],
+  "getGbkEncoderTable": [],
+  "EucJpCodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ]
+  },
+  "getEncodeTable": [],
+  "set": [
+    "code",
+    "value"
+  ],
+  "getLegacyTable": [],
+  "encodeUnit": [
+    "table",
+    "code"
+  ],
+  "EucJpEncoder": {
+    "constructor": [
+      "table",
+      "legacy",
+      "backend",
+      "replacement"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "EucJpDecoder": {
+    "constructor": [
+      "backend",
+      "options"
+    ],
+    "write": [
+      "input"
+    ],
+    "end": []
+  },
+  "getEncodings": [],
+  "Utf8Codec": {
+    "constructor": [
+      "codecOptions"
+    ],
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options"
+    ]
+  },
+  "Cesu8Codec": {
+    "constructor": [
+      "codecOptions"
+    ],
+    "createEncoder": [
+      "_options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options"
+    ]
+  },
+  "BytesCodec": {
+    "constructor": [
+      "codecOptions"
+    ],
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "_options",
+      "iconv"
+    ]
+  },
+  "InternalDecoder": {
+    "constructor": [
+      "options"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "InternalDecoderBytes": {
+    "constructor": [
+      "backend",
+      "encoding"
+    ],
+    "decode": [
+      "buf"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "InternalDecoderBase64": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "invalidCharacter": [
+    "char",
+    "encoding",
+    "index"
+  ],
+  "InternalEncoderBinary": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "isForgivingBase64": [
+    "str",
+    "bytes"
+  ],
+  "InternalEncoderBaseN": {
+    "constructor": [
+      "backend",
+      "encoding"
+    ],
+    "encode": [
+      "str"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "InternalEncoderCesu8": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "InternalDecoderCesu8": {
+    "BOM_BYTES": [],
+    "constructor": [
+      "defaultCharUnicode",
+      "fatal"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "InternalEncoderUtf8": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "Iso2022JpCodec": {
+    "constructor": [],
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "remapCodePoint": [
+    "code"
+  ],
+  "Iso2022JpEncoder": {
+    "constructor": [
+      "codec",
+      "backend",
+      "options"
+    ],
+    "_shift": [
+      "out",
+      "pos",
+      "state"
+    ],
+    "_unmappable": [
+      "out",
+      "pos"
+    ],
+    "_encodeChar": [
+      "code",
+      "out",
+      "pos"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "isPlainAscii": [
+    "bytes"
+  ],
+  "Iso2022JpDecoder": {
+    "constructor": [
+      "codec",
+      "backend",
+      "options"
+    ],
+    "_error": [
+      "out",
+      "pos"
+    ],
+    "_reset": [],
+    "_decodeByte": [
+      "byte",
+      "out",
+      "pos"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "getJis0208": [],
+  "getJis0212": [],
+  "SBCSCodec": {
+    "constructor": [
+      "codecOptions",
+      "iconv"
+    ],
+    "encoder": [],
+    "decoder": [],
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ]
+  },
+  "SBCSEncoder": {
+    "constructor": [
+      "opts",
+      "codec",
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "encode": [
+      "str"
+    ],
+    "end": []
+  },
+  "SBCSDecoder": {
+    "constructor": [
+      "opts",
+      "codec",
+      "backend"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "mapUnits": [
+    "units",
+    "end",
+    "table",
+    "defaultCharByte"
+  ],
+  "getTable": [],
+  "table": [
+    "addRun"
+  ],
+  "Utf16LECodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "Utf16BECodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "Utf16Codec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ]
+  },
+  "createEncoder": [
+    "options",
+    "iconv",
+    "isLE"
+  ],
+  "Utf16EndianEncoder": {
+    "constructor": [
+      "backend",
+      "isLE"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "Utf16EndianDecoder": {
+    "constructor": [
+      "label",
+      "options",
+      "backend"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "decodeComplete": [
+    "buf",
+    "bigEndian",
+    "fatal"
+  ],
+  "Utf32LECodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "Utf32BECodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "Utf32Codec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ]
+  },
+  "Utf32Encoder": {
+    "constructor": [
+      "backend",
+      "isLE"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "Utf32Decoder": {
+    "BOM_BYTES": [],
+    "constructor": [
+      "isLE",
+      "options",
+      "backend"
+    ],
+    "write": [
+      "src"
+    ],
+    "end": []
+  },
+  "surrogateCodepoint": [
+    "str",
+    "index"
+  ],
+  "readCodepoint": [
+    "src",
+    "pos",
+    "isLE"
+  ],
+  "pushCodepoint": [
+    "units",
+    "pos",
+    "codepoint",
+    "fatal",
+    "errors"
+  ],
+  "Utf32AutoDecoder": {
+    "constructor": [
+      "options",
+      "iconv"
+    ],
+    "write": [
+      "buf"
+    ],
+    "decode": [
+      "buf"
+    ],
+    "end": [],
+    "_chooseDecoder": []
+  },
+  "plausibility": [
+    "codepoint"
+  ],
+  "detectEncoding": [
+    "buf",
+    "defaultEncoding"
+  ],
+  "Utf7Codec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "Utf7IMAPCodec": {
+    "createEncoder": [
+      "options",
+      "iconv"
+    ],
+    "createDecoder": [
+      "options",
+      "iconv"
+    ],
+    "bomAware": []
+  },
+  "buildBytes": [
+    "alphabet"
+  ],
+  "buildInv": [
+    "alphabet"
+  ],
+  "utf7IsDirect": [
+    "code"
+  ],
+  "charsFromUnits": [
+    "units",
+    "length"
+  ],
+  "flushBase64Tail": [
+    "out",
+    "pos",
+    "bits",
+    "nbits",
+    "bytes"
+  ],
+  "copyDirectRun": [
+    "str",
+    "from",
+    "to",
+    "out",
+    "pos"
+  ],
+  "encodeBase64Run": [
+    "str",
+    "from",
+    "to",
+    "out",
+    "pos",
+    "bytes"
+  ],
+  "Utf7Encoder": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "Utf7IMAPEncoder": {
+    "constructor": [
+      "backend"
+    ],
+    "write": [
+      "str"
+    ],
+    "encode": [
+      "str"
+    ],
+    "end": []
+  },
+  "Utf7Decoder": {
+    "constructor": [
+      "shiftIn",
+      "inv",
+      "imap",
+      "fatal",
+      "backend"
+    ],
+    "_decodeBase64": [
+      "base64"
+    ],
+    "_decodeRun": [
+      "base64"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "getB64Value": [],
+  "forEachVlqRun": [
+    "payload",
+    "addRun"
+  ],
+  "read": [],
+  "forEachDerivedRun": [
+    "payload",
+    "rows",
+    "from",
+    "to",
+    "addRun"
+  ],
+  "PrependBOM": {
+    "constructor": [
+      "encoder"
+    ],
+    "write": [
+      "str"
+    ],
+    "end": []
+  },
+  "StripBOM": {
+    "constructor": [
+      "decoder",
+      "options"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "CodecRunner": {
+    "constructor": [
+      "definitions"
+    ],
+    "backend": [],
+    "getCodec": [
+      "encoding"
+    ]
+  },
+  "use": [
+    "definitions"
+  ],
+  "codec": [
+    "definitions",
+    "label"
+  ],
+  "Converter": {
+    "resolveCodec": [
+      "definitions",
+      "cache",
+      "encoding"
+    ],
+    "encode": [
+      "str",
+      "encoding",
+      "options"
+    ],
+    "decode": [
+      "buf",
+      "encoding",
+      "options"
+    ],
+    "getEncoder": [
+      "encoding",
+      "options"
+    ],
+    "getDecoder": [
+      "encoding",
+      "options"
+    ],
+    "supportsWebStreams": [],
+    "encodeWebStream": [
+      "encoding",
+      "options"
+    ],
+    "decodeWebStream": [
+      "encoding",
+      "options"
+    ]
+  },
+  "InputDecoder": {
+    "constructor": [
+      "decoder"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "isBuffer": [
+    "input"
+  ],
+  "toBytes": [
+    "input"
+  ],
+  "getUnits": [
+    "backend",
+    "length"
+  ],
+  "getDefaultCharUnicode": [
+    "options"
+  ],
+  "replaceDecodeErrors": [
+    "text",
+    "errors",
+    "replacement"
+  ],
+  "asciiPrefixLength": [
+    "bytes",
+    "param"
+  ],
+  "EncodingHandler": {
+    "constructor": [
+      "callback",
+      "encoding"
+    ],
+    "hasPending": [],
+    "clear": [],
+    "read": [
+      "str",
+      "param",
+      "invalid"
+    ],
+    "resolve": [
+      "char",
+      "index"
+    ],
+    "replacementError": [
+      "char",
+      "index"
+    ]
+  },
+  "EncodingBuffer": {
+    "constructor": [
+      "backend",
+      "param"
+    ],
+    "writeByte": [
+      "byte"
+    ],
+    "writeCode": [
+      "code"
+    ],
+    "finish": []
+  },
+  "TextEncoderWithHandler": {
+    "constructor": [
+      "encoder",
+      "backend",
+      "callback",
+      "encoding",
+      "representable",
+      "fallback"
+    ],
+    "write": [
+      "str"
+    ],
+    "writeWithBOM": [
+      "str"
+    ],
+    "end": []
+  },
+  "getDefaultCharByte": [
+    "options"
+  ],
+  "findInvalid": [
+    "str",
+    "offset",
+    "invalid"
+  ],
+  "EncodingRegistry": {
+    "extend": [
+      "registry",
+      "definitions",
+      "param"
+    ]
+  },
+  "encodeAscii": [
+    "backend",
+    "str"
+  ],
+  "writeCodes": [
+    "bytes",
+    "pos",
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "FatalDecoder": {
+    "constructor": [
+      "create"
+    ],
+    "write": [
+      "buf"
+    ],
+    "end": []
+  },
+  "NodeIconv": {
+    "constructor": [
+      "backend",
+      "param"
+    ],
+    "encodeStream": [
+      "encoding",
+      "options"
+    ],
+    "decodeStream": [
+      "encoding",
+      "options"
+    ]
+  },
+  "Iconv": {
+    "constructor": [
+      "backend",
+      "getEncodings"
+    ],
+    "backend": [
+      "backend"
+    ],
+    "encodingExists": [
+      "enc"
+    ],
+    "getEncodings": [],
+    "addEncoding": [
+      "definitions",
+      "options"
+    ],
+    "getCodec": [
+      "encoding"
+    ],
+    "setBackend": [
+      "backend"
+    ]
+  },
+  "IconvLiteEncoderStream": {
+    "constructor": [
+      "conv",
+      "options",
+      "iconv"
+    ],
+    "_transform": [
+      "chunk",
+      "encoding",
+      "done"
+    ],
+    "_flush": [
+      "done"
+    ],
+    "collect": [
+      "cb"
+    ]
+  },
+  "IconvLiteDecoderStream": {
+    "constructor": [
+      "conv",
+      "options"
+    ],
+    "_transform": [
+      "chunk",
+      "encoding",
+      "done"
+    ],
+    "_flush": [
+      "done"
+    ],
+    "collect": [
+      "cb"
+    ]
+  },
+  "canonicalizeEncoding": [
+    "encoding"
+  ],
+  "isAsciiWhitespace": [
+    "code"
+  ],
+  "CodecTransformer": {
+    "constructor": [
+      "codec",
+      "encoding"
+    ],
+    "transform": [
+      "chunk",
+      "controller"
+    ],
+    "flush": [
+      "controller"
+    ]
+  },
+  "createEncodeWebStream": [
+    "encoder"
+  ],
+  "createDecodeWebStream": [
+    "decoder"
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "main": [
+    "nodeProcess"
+  ],
+  "help": [],
+  "forwardInterrupt": [],
+  "version": [],
+  "start": [
+    "argv"
+  ],
+  "getArg": [],
+  "getOptionValue": [
+    "option"
+  ],
+  "getFileOptionValue": [
+    "option"
+  ],
+  "getData": [],
+  "resolveFile": [
+    "file"
+  ],
+  "fileExists": [
+    "file"
+  ],
+  "runConfig": [
+    "file"
+  ],
+  "writeStdout": [
+    "text"
+  ],
+  "onWriteError": [
+    "err"
+  ],
+  "getStdin": [],
+  "camelize": [
+    "text"
+  ],
+  "_Renderer": {
+    "options": [],
+    "parser": [],
+    "constructor": [
+      "options"
+    ],
+    "space": [
+      "token"
+    ],
+    "code": [
+      "param"
+    ],
+    "blockquote": [
+      "param"
+    ],
+    "html": [
+      "param"
+    ],
+    "def": [
+      "token"
+    ],
+    "heading": [
+      "param"
+    ],
+    "hr": [
+      "token"
+    ],
+    "list": [
+      "token"
+    ],
+    "listitem": [
+      "item"
+    ],
+    "checkbox": [
+      "param"
+    ],
+    "paragraph": [
+      "param"
+    ],
+    "table": [
+      "token"
+    ],
+    "tablerow": [
+      "param"
+    ],
+    "tablecell": [
+      "token"
+    ],
+    "strong": [
+      "param"
+    ],
+    "em": [
+      "param"
+    ],
+    "codespan": [
+      "param"
+    ],
+    "br": [
+      "token"
+    ],
+    "del": [
+      "param"
+    ],
+    "link": [
+      "param"
+    ],
+    "image": [
+      "param"
+    ],
+    "text": [
+      "token"
+    ]
+  },
+  "_TextRenderer": {
+    "parser": [],
+    "strong": [
+      "param"
+    ],
+    "em": [
+      "param"
+    ],
+    "codespan": [
+      "param"
+    ],
+    "del": [
+      "param"
+    ],
+    "html": [
+      "param"
+    ],
+    "text": [
+      "param"
+    ],
+    "link": [
+      "param"
+    ],
+    "image": [
+      "param"
+    ],
+    "br": [],
+    "checkbox": [
+      "param"
+    ]
+  },
+  "_Parser": {
+    "options": [],
+    "renderer": [],
+    "textRenderer": [],
+    "constructor": [
+      "options"
+    ],
+    "parse": [
+      "tokens"
+    ],
+    "parseInline": [
+      "tokens",
+      "renderer"
+    ]
+  },
+  "_Hooks": {
+    "options": [],
+    "block": [],
+    "constructor": [
+      "options"
+    ],
+    "passThroughHooks": [],
+    "passThroughHooksRespectAsync": [],
+    "preprocess": [
+      "markdown"
+    ],
+    "postprocess": [
+      "html"
+    ],
+    "processAllTokens": [
+      "tokens"
+    ],
+    "emStrongMask": [
+      "src"
+    ],
+    "provideLexer": [
+      "block"
+    ],
+    "provideParser": [
+      "block"
+    ]
+  },
+  "_Tokenizer": {
+    "options": [],
+    "rules": [],
+    "lexer": [],
+    "constructor": [
+      "options"
+    ],
+    "space": [
+      "src"
+    ],
+    "code": [
+      "src"
+    ],
+    "fences": [
+      "src"
+    ],
+    "heading": [
+      "src"
+    ],
+    "hr": [
+      "src"
+    ],
+    "blockquote": [
+      "src"
+    ],
+    "list": [
+      "src"
+    ],
+    "html": [
+      "src"
+    ],
+    "def": [
+      "src"
+    ],
+    "table": [
+      "src"
+    ],
+    "lheading": [
+      "src"
+    ],
+    "paragraph": [
+      "src"
+    ],
+    "text": [
+      "src"
+    ],
+    "escape": [
+      "src"
+    ],
+    "tag": [
+      "src"
+    ],
+    "link": [
+      "src"
+    ],
+    "reflink": [
+      "src",
+      "links"
+    ],
+    "emStrong": [
+      "src",
+      "maskedSrc",
+      "prevChar"
+    ],
+    "codespan": [
+      "src"
+    ],
+    "br": [
+      "src"
+    ],
+    "del": [
+      "src",
+      "maskedSrc",
+      "prevChar"
+    ],
+    "autolink": [
+      "src"
+    ],
+    "url": [
+      "src"
+    ],
+    "inlineText": [
+      "src"
+    ]
+  },
+  "_Lexer": {
+    "tokens": [],
+    "options": [],
+    "state": [],
+    "inlineQueue": [],
+    "tokenizer": [],
+    "constructor": [
+      "options"
+    ],
+    "rules": [],
+    "lex": [
+      "src"
+    ],
+    "lexInline": [
+      "src",
+      "options"
+    ],
+    "blockTokens": [
+      "src",
+      "tokens",
+      "lastParagraphClipped"
+    ],
+    "inline": [
+      "src",
+      "tokens"
+    ],
+    "inlineTokens": [
+      "src",
+      "tokens"
+    ]
+  },
+  "Marked": {
+    "defaults": [],
+    "options": [],
+    "parse": [],
+    "parseInline": [],
+    "Parser": [],
+    "Renderer": [],
+    "TextRenderer": [],
+    "Lexer": [],
+    "Tokenizer": [],
+    "Hooks": [],
+    "constructor": [
+      "param"
+    ],
+    "walkTokens": [
+      "tokens",
+      "callback"
+    ],
+    "walkTokensWithExtensions": [],
+    "use": [
+      "param"
+    ],
+    "setOptions": [
+      "opt"
+    ],
+    "lexer": [
+      "src",
+      "options"
+    ],
+    "parser": [
+      "tokens",
+      "options"
+    ]
+  },
+  "we": [],
+  "ht": [
+    "i"
+  ],
+  "me": [],
+  "x": [
+    "i",
+    "param"
+  ],
+  "Se": [
+    "i",
+    "e",
+    "param"
+  ],
+  "Ue": [
+    "i",
+    "param",
+    "param"
+  ],
+  "on": [
+    "i"
+  ],
+  "an": [
+    "i"
+  ],
+  "fn": [
+    "i"
+  ],
+  "gn": [
+    "i"
+  ],
+  "mn": [
+    "i"
+  ],
+  "xn": [
+    "i"
+  ],
+  "N": [
+    "i",
+    "e"
+  ],
+  "On": [
+    "i"
+  ],
+  "yt": [
+    "i"
+  ],
+  "is": [
+    "i"
+  ],
+  "Ke": [
+    "i",
+    "e"
+  ],
+  "Y": [
+    "i",
+    "e"
+  ],
+  "xe": [
+    "i"
+  ],
+  "Ct": [
+    "i"
+  ],
+  "Ie": [
+    "i",
+    "param"
+  ],
+  "It": [
+    "i"
+  ],
+  "as": [
+    "i"
+  ],
+  "bn": [
+    "i"
+  ],
+  "Tn": [
+    "i"
+  ],
+  "_t": [
+    "i"
+  ],
+  "Rn": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "wn": [
+    "i"
+  ],
+  "Pn": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "Xe": [
+    "i",
+    "e",
+    "n"
+  ],
+  "Sn": [
+    "i"
+  ],
+  "Ve": [
+    "i",
+    "e"
+  ],
+  "At": [
+    "i"
+  ],
+  "Ee": [
+    "i",
+    "e"
+  ],
+  "yn": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "Ye": [
+    "i",
+    "e"
+  ],
+  "Je": [
+    "i",
+    "e",
+    "n"
+  ],
+  "$e": [
+    "i",
+    "e"
+  ],
+  "Et": [
+    "i",
+    "e"
+  ],
+  "Cn": [
+    "i",
+    "e"
+  ],
+  "In": [
+    "i",
+    "e"
+  ],
+  "zn": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "ls": [
+    "i",
+    "e"
+  ],
+  "Ln": [
+    "i"
+  ],
+  "us": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "et": [
+    "i",
+    "e",
+    "n"
+  ],
+  "tt": [
+    "i"
+  ],
+  "nt": [
+    "i",
+    "e",
+    "n"
+  ],
+  "_n": [
+    "i",
+    "e",
+    "n",
+    "t",
+    "r"
+  ],
+  "cs": [
+    "i",
+    "e",
+    "n",
+    "t",
+    "r"
+  ],
+  "An": [
+    "i",
+    "e",
+    "param"
+  ],
+  "En": [
+    "i",
+    "e",
+    "n"
+  ],
+  "ps": [
+    "i",
+    "e",
+    "n"
+  ],
+  "$n": [
+    "i",
+    "e"
+  ],
+  "it": [
+    "i"
+  ],
+  "Bn": [
+    "i",
+    "e"
+  ],
+  "ds": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "Hn": [
+    "i",
+    "e"
+  ],
+  "rt": [
+    "i",
+    "e"
+  ],
+  "st": [
+    "i",
+    "e"
+  ],
+  "d": [
+    "p",
+    "f"
+  ],
+  "fs": [
+    "i"
+  ],
+  "Bt": [
+    "i",
+    "e",
+    "n"
+  ],
+  "Bs": [
+    "i"
+  ],
+  "Hs": [
+    "i"
+  ],
+  "Gn": [
+    "i",
+    "e",
+    "n"
+  ],
+  "l": [
+    "c"
+  ],
+  "zt": [
+    "i",
+    "param"
+  ],
+  "Zn": [
+    "i",
+    "e",
+    "n"
+  ],
+  "he": [
+    "i",
+    "e"
+  ],
+  "$": [
+    "i",
+    "e"
+  ],
+  "Fs": [
+    "i",
+    "e"
+  ],
+  "js": [
+    "param"
+  ],
+  "er": [
+    "i",
+    "e"
+  ],
+  "tr": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "nr": [
+    "i"
+  ],
+  "ft": [
+    "i"
+  ],
+  "ln": [
+    "i"
+  ],
+  "kn": [
+    "i"
+  ],
+  "v": [
+    "i",
+    "e"
+  ],
+  "hs": [
+    "i"
+  ],
+  "be": [
+    "i"
+  ],
+  "Lt": [
+    "i",
+    "e"
+  ],
+  "gs": [
+    "i"
+  ],
+  "Me": [
+    "i",
+    "param"
+  ],
+  "$t": [
+    "i",
+    "e",
+    "n"
+  ],
+  "qn": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "ks": [
+    "i",
+    "e"
+  ],
+  "ms": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "xs": [
+    "i",
+    "e",
+    "n",
+    "t",
+    "r"
+  ],
+  "bs": [
+    "i",
+    "e",
+    "n"
+  ],
+  "Mn": [
+    "i",
+    "e",
+    "n",
+    "t",
+    "r"
+  ],
+  "Rs": [
+    "i",
+    "e",
+    "n",
+    "t"
+  ],
+  "Dn": [
+    "i",
+    "e"
+  ],
+  "Ts": [
+    "i"
+  ],
+  "Ht": [
+    "i",
+    "e",
+    "n"
+  ],
+  "vs": [
+    "i"
+  ],
+  "Ws": [
+    "i"
+  ],
+  "qt": [
+    "i",
+    "param"
+  ],
+  "Un": [
+    "i",
+    "e",
+    "n"
+  ],
+  "E": [
+    "i",
+    "e"
+  ],
+  "Qs": [
+    "i",
+    "e"
+  ],
+  "Qn": [
+    "param"
+  ]
+}
